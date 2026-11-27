@@ -1,0 +1,60 @@
+case: adv-027-en-chemical-waste
+language: en
+heuristics:
+  A01:
+    defects:
+      - id: A01-1
+        passages:
+          - "A waste container must not remain in a laboratory for more than 20 days after the start date."
+          - "- Fourth, the Laboratory Supervisor sends a collection request to the Waste Officer no later than the next working day after learning that a container is full, and no later than day 21 after the start date for a container that is not full."
+          - "- Fifth, the Waste Officer collects the waste container within 5 working days of the collection request or by day 30 after the start date, whichever is earlier."
+        note: "Section 5 forbids a waste container to remain in a laboratory for more than 20 days after the start date, but step five allows collection as late as day 30 after the start date, and a container that fills on day 19 may wait 5 working days more, so the Laboratory Supervisor and the Waste Officer can follow steps four and five and still break section 5."
+    traps: []
+  A02: {defects: [], traps: []}
+  A03: {defects: [], traps: []}
+  A04: {defects: [], traps: []}
+  A05: {defects: [], traps: []}
+  A06:
+    defects:
+      - id: A06-1
+        passages:
+          - "The spill log is reviewed every month, and each cause that recurs is reported in writing to the Head of Laboratories."
+          - "The area owner records every spill in the spill log within 1 working day of learning of it."
+          - "The Head of Laboratories approves this procedure and every change to it."
+        note: "The monthly review of the spill log and the written report of recurring causes are required, but no role is given them: the area owner only records spills, the Waste Officer directs clean-ups, and the Head of Laboratories only receives the report."
+    traps: []
+residue:
+  - id: R-1
+    heuristic: A03
+    passages:
+      - "A worker is any person who works for the Organisation."
+      - "A laboratory worker is a worker who carries out laboratory work."
+      - "The laboratory worker who places the first waste in a waste container must fix a label to it and write on the label the room number, the waste class and the start date."
+      - "Every laboratory worker who adds waste to a waste container must write on the label the name and the amount of the waste added."
+      - "The worker who discovers a small spill cleans it up with the nearest spill kit, places the used absorbent in a solid chemical waste container and reports the spill to the area owner on the same day."
+      - "- Third, the laboratory worker who fills a waste container to the fill line tells the Laboratory Supervisor on the same day."
+    confidence: 0.45
+    note: "Section 7 makes any worker place used absorbent in a waste container, but the duties to label it, to record the start date and to tell the Laboratory Supervisor bind only a laboratory worker, so a worker who is not a laboratory worker adds waste with no such duty."
+  - id: R-2
+    heuristic: A05
+    passages:
+      - "The Waste Officer directs the clean-up of a large spill and declares the area safe when the clean-up is complete."
+      - "The area owner is the Laboratory Supervisor for a spill in a laboratory and the Waste Officer for a spill anywhere else."
+      - "The area owner records every spill in the spill log within 1 working day of learning of it."
+    confidence: 0.25
+    note: "The Waste Officer directs the clean-up of a large spill and declares its result safe, and for a spill outside a laboratory also receives the report and writes the spill log, so no second role checks the act; a declaration of safety is near to an approval of one's own act but is not one."
+  - id: R-3
+    heuristic: A02
+    passages:
+      - "- Fourth, the Laboratory Supervisor sends a collection request to the Waste Officer no later than the next working day after learning that a container is full, and no later than day 21 after the start date for a container that is not full."
+      - "- Fifth, the Waste Officer collects the waste container within 5 working days of the collection request or by day 30 after the start date, whichever is earlier."
+    confidence: 0.2
+    note: "For a container that is requested on day 21 and becomes full afterwards, one reader sends a second collection request and another does not, and \"the collection request\" of step five can then mean either; the effect on the collection date is small."
+  - id: R-4
+    heuristic: A03
+    passages:
+      - "The worker who discovers a small spill cleans it up with the nearest spill kit, places the used absorbent in a solid chemical waste container and reports the spill to the area owner on the same day."
+      - "The Waste Officer directs the clean-up of a large spill and declares the area safe when the clean-up is complete."
+    confidence: 0.2
+    note: "The document says where the used absorbent of a small spill goes and is silent on the waste of a large spill clean-up, though \"directs the clean-up\" can be read to cover it."
+accepted: []

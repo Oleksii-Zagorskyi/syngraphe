@@ -1,0 +1,67 @@
+case: adv-031-en-customer-refunds
+language: en
+heuristics:
+  A01:
+    defects:
+      - id: A01-1
+        passages:
+          - "The payments clerk refunds the amount requested under section 5 for a purchase paid by card, and under section 6 no later than 3 working days after the day the agent forwards the request for a purchase paid in cash."
+          - "The payments clerk holds the refund amount ready at the Organisation's cash desk from the fifth working day after the day the agent forwards the request."
+        note: "Section 4 requires the payments clerk to refund a cash purchase no later than 3 working days after the agent forwards the request, and section 6 makes the cash available only from the fifth working day after that day, so the clerk cannot obey both."
+    traps: []
+  A02: {defects: [], traps: []}
+  A03: {defects: [], traps: []}
+  A04: {defects: [], traps: []}
+  A05: {defects: [], traps: []}
+  A06:
+    defects:
+      - id: A06-1
+        passages:
+          - "The receipts of all cash refunds are reconciled with the cash desk balance at the end of each month."
+          - "The finance department has two roles in this procedure, the finance controller and the payments clerk."
+          - "The payments clerk pays refunds under sections 5 and 6 and decides no request."
+        note: "The monthly reconciliation of cash refund receipts with the cash desk balance is required and no role is assigned it: section 2 gives the finance controller the decision and the payments clerk the payment, and neither is given the reconciliation."
+    traps: []
+residue:
+  - id: R-1
+    heuristic: A02
+    passages:
+      - "The agent registers the request in the refund register no later than 1 working day after the day the customer has supplied every field of part A1."
+      - "On registration the agent adds the fields of part A2 of the Appendix."
+      - "- The amount paid for the purchase, as the sales record shows it."
+      - "- The means of payment, card or cash, as the sales record shows it."
+      - "- The sales record shows the purchase."
+    confidence: 0.35
+    note: "Section 4 foresees a registered request whose purchase the sales record does not show, while part A2 requires the agent to add on registration fields as the sales record shows them, so one agent registers with those fields empty and another does not complete registration."
+  - id: R-2
+    heuristic: A03
+    passages:
+      - "Before paying, the payments clerk checks that the name on the customer's identity document matches the customer name in the request."
+      - "If the names do not match, the payments clerk does not pay and records the refusal in the request."
+    confidence: 0.3
+    note: "An approved cash refund that the payments clerk refuses stays approved and unpaid, and no role informs the customer, reopens the decision or closes the request, though the document does state an action for the case."
+  - id: R-3
+    heuristic: A03
+    passages:
+      - "This procedure governs every customer refund request, whatever the amount requested."
+      - "If a field is missing, the agent asks the customer for it no later than 1 working day after the day the request is received."
+      - "The agent registers the request in the refund register no later than 1 working day after the day the customer has supplied every field of part A1."
+      - "The agent asks the customer in writing for a bank account held in the customer's name no later than 1 working day after that day."
+    confidence: 0.25
+    note: "A request whose missing field, or whose bank account, the customer never supplies has no time limit and no outcome, though the open step is the customer's and not a role's."
+  - id: R-4
+    heuristic: A01
+    passages:
+      - "The payments clerk pays refunds under sections 5 and 6 and decides no request."
+      - "If the names do not match, the payments clerk does not pay and records the refusal in the request."
+    confidence: 0.15
+    note: "A refusal recorded in the request can read as a decision by a role that section 2 bars from deciding, though section 2 limits deciding to section 4 and the identity check before payment is not that decision."
+  - id: R-5
+    heuristic: A04
+    passages:
+      - "A request is a customer's written demand for a refund of all or part of the amount paid for one purchase."
+      - "The role that decides records the decision in the request and, for a rejection, the condition that is not met."
+      - "The customer signs a receipt for the amount paid, and the payments clerk attaches the receipt to the request."
+    confidence: 0.1
+    note: "The term request is defined as the customer's written demand and later names the Organisation's record that carries the decision and the receipt, though both uses name the same written thing and no reader acts differently."
+accepted: []

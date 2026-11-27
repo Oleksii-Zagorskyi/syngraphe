@@ -1,0 +1,100 @@
+case: adv-025-en-office-keys
+language: en
+heuristics:
+  A01:
+    defects:
+      - id: A01-1
+        passages:
+          - "An employee whose request is approved pays a deposit of 50 euros for each access item."
+          - "The deposit is 30 euros for each access item."
+        note: "The section \"Issue\" sets the deposit at 50 euros for each access item and the section \"Deposit\" sets it at 30 euros, so the finance officer cannot take or refund one amount and obey both lines."
+    traps: []
+  A02: {defects: [], traps: []}
+  A03: {defects: [], traps: []}
+  A04:
+    defects:
+      - id: A04-1
+        passages:
+          - "The last day of employment is the final day on which a person is an employee of the Organisation."
+          - "The human resources officer tells the facilities officer in writing of each last day of employment, the employee's last day at work in the office, within 1 working day of learning it."
+          - "A key holder whose employment ends returns every access item to the facilities officer no later than the last day of employment, instead of within the 5 working days set in the section \"Returns during employment\"."
+        also: [A01, A02]
+        note: "\"Last day of employment\" means the final day as an employee in the section \"Definitions\" and the last day at work in the office in the section \"Roles\", so for a key holder who takes leave before the contract ends the return deadline and the deactivation of the badge fall on different days by the meaning read."
+    traps: []
+  A05: {defects: [], traps: []}
+  A06: {defects: [], traps: []}
+residue:
+  - id: R-1
+    heuristic: A03
+    passages:
+      - "The operations director may withdraw an approval in writing when the key holder no longer needs the access item for work."
+      - "The key holder returns the access item to the facilities officer within 5 working days of receiving the withdrawal."
+      - "An access item that is not returned by a deadline in this policy is lost from the first working day after that deadline, and the facilities officer acts on that day as if a report had been received."
+    confidence: 0.45
+    note: "No role tells the facilities officer of a withdrawal or of the day the key holder received it, so the facilities officer cannot know the deadline on which he or she must act; A06 can name the same lines."
+  - id: R-2
+    heuristic: A02
+    passages:
+      - "The key holder returns the access item to the facilities officer within 5 working days of receiving the withdrawal."
+      - "A key holder whose employment ends returns every access item to the facilities officer no later than the last day of employment, instead of within the 5 working days set in the section \"Returns during employment\"."
+    confidence: 0.35
+    note: "A key holder under a long notice period who receives a withdrawal can read \"instead of\" as a return on the last day of employment or as a return within 5 working days, and the document does not settle that case."
+  - id: R-3
+    heuristic: A05
+    passages:
+      - "The finance officer receives, holds and refunds deposits."
+      - "The employee pays the deposit to the finance officer, and the finance officer gives a receipt on the same working day."
+      - "The facilities officer issues the access item within 2 working days of seeing the deposit receipt."
+    confidence: 0.35
+    note: "The document gives no substitute when the employee concerned is the finance officer, who then writes the receipt for and refunds his or her own deposit, although the finance officer decides nothing."
+  - id: R-4
+    heuristic: A02
+    passages:
+      - "An access item handed in damaged is a returned item, and the finance officer refunds its deposit in the same way."
+      - "An employee or former employee who finds an access item after it was recorded as lost, or who still holds one that is lost because its deadline has passed, hands it to the facilities officer within 2 working days of the finding or of the deadline, and this hand-in is not a return, so the finance officer keeps the deposit."
+    confidence: 0.3
+    note: "The document does not say which line governs an access item that is handed in both damaged and after its deadline, though most careful readers take the first line to speak only of damage."
+  - id: R-5
+    heuristic: A03
+    passages:
+      - "The facilities officer has the lock changed within 5 working days of receiving the report of a lost office key."
+      - "An employee who needs a replacement makes a new request under the section \"Issue\" and pays a new deposit."
+      - "The deposit is 30 euros for each access item."
+    confidence: 0.3
+    note: "After a lock is changed the document does not say whether the other key holders for that lock return the old key, receive the new key without a request, or pay a second deposit."
+  - id: R-6
+    heuristic: A06
+    passages:
+      - "The operations director may withdraw an approval in writing when the key holder no longer needs the access item for work."
+    confidence: 0.3
+    note: "The operations director has a right to withdraw an approval, but nobody must find out that the need has ended and nobody must withdraw, though the line reads as a normal discretion."
+  - id: R-7
+    heuristic: A03
+    passages:
+      - "The operations director checks the access register against the stored access items every 6 months."
+      - "The facilities officer stores, issues, receives and deactivates access items and keeps the access register."
+    confidence: 0.3
+    note: "The document does not say what happens, or who acts, when the check of the access register finds a difference; A06 can name the same lines."
+  - id: R-8
+    heuristic: A02
+    passages:
+      - "The facilities officer has the lock changed within 5 working days of receiving the report of a lost office key."
+      - "The facilities officer records the loss in the access register and tells the finance officer in writing on the same working day."
+    confidence: 0.2
+    note: "\"The same working day\" can be the day of the report or the day of the lock change, though the day of the report is the natural reading."
+  - id: R-9
+    heuristic: A01
+    passages:
+      - "The key holder must not lend, copy or pass on an access item."
+      - "A key holder who is away from the office sends the access items by courier at the Organisation's cost, so that they arrive by the same deadline."
+    confidence: 0.15
+    note: "To give an access item to a courier is to pass it on, though the courier line is a clear specific permission."
+  - id: R-10
+    heuristic: A04
+    passages:
+      - "A key holder is an employee who has received an access item and has not yet returned it or reported it lost."
+      - "The key holder reports a lost access item to the facilities officer in writing within 1 working day of noticing the loss."
+      - "An access item that is not returned by a deadline in this policy is lost from the first working day after that deadline, and the facilities officer acts on that day as if a report had been received."
+    confidence: 0.15
+    note: "By the definition a former employee is not a key holder and an employee who holds an item lost by deadline still is one, so the duty to report formally falls on a person who holds the item, though no reader acts differently."
+accepted: []

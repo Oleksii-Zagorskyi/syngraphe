@@ -1,0 +1,76 @@
+case: adv-029-en-forklift-charging
+language: en
+heuristics:
+  A01:
+    defects:
+      - id: A01-1
+        passages:
+          - "When the charge level is 25 percent or lower, the operator completes the load movement in progress and then drives the forklift to the charging area."
+          - "- The charge level is 20 percent or lower."
+          - "The person who follows this section attaches a red tag to the forklift when the failure concerns the battery, the battery connector or the charge level."
+        note: "At a charge level of 21 to 25 percent section 4 sends the forklift to be charged, but the check of section 5 fails, so the operator does not connect the battery and, by section 8, red-tags a sound forklift for its charge level; the rule to charge at 25 percent can never be carried out above 20 percent."
+    traps: []
+  A02: {defects: [], traps: []}
+  A03: {defects: [], traps: []}
+  A04:
+    defects:
+      - id: A04-1
+        passages:
+          - "The charge level is the percentage shown on the battery indicator of the forklift display."
+          - "The operator reads the charge level on the charger display, which shows the share of the full charge that the charger has delivered in this charging."
+          - "- The charge level is 95 percent or higher."
+        also: [A01]
+        note: "Section 2 makes the charge level the percentage on the forklift display and section 7 makes it the share that the charger delivered in this charging, so a battery connected at 20 percent and charged to full shows 100 percent by one meaning and 80 percent by the other; by the charger meaning the check of 95 percent passes only for a battery connected at 5 percent or lower, and almost every charged forklift is red-tagged."
+    traps: []
+  A05: {defects: [], traps: []}
+  A06: {defects: [], traps: []}
+residue:
+  - id: R-1
+    heuristic: A03
+    passages:
+      - 'If the charger display shows "Fault" instead of "Charging", the operator presses the stop button, separates the connectors, follows section 8 and, once the cooling time has ended, applies section 4 to the forklift again.'
+      - 'If the shift supervisor finds a charger showing "Fault" during an inspection, the shift supervisor presses its stop button, separates the connectors, follows section 8 in place of the operator and tells the operator who is to drive the forklift next to apply section 4 to it once the cooling time has ended.'
+      - 'No person disconnects a battery before the charger display shows "Complete", except after pressing the stop button under this section.'
+      - 'The operator who is to drive the forklift next disconnects the battery once the charger display shows "Complete".'
+    confidence: 0.45
+    note: "An operator who comes to collect the forklift and finds \"Fault\" on the charger in mid-charge has no rule in section 6 that lets the operator press the stop button, and section 7 acts only once the display shows \"Complete\"."
+  - id: R-2
+    heuristic: A03
+    passages:
+      - "The charging area is the marked zone at the north wall of the warehouse that holds six charging bays, six chargers and one waiting bay."
+      - "If no such charging bay is available, the operator parks the forklift in the waiting bay and informs the shift supervisor."
+    confidence: 0.4
+    note: "The charging area has one waiting bay, and the document says nothing for a second forklift that finds no charging bay available while the waiting bay is taken."
+  - id: R-3
+    heuristic: A03
+    passages:
+      - "The operator parks the forklift in a charging bay whose charger is free and carries no red tag."
+      - "If every check is passed, the operator leaves the forklift switched off in the charging bay for the cooling time."
+      - "No operator drives the forklift before the cooling time has ended."
+      - "No person uses a forklift or a charger that carries a red tag."
+    confidence: 0.3
+    note: "A forklift in its cooling time or under a red tag stands in a charging bay whose charger is free and untagged, and no rule says that the bay is not available or who moves the standing forklift."
+  - id: R-4
+    heuristic: A06
+    passages:
+      - "The operator is the person who drives the forklift during the shift."
+      - 'The operator who is to drive the forklift next disconnects the battery once the charger display shows "Complete".'
+      - 'If the shift supervisor finds a charger showing "Fault" during an inspection, the shift supervisor presses its stop button, separates the connectors, follows section 8 in place of the operator and tells the operator who is to drive the forklift next to apply section 4 to it once the cooling time has ended.'
+    confidence: 0.3
+    note: "No role decides who the operator who is to drive the forklift next is, so the disconnection, the checks after charging and the log entry have no owner while no driver is set for the forklift."
+  - id: R-5
+    heuristic: A03
+    passages:
+      - "If any check is not passed, the operator follows section 8."
+      - "If every check is passed, the operator leaves the forklift switched off in the charging bay for the cooling time."
+      - 'That person attaches a red tag to the charger when the failure concerns the charger, its cable or its connector, or when the charger display shows "Fault" or does not show "Ready".'
+    confidence: 0.25
+    note: "After a failed check of section 7 that tags only the charger, the document does not say what the operator does with the forklift, which carries no red tag."
+  - id: R-6
+    heuristic: A05
+    passages:
+      - "The maintenance technician repairs the tagged equipment, records the repair in the charging log and removes the red tag."
+      - "Only the maintenance technician removes a red tag."
+    confidence: 0.15
+    note: "The maintenance technician repairs the tagged equipment and alone returns it to use, and no second role accepts the repair."
+accepted: []
