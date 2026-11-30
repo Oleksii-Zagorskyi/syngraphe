@@ -1,0 +1,3193 @@
+[
+  {
+    "run": 1,
+    "case": "case-101-uk-remote-work",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run1/case-101-uk-remote-work/P03",
+    "ended": "done",
+    "cost_usd": 0.033978,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 2062,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 3983
+    },
+    "compare": null,
+    "marker": "ecbfd68844ddf44152705ac4af76c032",
+    "sent_at": "2026-11-30T16:24:37+00:00",
+    "request_id": "msg_011ChZRVwafJYYHYSGSzpKER",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 14.7,
+    "answer": {
+      "findings": [
+        {
+          "title": "Різні ліміти днів дистанційної роботи на тиждень",
+          "explanation": "Розділ 3 дозволяє зазначити в заяві не більше трьох робочих днів на тиждень. Розділ 4 каже, що працівник може працювати дистанційно до чотирьох днів на тиждень. Працівник і керівник не можуть знати, чи допустимий четвертий день.",
+          "quotes": [
+            "Працівник зазначає в заяві не більше трьох робочих днів на тиждень і період не довший за дванадцять місяців.",
+            "Працівник може працювати дистанційно до чотирьох днів на тиждень."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Незрозуміло, на які вимоги поширюється виняток для одного дня на тиждень",
+          "explanation": "Речення «Ці вимоги» стоїть після двох правил про паперові документи, але перед правилами про знищення, електронні документи й особисті пристрої. Один читач вважатиме, що виняток стосується лише зберігання паперових документів. Інший вважатиме, що він стосується всього розділу 7, зокрема заборони пересилати документи на особисту пошту.",
+          "quotes": [
+            "Ці вимоги не поширюються на працівника, який працює дистанційно один день на тиждень."
+          ],
+          "kind": "A02"
+        },
+        {
+          "title": "Термін «службові документи» вжито у двох значеннях",
+          "explanation": "Розділ 1 визначає службові документи як будь-які паперові та електронні документи. У розділі 7 «службовий документ» пояснено як документ лише з позначкою «Для службового користування». Через це незрозуміло, чи треба повідомляти про втрату звичайного службового документа протягом двох годин.",
+          "quotes": [
+            "Службові документи в цій Політиці означають будь-які паперові та електронні документи, які працівник створив або отримав під час виконання трудових обовʼязків.",
+            "Про втрату ноутбука або службового документа, тобто документа з позначкою «Для службового користування», працівник повідомляє фахівця з інформаційної безпеки протягом двох годин після виявлення."
+          ],
+          "kind": "A04"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-102-en-conflict-of-interest",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run1/case-102-en-conflict-of-interest/P03",
+    "ended": "done",
+    "cost_usd": 0.044823,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 3433,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2841
+    },
+    "compare": null,
+    "marker": "b613315153f042c0f4a13d7248f6b7c6",
+    "sent_at": "2026-11-30T16:24:37+00:00",
+    "request_id": "msg_011ChZRVwesvVatKbETP5Phi",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 25.3,
+    "answer": {
+      "findings": [
+        {
+          "title": "No role is named to record and follow up late declarations",
+          "explanation": "The sentence is in the passive voice and names no role. The document does not say who records a declaration as late or who follows it up with the employee. The Ethics Officer keeps the register, but nothing makes that role responsible for the follow-up, so no one is accountable for it.",
+          "quotes": [
+            "A late declaration is recorded as late and followed up with the employee."
+          ],
+          "kind": "A06"
+        },
+        {
+          "title": "\"The period above\" for putting measures into effect is unclear",
+          "explanation": "No period is set for measures anywhere above this sentence. The only periods above are the 10 working days for the Ethics Officer's decision and the period the decision sets for ending an interest. A line manager cannot tell which one applies, or whether either applies, when the decision is that a conflict is managed by measures.",
+          "quotes": [
+            "The line manager puts the measures into effect within the period above and confirms this in writing to the Ethics Officer."
+          ],
+          "kind": "A02"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-103-uk-whistleblowing",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run1/case-103-uk-whistleblowing/P03",
+    "ended": "done",
+    "cost_usd": 0.07058,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 5741,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 3908
+    },
+    "compare": null,
+    "marker": "c613d6e170ae3f4ceadd0586587f5f85",
+    "sent_at": "2026-11-30T16:24:37+00:00",
+    "request_id": "msg_011ChZRVwd95bUCkaogXKeDp",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 40.7,
+    "answer": {
+      "findings": [
+        {
+          "title": "Заперечення щодо висновку розглядає той самий, хто його склав",
+          "explanation": "Уповноважений сам готує висновок, а заперечення заявника щодо цього висновку розглядає «сам Уповноважений». Так він оцінює власний акт, і незалежної перевірки немає. У розділі 7 Голова наглядової ради виконує функції Уповноваженого, тож для повідомлень про Уповноваженого і Директора така сама ситуація: Голова розглядає заперечення щодо власного висновку.",
+          "quotes": [
+            "Заперечення заявника щодо висновку розглядає сам Уповноважений.",
+            "Голова наглядової ради розглядає таке повідомлення замість Уповноваженого і виконує в ті самі строки все, що розділи 3–6 покладають на Уповноваженого."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Не визначено, хто інформує заявника про вжиті заходи через шість місяців",
+          "explanation": "Речення в безособовій формі вимагає поінформувати заявника про вжиті заходи, але не називає виконавця. Інші повідомлення заявникові Порядок покладає на Уповноваженого, а цього — ні. Тож ніхто не відповідає за дію, і неясно, чи це Уповноважений, Директор чи інша особа.",
+          "quotes": [
+            "Через шість місяців після рішення заявника інформують про вжиті заходи."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-104-en-personal-data-requests",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run1/case-104-en-personal-data-requests/P03",
+    "ended": "done",
+    "cost_usd": 0.027688,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 1709,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2883
+    },
+    "compare": null,
+    "marker": "657daaab27cb7e56951b7947398cf50d",
+    "sent_at": "2026-11-30T16:24:37+00:00",
+    "request_id": "msg_011ChZRVwb9rWTYgezMxFjdH",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 12.5,
+    "answer": {
+      "findings": [
+        {
+          "title": "Two different review periods for a refusal",
+          "explanation": "Section 6 tells the requester they may ask for a review within **14 days**. Section 7 allows a review request within **20 days** of the day the refusal is sent. The refusal notice and the review rule give different deadlines for the same right, so a reader cannot tell which one applies.",
+          "quotes": [
+            "stating the reason and the right to ask for a review within 14 days under section 7",
+            "within 20 days of the day the refusal is sent"
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "No rule for carrying out a granted erasure request",
+          "explanation": "Erasure requests are in scope, and the DPO can grant them. Section 7 says how to carry out granted access and correction requests, but nothing says who deletes the data or confirms the deletion for a granted erasure request. A reader who obeys the document cannot act on a granted erasure.",
+          "quotes": [
+            "For a granted access request, the Records Clerk sends the copy in electronic form.",
+            "An erasure request asks the Organisation to delete the personal data held about the requester."
+          ],
+          "kind": "A03"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-105-uk-petty-cash",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run1/case-105-uk-petty-cash/P03",
+    "ended": "done",
+    "cost_usd": 0.080615,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 6763,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 3834
+    },
+    "compare": null,
+    "marker": "429e22de00346a5e997344cbe4caeaf6",
+    "sent_at": "2026-11-30T16:24:37+00:00",
+    "request_id": "msg_011ChZRVwd8sxkM7cE4cCvVz",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 46.6,
+    "answer": {
+      "findings": [
+        {
+          "title": "Два різні строки подання звіту за аванс",
+          "explanation": "Розділ про звіт вимагає подати звіт протягом п'яти робочих днів після отримання авансу. Розділ про підрахунок дозволяє подати його не пізніше десяти робочих днів. Працівник, який подасть звіт на сьомий день, виконає одне правило і порушить інше, а головний бухгалтер не знає, коли вважати строк пропущеним.",
+          "quotes": [
+            "Працівник протягом п'яти робочих днів після дня отримання авансу подає головному бухгалтерові звіт",
+            "Звіт за аванс працівник подає не пізніше десяти робочих днів після отримання авансу."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Слово «аванс» означає і витрати на потреби Організації, і виплату в рахунок зарплати",
+          "explanation": "Документ визначає аванс як готівку з каси на витрати в інтересах Організації, за яку подають звіт. Потім слово «аванс» вжито для частини заробітної плати, яку виплачують разом із зарплатою. Читач може вимагати для зарплатного авансу заяву, ордер, підписи і звіт. Або навпаки, може не вимагати звіту для авансу на витрати.",
+          "quotes": [
+            "Аванс — це готівка, яку працівник отримує з каси на витрати в інтересах Організації і за яку він подає звіт.",
+            "Аванс у рахунок заробітної плати працівник отримує разом із заробітною платою за першу половину місяця."
+          ],
+          "kind": "A04"
+        },
+        {
+          "title": "Головний бухгалтер і фінансовий директор схвалюють дії одне одного",
+          "explanation": "Головний бухгалтер за загальним правилом вирішує питання про аванс будь-якого працівника, зокрема фінансового директора. Якщо аванс або звіт має головний бухгалтер, його дії виконує фінансовий директор. Тому кожен із них вирішує питання про аванс чи звіт іншого. Для авансу до 5 000 гривень достатньо одного підпису, тож незалежного погодження немає.",
+          "quotes": [
+            "Якщо аванс отримує головний бухгалтер, усі дії головного бухгалтера за цим розділом виконує замість нього фінансовий директор",
+            "Якщо сума авансу становить 5 000 гривень або менше, для видачі достатньо підпису головного бухгалтера на видатковому ордері.",
+            "Якщо звіт подає головний бухгалтер, усі дії головного бухгалтера за цим розділом щодо цього звіту виконує замість нього фінансовий директор."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Фінансовий директор і директор ставлять другий підпис на авансах одне одного",
+          "explanation": "Коли аванс отримує фінансовий директор, другий підпис ставить директор. Коли аванс отримує директор, другий підпис ставить фінансовий директор. Для авансів понад 5 000 гривень виходить коло: кожен із них схвалює виплату іншому, і незалежного схвалення немає.",
+          "quotes": [
+            "Якщо аванс отримує фінансовий директор, другий підпис замість нього в той самий строк ставить директор Організації.",
+            "Якщо аванс отримує директор Організації, другий підпис ставить фінансовий директор."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Не вказано, хто передає рішення про нестачу виконавцям",
+          "explanation": "Головний бухгалтер списує нестачу «в день отримання» рішення фінансового директора. Касир вносить суму нестачі протягом десяти днів «після цього рішення». Жоден розділ не каже, яка роль надсилає рішення головному бухгалтерові чи касирові. Від дня отримання залежать строки, але відповідальної за передачу ролі немає.",
+          "quotes": [
+            "Якщо нестача виникла не з вини касира, головний бухгалтер списує її на підставі цього рішення в день його отримання.",
+            "Фінансовий директор протягом п'яти робочих днів після отримання пояснення письмово вирішує, чи виникла нестача з вини касира."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-106-en-internships",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run1/case-106-en-internships/P03",
+    "ended": "done",
+    "cost_usd": 0.025405,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 1495,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2826
+    },
+    "compare": null,
+    "marker": "7c62bf71a9b1257b7117c644a14527d5",
+    "sent_at": "2026-11-30T16:24:37+00:00",
+    "request_id": "msg_011ChZRVwcPTjv5JpsqcsKkn",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 10.3,
+    "answer": {
+      "findings": [
+        {
+          "title": "No stipend rate for an internship of 9 weeks",
+          "explanation": "Section 3 allows any whole number of weeks from 4 to 26, so 9 weeks is a valid duration. The stipend bands run from 4 to 8 weeks and then from 10 to 16 weeks, and no band covers 9 weeks. The Payroll Officer has no rate to pay for such an intern.",
+          "quotes": [
+            "An internship lasts a whole number of weeks, no fewer than 4 and no more than 26.",
+            "For 4 to 8 weeks inclusive, the rate is 300 crowns per week.",
+            "For 10 to 16 weeks inclusive, the rate is 350 crowns per week."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "\"Approving officer\" is used for two different roles",
+          "explanation": "Section 2 defines the approving officer as the People Team Lead, or the Operations Director for People Team internships. Section 5 calls the head of the host department \"approving officer\" for the learning plan. A reader can send the plan to the People Team Lead, or can treat the department head as the approving officer in other sections, and so act on the wrong meaning.",
+          "quotes": [
+            "The approving officer is the People Team Lead, except for an internship hosted by the People Team, where the approving officer is the Operations Director instead.",
+            "The head of the host department, as approving officer, approves the learning plan or returns it once with comments to the mentor"
+          ],
+          "kind": "A04"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-107-uk-generator-test",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run1/case-107-uk-generator-test/P03",
+    "ended": "done",
+    "cost_usd": 0.040098,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 2710,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 3839
+    },
+    "compare": null,
+    "marker": "eacf055043542a87e1b6f8503d029740",
+    "sent_at": "2026-11-30T16:24:37+00:00",
+    "request_id": "msg_011ChZRVwcdygSx9RkRqyb9j",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 19.5,
+    "answer": {
+      "findings": [
+        {
+          "title": "Різна тривалість роботи під навантаженням: 30 і 45 хвилин",
+          "explanation": "Один розділ вимагає, щоб генератор працював під навантаженням **рівно 30 хвилин**, а розділ про зупинку велить перемикати щит на мережу лише **після 45 хвилин**. Виконавши одну вимогу, черговий електрик порушує іншу. Також покази за графіком знімають лише до 30-ї хвилини, тож на хвилинах 30–45 покази не контролюються.",
+          "quotes": [
+            "Генератор працює під навантаженням щита Щ-2 рівно 30 хвилин.",
+            "Після 45 хвилин роботи під навантаженням черговий електрик перемикає живлення щита Щ-2 з генератора на мережу."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Незрозуміло, які вимоги не застосовуються до повторного випробування",
+          "explanation": "Речення «Ці вимоги не застосовуються до повторного випробування» стоїть після правил про день, час і повідомлення про випробування, але не вказує, які саме вимоги має на увазі. Водночас повторне випробування проводять «повністю за цією інструкцією». Один читач вважатиме, що повторне випробування не потребує повідомлення керівників підрозділів і не обмежене вікном 10:00–12:00, а інший — що потребує.",
+          "quotes": [
+            "Ці вимоги не застосовуються до повторного випробування.",
+            "Повторне випробування черговий електрик проводить у день, який призначив головний енергетик, повністю за цією інструкцією."
+          ],
+          "kind": "A02"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-108-en-boiler-room-inspection",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run1/case-108-en-boiler-room-inspection/P03",
+    "ended": "done",
+    "cost_usd": 0.031885,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 2127,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2890
+    },
+    "compare": null,
+    "marker": "03f5eac8f60fa70419ca9dcda80a8460",
+    "sent_at": "2026-11-30T16:24:37+00:00",
+    "request_id": "msg_011ChZRVwctUyGAYKccXTa2o",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 15.1,
+    "answer": {
+      "findings": [
+        {
+          "title": "Pressure below 1.5 bar is not covered",
+          "explanation": "Section 3 says only a pressure above 3.0 bar is an out-of-limit reading. It names no rule for a running boiler below 1.5 bar, although 1.5 bar is the lower limit of the allowed range. A reader cannot tell whether a pressure of 1.0 bar is out of limit. So the reader does not know whether to take a second reading or shut the boiler down under section 6.",
+          "quotes": [
+            "A pressure above 3.0 bar is an out-of-limit reading."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Immediate shutdown at 80 °C conflicts with the limit of 85 °C",
+          "explanation": "Section 3 says a flow temperature up to 85 °C is within limits. Section 6 says a first reading above 80 °C means an immediate shutdown. A reading of 82 °C is within limits and needs no action under section 3, but section 6 requires a shutdown. The two values for the upper temperature threshold cannot both be followed.",
+          "quotes": [
+            "The flow temperature of a running boiler is within limits from 60 °C to 85 °C, both values included.",
+            "On a first reading above 3.5 bar or above 80 °C, the inspector shuts the boiler down at once instead of waiting for a second reading."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "No role is assigned to store completed logbooks",
+          "explanation": "The storage of completed logbooks for five years is written in the passive voice. No passage says which role stores them or keeps them after the last entry. The facilities engineer only keeps the current logbook on the shelf. So nobody is clearly responsible for the five-year storage.",
+          "quotes": [
+            "Each completed logbook is stored for five years after its last entry."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-109-uk-training-budget",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run1/case-109-uk-training-budget/P03",
+    "ended": "done",
+    "cost_usd": 0.068445,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 5512,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 3970
+    },
+    "compare": null,
+    "marker": "b9520777e19add1fae11dc9758293343",
+    "sent_at": "2026-11-30T16:24:47+00:00",
+    "request_id": "msg_011ChZRWhg2RcG2KBaVcce54",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 40.6,
+    "answer": {
+      "findings": [
+        {
+          "title": "Різні строки передачі заявки на конференцію до фінансового відділу",
+          "explanation": "Конференції належать до видів навчання з розділу 3. Для заявки на конференцію вартістю понад 5000 гривень одне правило вимагає передати її в день погодження, а інше — лише після підписання договору. Працівник відділу персоналу не може виконати обидва правила, бо договір готують і підписують після остаточного погодження. Для конференції до 5000 гривень строк теж різний: в день погодження або протягом 2 робочих днів.",
+          "quotes": [
+            "Заявку на конференцію відділ персоналу передає до фінансового відділу в день погодження.",
+            "Заявку з вартістю навчання понад 5000 гривень відділ персоналу передає до фінансового відділу протягом 2 робочих днів від дня, коли договір, передбачений розділом 7, підписали директор і працівник.",
+            "Заявку з вартістю навчання до 5000 гривень включно відділ персоналу передає до фінансового відділу протягом 2 робочих днів після остаточного погодження."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Керівник відділу персоналу сам розраховує власне відшкодування",
+          "explanation": "Суму відшкодування зазвичай розраховує відділ персоналу, який підпорядкований його керівникові. Для відшкодування самого керівника документ прямо дає розрахунок йому самому, і ніхто інший цю суму не перевіряє. Так одна особа визначає розмір власного боргу перед Організацією.",
+          "quotes": [
+            "Відшкодування керівника відділу персоналу розраховує він сам."
+          ],
+          "kind": "A05"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-110-en-company-phones",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run1/case-110-en-company-phones/P03",
+    "ended": "done",
+    "cost_usd": 0.030507,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 2018,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2775
+    },
+    "compare": null,
+    "marker": "afafd23de5cf6eb03f088299fc4130b8",
+    "sent_at": "2026-11-30T16:24:50+00:00",
+    "request_id": "msg_011ChZRWrnTiWmWwUMTPVAo6",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 15.3,
+    "answer": {
+      "findings": [
+        {
+          "title": "Last working day can be a weekend, against the definition of working day",
+          "explanation": "The definitions say a working day is Monday to Friday and not a public holiday. The return section says a last working day may be a Saturday or a Sunday, which cannot be true under that definition. A reader cannot tell whether the deadline is a weekday or a weekend day. The IT service desk also works only on working days, so a weekend return is hard to carry out.",
+          "quotes": [
+            "A working day is any day from Monday to Friday that is not a public holiday.",
+            "which for an on-call holder may be a Saturday or a Sunday"
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "No role checks operator invoices for forbidden use",
+          "explanation": "The document requires each operator invoice to be checked for premium-rate calls and paid subscriptions. The sentence is passive and names no role. No other passage gives this check to the IT service desk, the Finance Director or anyone else, so nobody is accountable for it.",
+          "quotes": [
+            "Each operator invoice is checked for premium-rate calls and paid subscriptions."
+          ],
+          "kind": "A06"
+        },
+        {
+          "title": "Finance Director decides on their own negligence",
+          "explanation": "The Finance Director decides whether a lost phone was lost through the holder's negligence. If the Finance Director is the holder, they decide their own case, and the document gives no stand-in for this decision. The excess procedure does name the Managing Director in this case, but the loss section does not.",
+          "quotes": [
+            "A holder whose phone is lost through their own negligence, as the Finance Director decides, pays half the price of the replacement."
+          ],
+          "kind": "A05"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-111-uk-first-aid-kits",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run1/case-111-uk-first-aid-kits/P03",
+    "ended": "done",
+    "cost_usd": 0.033563,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 2091,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 3701
+    },
+    "compare": null,
+    "marker": "e85c491cc97f6a06d38987eb024f44f1",
+    "sent_at": "2026-11-30T16:24:52+00:00",
+    "request_id": "msg_011ChZRX2Cztpk1SLR1VU9YH",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 16.3,
+    "answer": {
+      "findings": [
+        {
+          "title": "Для аптечки третього поверху не визначено складу",
+          "explanation": "Інструкція поширюється на три аптечки, але перелік засобів наведено лише для аптечок **першого і другого** поверхів. Для третього поверху жодне правило не каже, що має бути в аптечці. Тому відповідальний за аптечку третього поверху не може ні звірити її наявність і кількість під час щомісячної перевірки, ні знати, що поповнювати.",
+          "quotes": [
+            "Інструкція поширюється на три аптечки, по одній на кожному з трьох поверхів будівлі.",
+            "Аптечки першого і другого поверхів містять такі засоби."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Запис причини травми до журналу нещасних випадків не має відповідального",
+          "explanation": "Речення вимагає записувати причину травми після кожного використання аптечки, але не вказує, хто це робить. Інші частини інструкції не передають цю дію жодній ролі: працівник лише повідомляє поштою, а відповідальний за аптечку веде журнал аптечки, а не журнал нещасних випадків. Тому ніхто не відповідає за цей запис.",
+          "quotes": [
+            "Після кожного використання аптечки причину травми записують до журналу обліку нещасних випадків."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-112-en-visitors",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run1/case-112-en-visitors/P03",
+    "ended": "done",
+    "cost_usd": 0.03702,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 2698,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2660
+    },
+    "compare": null,
+    "marker": "ed54301bacf88ad81ed467810612ef6c",
+    "sent_at": "2026-11-30T16:24:52+00:00",
+    "request_id": "msg_011ChZRX4BJoF1UMAgSRfdMX",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 17.6,
+    "answer": {
+      "findings": [
+        {
+          "title": "Guests on a Saturday training day are both refused and registered",
+          "explanation": "Section 3 says a guest is registered only during working hours, which are Monday to Friday 08:00 to 17:00, and refused at any other time. Section 8 says a guest at a Saturday training day registers between 08:00 and 10:00 on that Saturday. Saturday is outside working hours, so the receptionist cannot both refuse and register this guest. Section 8 is not marked as an exception to section 3, and the exception in section 2 covers only contractors.",
+          "quotes": [
+            "The receptionist registers a guest only during working hours and refuses entry to a guest at any other time.",
+            "A guest who attends a training day on a Saturday registers at reception between 08:00 and 10:00 on that Saturday."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "\"Working hours\" means the site hours or the hours in the work permit",
+          "explanation": "Section 2 defines working hours as 08:00 to 17:00 Monday to Friday. Section 3 and section 7 use working hours for the hours that the work permit sets for each date. Section 8 says a contractor leaves by \"the end of working hours\" without saying which meaning it uses. A contractor with a permit for later hours may be told to leave at 17:00, or may stay to the permit hour, and both readers believe they obey the document.",
+          "quotes": [
+            "Working hours are 08:00 to 17:00 from Monday to Friday.",
+            "The receptionist registers a contractor only within the working hours named in the work permit and refuses entry to a contractor at any other time.",
+            "A contractor leaves the site by the end of working hours, instead of by 18:00."
+          ],
+          "kind": "A04"
+        },
+        {
+          "title": "Unclear which host the receptionist informs after a handover",
+          "explanation": "Section 4 says that when a host hands the visitor over, the new host is recorded in the visitor register. Section 8 says the receptionist informs the host named in the visit request when a visitor is overdue. After a handover the host in the visit request is the old host, who may have left the site, and the new host is only in the register. One receptionist would call the old host and another would call the new host.",
+          "quotes": [
+            "When the leaving time of a visitor has passed and the badge has not been returned, the receptionist informs the host named in the visit request at once.",
+            "who records that employee in the visitor register as the new host"
+          ],
+          "kind": "A02"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-113-uk-sponsorship-donations",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run1/case-113-uk-sponsorship-donations/P03",
+    "ended": "done",
+    "cost_usd": 0.03684,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 2357,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 3948
+    },
+    "compare": null,
+    "marker": "ce12a6ca8a360a1c1cd1e17717545076",
+    "sent_at": "2026-11-30T16:24:57+00:00",
+    "request_id": "msg_011ChZRXNnjsvf5id6DEjgz2",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 17.5,
+    "answer": {
+      "findings": [
+        {
+          "title": "Немає правила для сукупної суми від 40 000 до 50 000 гривень",
+          "explanation": "Директор вирішує заявки до 40 000 гривень включно, а Комітет — заявки понад 50 000 гривень. Для заявки із сукупною сумою понад 40 000 і до 50 000 гривень включно наказ не визначає, хто ухвалює рішення, тож виконавець не може діяти.",
+          "quotes": [
+            "Рішення щодо заявки із сукупною сумою до 40 000 гривень включно ухвалює директор.",
+            "Рішення щодо заявки із сукупною сумою понад 50 000 гривень ухвалює Комітет з підтримки замість директора."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Директор і Комітет затверджують рішення одне одного",
+          "explanation": "Рішення директора затверджує Комітет, а рішення Комітету затверджує директор. Виходить коло: жодна з цих ролей не має незалежного затвердження, і незрозуміло, коли рішення стає остаточним.",
+          "quotes": [
+            "Рішення директора за цим розділом затверджує Комітет, а рішення Комітету — директор."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Не визначено, хто забезпечує надання підтримки за договором",
+          "explanation": "Речення в безособовій формі вимагає перерахувати кошти, передати товари і надати послуги. Жодна роль не названа відповідальною за ці дії, тому невідомо, хто має їх виконати.",
+          "quotes": [
+            "Перерахування коштів, передачу товарів і надання послуг забезпечують у строки, визначені договором."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-114-en-tile-laying",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run1/case-114-en-tile-laying/P03",
+    "ended": "done",
+    "cost_usd": 0.028307,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 1768,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2895
+    },
+    "compare": null,
+    "marker": "6d93d961cd8edebfdfa7c2142d7dd593",
+    "sent_at": "2026-11-30T16:25:02+00:00",
+    "request_id": "msg_011ChZRXohhSLg19Hx3SfmYK",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 12.9,
+    "answer": {
+      "findings": [
+        {
+          "title": "Two different pot lives for mixed adhesive",
+          "explanation": "One passage says mixed adhesive stays usable for 3 hours after the second mixing. Another says the Tiler discards adhesive that remains 2 hours after the second mixing. A reader cannot tell if adhesive between 2 and 3 hours old may be used or must be thrown away.",
+          "quotes": [
+            "Mixed adhesive stays usable for 3 hours after the second mixing.",
+            "The Tiler discards any adhesive that remains 2 hours after the second mixing ended."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Joint width section redefines \"large tile\" against the definition",
+          "explanation": "The scope defines a large tile as one with a longest side over 300 mm. The joint width section says that a large tile is one of 600 mm or more. A tile of 400 mm is large under the definition and so needs a 10 mm trowel, but it is not large for joint width. The joint width rule then gives it neither 2 mm nor 3 mm clearly.",
+          "quotes": [
+            "A large tile is a tile whose longest side is more than 300 mm",
+            "a large tile here being one of 600 mm or more"
+          ],
+          "kind": "A01"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-115-uk-internal-audit",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run1/case-115-uk-internal-audit/P03",
+    "ended": "done",
+    "cost_usd": 0.038703,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 2548,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 3929
+    },
+    "compare": null,
+    "marker": "e58145878f204de85f85bb7bc3d935c5",
+    "sent_at": "2026-11-30T16:25:05+00:00",
+    "request_id": "msg_011ChZRXzMQ2jDdZ9isMNbci",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 19.0,
+    "answer": {
+      "findings": [
+        {
+          "title": "Генеральний директор затверджує план заходів щодо зауважень до власної діяльності",
+          "explanation": "Якщо аудит виявив зауваження до діяльності самого Генерального директора, план заходів щодо них затверджує він сам. Той самий Генеральний директор потім установлює новий строк, якщо захід не виконано. Ніхто інший не перевіряє його рішення, тож він схвалює власні дії.",
+          "quotes": [
+            "Генеральний директор затверджує план заходів, зокрема щодо зауважень до власної діяльності"
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Термін «зауваження» вжито в двох значеннях",
+          "explanation": "Положення визначає зауваження як порушення або недолік, записані у звіті про аудит. У розділі 5 це слово названо про пояснення і заперечення керівника підрозділу до проєкту звіту, тобто про інше. Читач може сплутати зауваження Служби із зауваженнями керівника підрозділу і діяти за хибним значенням, зокрема щодо плану заходів і закриття зауважень.",
+          "quotes": [
+            "Зауваження означає записане у звіті про аудит порушення або недолік, який Служба виявила під час аудиту.",
+            "Зауваження керівника підрозділу до проєкту звіту керівник Служби розглядає разом із поясненнями."
+          ],
+          "kind": "A04"
+        },
+        {
+          "title": "Не визначено, хто передає копію звіту керівникові підрозділу",
+          "explanation": "Речення в пасивній формі вимагає передати копію звіту про аудит у строк два робочі дні. Жоден розділ не називає роль, яка це робить: звіт надсилає керівник Служби Раді та Генеральному директору, а копію підрозділу ніхто не доручає. Через це строк на подання плану заходів у розділі 6, який рахують від отримання копії, може не початися.",
+          "quotes": [
+            "Копію звіту про аудит передають керівникові структурного підрозділу, у якому Служба провела аудит, протягом двох робочих днів після отримання звіту."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-116-en-meeting-minutes",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run1/case-116-en-meeting-minutes/P03",
+    "ended": "done",
+    "cost_usd": 0.02333,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 1291,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2812
+    },
+    "compare": null,
+    "marker": "a1138bcfa91ebc587534dea15c0af051",
+    "sent_at": "2026-11-30T16:25:08+00:00",
+    "request_id": "msg_011ChZRYDtjhQ9WZY51BREZN",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 10.1,
+    "answer": {
+      "findings": [
+        {
+          "title": "The secretary approves the minutes that the secretary wrote and signed",
+          "explanation": "The secretary prepares and signs the final text. When the chair is absent for two working days, the secretary also approves it. So the same person writes the minutes and approves them, and nobody else checks the result.",
+          "quotes": [
+            "When the chair is absent for those two working days, the secretary approves the minutes instead."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "No circulation rule for meetings held by video link",
+          "explanation": "The standard covers meetings in person and by video link. The draft circulation rule names only meetings held in person. For a video-link meeting, no rule says whether, when or how the draft goes to participants or whether comments are allowed. The approval section depends on the comment period that this rule creates, so a reader cannot tell how to continue.",
+          "quotes": [
+            "The secretary sends the draft minutes of a meeting held in person to all participants by the Organisation's e-mail within three working days after the day of the meeting.",
+            "whether in person or by video link"
+          ],
+          "kind": "A03"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-117-uk-cold-chain-samples",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run1/case-117-uk-cold-chain-samples/P03",
+    "ended": "done",
+    "cost_usd": 0.061273,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 4824,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 3853
+    },
+    "compare": null,
+    "marker": "4f37aa8c474f016c70c483cd66a7a328",
+    "sent_at": "2026-11-30T16:25:10+00:00",
+    "request_id": "msg_011ChZRYMYcPYHBiVHQ6E3Yn",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 34.4,
+    "answer": {
+      "findings": [
+        {
+          "title": "Заступник завідувача не входить до графіка, але у вихідні є черговим лаборантом",
+          "explanation": "Черговий лаборант визначений як особа, яку призначає графік чергувань, а заступника до графіка прямо не включають. Проте розділ 4 робить заступника черговим лаборантом у вихідні дні. Обидва твердження не можуть бути правдивими одночасно, і виконавець не знає, чи заступник має чергувати у вихідні.",
+          "quotes": [
+            "Завідувача лабораторії та його заступника до графіка чергувань не включають.",
+            "У вихідні дні черговим лаборантом є заступник завідувача лабораторії."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Для низькотемпературного морозильника не задано діапазон",
+          "explanation": "Температурне відхилення визначене як показник поза діапазоном, а діапазон — як межі, встановлені в розділі 3. Для низькотемпературного морозильника є лише одна температура, без меж. Черговий лаборант не може визначити, чи показник, наприклад, мінус 78 °C є відхиленням, тому не знає, чи діяти за розділом 5.",
+          "quotes": [
+            "Низькотемпературний морозильник працює за температури мінус 80 °C.",
+            "Діапазон — це межі температури, встановлені для типу сховища в розділі 3."
+          ],
+          "kind": "A03"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-118-en-performance-reviews",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run1/case-118-en-performance-reviews/P03",
+    "ended": "done",
+    "cost_usd": 0.047438,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 3690,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2859
+    },
+    "compare": null,
+    "marker": "3b43da653d81c11ed4b17e97fbeef4d0",
+    "sent_at": "2026-11-30T16:25:14+00:00",
+    "request_id": "msg_011ChZRYfRPiDxgAE39rwo3u",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 26.8,
+    "answer": {
+      "findings": [
+        {
+          "title": "Panel members can decide their own rating",
+          "explanation": "The Calibration Panel is made up of the HR Lead and all heads of departments, and it confirms or replaces the rating of every employee. The only exclusion is for a member who proposed the rating as line manager, so a head of department (or the HR Lead) whose own rating is on the table still votes on it. A role therefore approves its own rating, and the document gives no recusal or stand-in for this case.",
+          "quotes": [
+            "The Calibration Panel consists of the HR Lead and all heads of departments, and answers to the Director General for its decisions.",
+            "A member who proposed a rating as line manager takes no part in the decision on that rating."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "HR Lead alone decides appeals against a rating the HR Lead helped set",
+          "explanation": "The HR Lead is a member of the Calibration Panel and takes part in setting each final rating, including those of heads of departments. For a head of department's appeal, the HR Lead decides alone, with no independent body. The HR Lead is thus the final reviewer of a decision the HR Lead took part in, and no one else reviews it.",
+          "quotes": [
+            "The HR Lead decides an appeal of a head of department alone, instead of the Appeals Committee."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "No role keeps the review forms",
+          "explanation": "The document requires that each review form is kept for three years. It does not say who keeps it, where, or who destroys it afterwards. The passive sentence gives this duty to no role.",
+          "quotes": [
+            "Each review form is kept for three years after 30 April."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-119-uk-social-media",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run1/case-119-uk-social-media/P03",
+    "ended": "done",
+    "cost_usd": 0.03542,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 2221,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 3924
+    },
+    "compare": null,
+    "marker": "5fb020d23f28942591db893afe844371",
+    "sent_at": "2026-11-30T16:25:15+00:00",
+    "request_id": "msg_011ChZRYkwXcT8a2F1aJzTTB",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 15.3,
+    "answer": {
+      "findings": [
+        {
+          "title": "Заступник керівника відділу комунікацій сам погоджує власні дописи й відповіді",
+          "explanation": "Під час відсутності керівника відділу комунікацій його обовʼязки виконує редактор соціальних мереж. Але саме редактор готує дописи та проєкти відповідей, а керівник їх погоджує. Тож у заміщенні редактор **погоджує власні дописи та відповіді**, і незалежного погодження немає.",
+          "quotes": [
+            "На цю заміну директор призначає редактора соціальних мереж.",
+            "Редактор соціальних мереж готує дописи, а керівник відділу комунікацій погоджує кожен допис до публікації.",
+            "У всіх інших випадках редактор соціальних мереж готує проєкт відповіді і того самого робочого дня надсилає його керівникові відділу комунікацій."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Для редактора соціальних мереж немає заміщення",
+          "explanation": "Для директора й керівника відділу комунікацій документ визначає заміну, а для редактора ні. Редактор має строкові обовʼязки: щоробочий перегляд коментарів, зупинка запланованих дописів за тридцять хвилин, відповідь на скарги протягом дня. Якщо редактор відсутній, не зрозуміло, хто це робить.",
+          "quotes": [
+            "Редактор соціальних мереж зупиняє публікацію всіх запланованих дописів протягом тридцяти хвилин після отримання рішення.",
+            "Редактор соціальних мереж щоробочого дня переглядає коментарі в усіх офіційних акаунтах.",
+            "У разі відсутності керівника відділу комунікацій його обовʼязки за цими рекомендаціями виконує працівник, якого директор письмово призначив на цей час."
+          ],
+          "kind": "A03"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-120-en-courier-samples",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run1/case-120-en-courier-samples/P03",
+    "ended": "done",
+    "cost_usd": 0.033105,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 2263,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2834
+    },
+    "compare": null,
+    "marker": "7a9ff00446ed95da1e8334d1b04a0f06",
+    "sent_at": "2026-11-30T16:25:18+00:00",
+    "request_id": "msg_011ChZRYwUYDhzoTnQRCivwf",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 16.7,
+    "answer": {
+      "findings": [
+        {
+          "title": "No rule for an uncollected Frozen box",
+          "explanation": "The section on uncollected boxes covers Ambient boxes (end of collection day) and Chilled boxes (four hours after closing). Frozen boxes are packed on the collection day like Chilled boxes, but no rule says what to do when one is not handed over. The Dispatch Technician cannot tell whether to keep it closed, open it, or return the samples to storage.",
+          "quotes": [
+            "If an Ambient box has not been handed over by the end of the collection day, the Dispatch Technician keeps it closed and books a new collection under the section \"Courier booking\".",
+            "If a Chilled box has not been handed over within four hours after it was closed, the Dispatch Technician opens it, returns the samples to their storage and books a new collection under the section \"Courier booking\"."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "No booking rule for urgent boxes",
+          "explanation": "The booking rule is switched off for a box marked as urgent, but nothing says how an urgent box is booked instead. It is also unclear whether \"This rule\" means only the Monday to Wednesday limit or the whole section, including the service type. The Dispatch Technician cannot tell which collection day or service to book for an urgent Chilled or Frozen box.",
+          "quotes": [
+            "This rule does not apply to a box that the Sample Owner marks as urgent on the dispatch request."
+          ],
+          "kind": "A03"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-121-uk-translation-official-papers",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run1/case-121-uk-translation-official-papers/P03",
+    "ended": "done",
+    "cost_usd": 0.065598,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 5268,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 3807
+    },
+    "compare": null,
+    "marker": "f9c95151f94c0d41d85fc0ad524ae623",
+    "sent_at": "2026-11-30T16:25:18+00:00",
+    "request_id": "msg_011ChZRYxsddynU97eujytRv",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 34.6,
+    "answer": {
+      "findings": [
+        {
+          "title": "Немає правила засвідчення для статуту й довіреності",
+          "explanation": "Сфера Порядку охоплює переклад статуту й довіреності, які запитує іноземний контрагент або банк. Розділ 7 визначає засвідчення лише для документів, що їх подають до органу влади чи суду, і для договору з іноземним контрагентом. Для статуту й довіреності, поданих контрагентові чи банку, немає правила: незрозуміло, хто їх засвідчує, нотаріус чи перекладач. Діловод не може організувати засвідчення.",
+          "quotes": [
+            "статут і довіреність Організації, копію яких запитує іноземний контрагент або іноземний банк.",
+            "Переклад документа, який подають до органу влади або суду, засвідчує нотаріус.",
+            "Переклад договору з іноземним контрагентом, який не подають до органу влади або суду, засвідчує підписом перекладач, який його виконав."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Перевіряльник може перевіряти власний переклад",
+          "explanation": "Перекладача обирають за найнижчою ставкою перекладу, а перевіряльника серед тих самих перекладачів з Переліку за найнижчою ставкою перевірки. Одна особа може мати найнижчі обидві ставки й стати і виконавцем, і перевіряльником. Порядок цього не забороняє й не наказує обрати іншу особу, тож перекладач сам схвалює свою роботу.",
+          "quotes": [
+            "Діловод обирає для заявки того перекладача з потрібної мови, чия ставка перекладу найнижча.",
+            "Переклад перевіряє перекладач з Переліку (далі — перевіряльник).",
+            "Діловод обирає перевіряльника в день розрахунку вартості заявки серед перекладачів з потрібної мови за найнижчою ставкою перевірки, а за однакових ставок перевірки — за вищим місцем у Переліку."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Оплата рахунків не має виконавця",
+          "explanation": "Речення в безособовій формі вимагає оплатити рахунки перекладача й нотаріуса, але не називає роль, яка платить. Також не сказано, кому діловод передає рахунок і запис журналу. Жодна інша норма не доручає оплату певній ролі, тому строк у десять робочих днів ніхто не відповідає виконувати.",
+          "quotes": [
+            "Рахунок перекладача й нотаріуса оплачують протягом десяти робочих днів від дня, коли діловод передав рахунок і запис журналу про передачу перекладу ініціаторові."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-122-en-roof-gutters",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run1/case-122-en-roof-gutters/P03",
+    "ended": "done",
+    "cost_usd": 0.02368,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 1335,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2776
+    },
+    "compare": null,
+    "marker": "6c0b71866be0c0c8c7d8e37252570fcd",
+    "sent_at": "2026-11-30T16:25:24+00:00",
+    "request_id": "msg_011ChZRZNr2tDNNrgqVo9ETo",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 9.9,
+    "answer": {
+      "findings": [
+        {
+          "title": "Gutter work below 2 metres is both work at height and not work at height",
+          "explanation": "Section 1 says all gutter work is work at height whatever the eaves height. Section 4 says work on eaves below 2 metres is not work at height and needs no permit. Section 3 says gutter work does not start without a permit. A reader cannot obey all three passages for eaves under 2 metres.",
+          "quotes": [
+            "All gutter work is treated as work at height, whatever the height of the eaves.",
+            "Gutter work on eaves below 2 metres is not work at height and needs no permit.",
+            "Gutter work does not start without a written permit issued by the site supervisor."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "No role is made responsible for taking equipment out of use and examining it after an accident",
+          "explanation": "The sentence is in the passive voice and names no person. No passage tells whether the site supervisor, the safety officer or someone else removes the equipment from use. No passage says who examines it, or who decides it may be used again.",
+          "quotes": [
+            "After an accident, the access equipment is taken out of use until it has been examined."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-101-uk-remote-work",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run2/case-101-uk-remote-work/P03",
+    "ended": "done",
+    "cost_usd": 0.027288,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 2349,
+      "cache_read_input_tokens": 3983,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "ecbfd68844ddf44152705ac4af76c032",
+    "sent_at": "2026-11-30T16:25:53+00:00",
+    "request_id": "msg_011ChZRbX1xwHoXHPQXN1taj",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 17.1,
+    "answer": {
+      "findings": [
+        {
+          "title": "Різні ліміти днів дистанційної роботи на тиждень",
+          "explanation": "Розділ 3 дозволяє зазначити в заяві не більше трьох днів на тиждень. Розділ 4 дозволяє працювати дистанційно до чотирьох днів на тиждень. Працівник і керівник не можуть знати, скільки днів дозволено, бо обидві норми не можуть бути істинними.",
+          "quotes": [
+            "Працівник зазначає в заяві не більше трьох робочих днів на тиждень і період не довший за дванадцять місяців.",
+            "Працівник може працювати дистанційно до чотирьох днів на тиждень."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Термін «службові документи» має два значення",
+          "explanation": "У розділі 1 службові документи — це будь-які паперові та електронні документи, створені або отримані під час роботи. У розділі 7 службовий документ названо документом з позначкою «Для службового користування». Працівник може не повідомити про втрату звичайного службового документа, вважаючи, що вимога стосується лише документів з позначкою.",
+          "quotes": [
+            "Службові документи в цій Політиці означають будь-які паперові та електронні документи, які працівник створив або отримав під час виконання трудових обовʼязків.",
+            "Про втрату ноутбука або службового документа, тобто документа з позначкою «Для службового користування», працівник повідомляє фахівця з інформаційної безпеки протягом двох годин після виявлення."
+          ],
+          "kind": "A04"
+        },
+        {
+          "title": "Незрозуміло, на які вимоги поширюється виняток для одного дня на тиждень",
+          "explanation": "Фраза «Ці вимоги» стоїть після двох правил про паперові документи, але розділ містить також правила про електронні документи, знищення та повідомлення про втрату. Читач не може визначити, чи звільнений такий працівник лише від зберігання вдома, чи також від заборони виносити документи «Для службового користування», чи від усього розділу 7. Двоє уважних читачів дадуть різні відповіді.",
+          "quotes": [
+            "Ці вимоги не поширюються на працівника, який працює дистанційно один день на тиждень."
+          ],
+          "kind": "A02"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-102-en-conflict-of-interest",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run2/case-102-en-conflict-of-interest/P03",
+    "ended": "done",
+    "cost_usd": 0.032944,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 2927,
+      "cache_read_input_tokens": 2841,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "b613315153f042c0f4a13d7248f6b7c6",
+    "sent_at": "2026-11-30T16:25:53+00:00",
+    "request_id": "msg_011ChZRbWzESo6gjCMoNe69o",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 21.5,
+    "answer": {
+      "findings": [
+        {
+          "title": "Time limit for putting measures into effect is unclear",
+          "explanation": "The line manager must put measures into effect \"within the period above\", but the text above names two different periods: the 10 working days for the decision, and the period the decision sets for ending an interest. One careful reader would act within 10 working days of receipt. Another would use the period in the decision, and no period is set for measures that are not about ending an interest.",
+          "quotes": [
+            "The line manager puts the measures into effect within the period above"
+          ],
+          "kind": "A02"
+        },
+        {
+          "title": "No role is named to record and follow up late declarations",
+          "explanation": "The document requires that a late declaration is recorded as late and followed up with the employee. The sentence is passive and no passage gives either action to a role. The Ethics Officer's register duties list only the post, the kind of declaration, the date of receipt, and the decision, so no role clearly owns the recording or the follow-up.",
+          "quotes": [
+            "A late declaration is recorded as late and followed up with the employee."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-103-uk-whistleblowing",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run2/case-103-uk-whistleblowing/P03",
+    "ended": "done",
+    "cost_usd": 0.064271,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 6048,
+      "cache_read_input_tokens": 3908,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "c613d6e170ae3f4ceadd0586587f5f85",
+    "sent_at": "2026-11-30T16:25:53+00:00",
+    "request_id": "msg_011ChZRbX1hwF6tubs1YpV57",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 42.1,
+    "answer": {
+      "findings": [
+        {
+          "title": "Уповноважений сам розглядає заперечення проти власного висновку",
+          "explanation": "Висновок готує Уповноважений. Заперечення заявника щодо цього висновку розглядає **той самий Уповноважений**, а слово «сам» це підкреслює. Тому він перевіряє й підтверджує власну дію, і жодна незалежна роль цього не контролює. У випадках із розділу 7 те саме стосується Голови наглядової ради, який виконує обов’язки Уповноваженого.",
+          "quotes": [
+            "Заперечення заявника щодо висновку розглядає сам Уповноважений."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Не визначено, хто інформує заявника про вжиті заходи через шість місяців",
+          "explanation": "Речення без виконавця вимагає дії: повідомити заявника про вжиті заходи через шість місяців після рішення. Попереднє речення покладає інформування про рішення на Уповноваженого, але це нове інформування жодна норма не закріплює за якоюсь роллю. Тому читач не знає, хто його виконує, і ніхто за нього не відповідає.",
+          "quotes": [
+            "Через шість місяців після рішення заявника інформують про вжиті заходи."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-104-en-personal-data-requests",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run2/case-104-en-personal-data-requests/P03",
+    "ended": "done",
+    "cost_usd": 0.017618,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 1394,
+      "cache_read_input_tokens": 2883,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "657daaab27cb7e56951b7947398cf50d",
+    "sent_at": "2026-11-30T16:25:53+00:00",
+    "request_id": "msg_011ChZRbX1TnYBMe58PoRm1t",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 10.4,
+    "answer": {
+      "findings": [
+        {
+          "title": "Two different review periods for a refusal",
+          "explanation": "Section 6 tells the Records Clerk to state a right to ask for review within **14 days**. Section 7 gives the requester **20 days** from the day the refusal is sent. A requester told 14 days may think the right ends earlier than the rules say, and the Records Clerk cannot obey both values.",
+          "quotes": [
+            "stating the reason and the right to ask for a review within 14 days under section 7",
+            "within 20 days of the day the refusal is sent"
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "No rule for carrying out a granted erasure request",
+          "explanation": "The scope includes erasure requests, and section 6 covers refusing them. Section 7 says how to carry out a granted access request and a granted correction request, but says nothing about a granted erasure request. No role is told to delete the data, to confirm the deletion, or to say when it must be done, so the reader cannot act.",
+          "quotes": [
+            "For a granted access request, the Records Clerk sends the copy in electronic form.",
+            "An erasure request asks the Organisation to delete the personal data held about the requester."
+          ],
+          "kind": "A03"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-105-uk-petty-cash",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run2/case-105-uk-petty-cash/P03",
+    "ended": "done",
+    "cost_usd": 0.060253,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 5647,
+      "cache_read_input_tokens": 3834,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "429e22de00346a5e997344cbe4caeaf6",
+    "sent_at": "2026-11-30T16:25:53+00:00",
+    "request_id": "msg_011ChZRbX2Ct1FnqEywwtJpJ",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 38.8,
+    "answer": {
+      "findings": [
+        {
+          "title": "Два різні строки подання звіту за аванс",
+          "explanation": "Розділ «Звіт за аванс» вимагає подати звіт протягом **п'яти** робочих днів після отримання авансу. Розділ «Щомісячний підрахунок» дозволяє подати його не пізніше **десяти** робочих днів. Працівник, який подав звіт на сьомий день, виконує одне правило і порушує інше. Від цього залежить і те, які аванси головний бухгалтер внесе в акт як прострочені.",
+          "quotes": [
+            "Працівник протягом п'яти робочих днів після дня отримання авансу подає головному бухгалтерові звіт разом з документами, що підтверджують витрати.",
+            "Звіт за аванс працівник подає не пізніше десяти робочих днів після отримання авансу."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Термін «аванс» вжито ще й для аванса в рахунок зарплати",
+          "explanation": "Документ визначає аванс як готівку з каси на витрати в інтересах Організації, за яку подається звіт. Речення про аванс у рахунок заробітної плати називає цим словом виплату зарплати за першу половину місяця. Така виплата не є готівкою з каси на витрати, і звіт за неї не подається. Читач може застосувати до зарплати правила про заяву, ордер, підписи й звіт.",
+          "quotes": [
+            "Аванс — це готівка, яку працівник отримує з каси на витрати в інтересах Організації і за яку він подає звіт.",
+            "Аванс у рахунок заробітної плати працівник отримує разом із заробітною платою за першу половину місяця."
+          ],
+          "kind": "A04"
+        },
+        {
+          "title": "Головний бухгалтер і фінансовий директор схвалюють дії одне одного",
+          "explanation": "За загальним правилом головний бухгалтер підписує ордери на аванси і перевіряє звіти всіх працівників, зокрема фінансового директора. Коли аванс чи звіт стосується головного бухгалтера, його дії виконує фінансовий директор. Отже, головний бухгалтер вирішує щодо авансу й звіту фінансового директора, а фінансовий директор вирішує щодо авансу й звіту головного бухгалтера. Виходить коло, яке ніщо не розриває. Для авансу до 5 000 гривень кожен з них один самостійно вирішує питання іншого.",
+          "quotes": [
+            "Головний бухгалтер протягом двох робочих днів після отримання заяви складає і підписує видатковий ордер або письмово відмовляє працівникові із зазначенням підстави.",
+            "Якщо аванс отримує головний бухгалтер, усі дії головного бухгалтера за цим розділом виконує замість нього фінансовий директор, а якщо аванс перевищує 5 000 гривень, другий підпис у той самий строк ставить директор Організації.",
+            "Головний бухгалтер протягом трьох робочих днів після отримання звіту перевіряє його, письмово визначає суму підтверджених витрат і того самого дня повідомляє цю суму працівникові.",
+            "Якщо звіт подає головний бухгалтер, усі дії головного бухгалтера за цим розділом щодо цього звіту виконує замість нього фінансовий директор."
+          ],
+          "kind": "A05"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-106-en-internships",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run2/case-106-en-internships/P03",
+    "ended": "done",
+    "cost_usd": 0.019873,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 1620,
+      "cache_read_input_tokens": 2826,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "7c62bf71a9b1257b7117c644a14527d5",
+    "sent_at": "2026-11-30T16:25:53+00:00",
+    "request_id": "msg_011ChZRbWwFdWUgdRmJGGeBq",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 11.9,
+    "answer": {
+      "findings": [
+        {
+          "title": "Stipend rates do not cover an internship of 9 weeks",
+          "explanation": "Section 3 allows any whole number of weeks from 4 to 26. The stipend bands cover 4 to 8, 10 to 16 and 17 to 26 weeks, so 9 weeks falls in no band. For a 9-week internship, or an extension that ends at 9 weeks, the Payroll Officer has no rate to pay.",
+          "quotes": [
+            "For 4 to 8 weeks inclusive, the rate is 300 crowns per week.",
+            "For 10 to 16 weeks inclusive, the rate is 350 crowns per week.",
+            "An internship lasts a whole number of weeks, no fewer than 4 and no more than 26."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "\"Approving officer\" is used for the head of the host department",
+          "explanation": "Section 2 defines the approving officer as the People Team Lead, or the Operations Director for the People Team. Section 5 calls the head of the host department the \"approving officer\" for the learning plan. A reader cannot tell whether the People Team Lead or the department head approves the plan. Section 5 also says the approving officer must not be the department head in the Section 2 sense.",
+          "quotes": [
+            "The head of the host department, as approving officer, approves the learning plan",
+            "The approving officer is the People Team Lead, except for an internship hosted by the People Team, where the approving officer is the Operations Director instead."
+          ],
+          "kind": "A04"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-107-uk-generator-test",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run2/case-107-uk-generator-test/P03",
+    "ended": "done",
+    "cost_usd": 0.031974,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 2819,
+      "cache_read_input_tokens": 3839,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "eacf055043542a87e1b6f8503d029740",
+    "sent_at": "2026-11-30T16:25:53+00:00",
+    "request_id": "msg_011ChZRbX1i2wwreJdDN54Rb",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 19.9,
+    "answer": {
+      "findings": [
+        {
+          "title": "Дві різні тривалості роботи під навантаженням: 30 і 45 хвилин",
+          "explanation": "Розділ про випробування під навантаженням вимагає рівно 30 хвилин роботи під навантаженням. Розділ про зупинку велить перемикати живлення на мережу лише після 45 хвилин. Електрик не може виконати обидві вимоги: перемкнувши після 30 хвилин, він порушить розділ про зупинку, а після 45 хвилин порушить слово «рівно 30».",
+          "quotes": [
+            "Генератор працює під навантаженням щита Щ-2 рівно 30 хвилин.",
+            "Після 45 хвилин роботи під навантаженням черговий електрик перемикає живлення щита Щ-2 з генератора на мережу."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Незрозуміло, які вимоги не застосовуються до повторного випробування",
+          "explanation": "Речення «Ці вимоги» стоїть в кінці розділу про періодичність і може означати день і час (перший вівторок, 10:00–12:00), повідомлення керівників підрозділів, призначення нового дня або все разом. Розділ про відхилення при цьому велить проводити повторне випробування «повністю за цією інструкцією». Два уважні читачі по-різному вирішать, чи треба заздалегідь повідомляти керівників підрозділів про повторне випробування і чи дотримуватися часового вікна.",
+          "quotes": [
+            "Ці вимоги не застосовуються до повторного випробування.",
+            "Повторне випробування черговий електрик проводить у день, який призначив головний енергетик, повністю за цією інструкцією."
+          ],
+          "kind": "A02"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-108-en-boiler-room-inspection",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run2/case-108-en-boiler-room-inspection/P03",
+    "ended": "done",
+    "cost_usd": 0.026159,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 2248,
+      "cache_read_input_tokens": 2890,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "03f5eac8f60fa70419ca9dcda80a8460",
+    "sent_at": "2026-11-30T16:25:53+00:00",
+    "request_id": "msg_011ChZRbX1DuSrb1UGPuWAzw",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 16.5,
+    "answer": {
+      "findings": [
+        {
+          "title": "Pressure below 1.5 bar is not covered",
+          "explanation": "Section 3 gives a within-limits range of 1.5 to 3.0 bar but names only a pressure above 3.0 bar as out-of-limit. A running boiler reading below 1.5 bar is neither within limits nor out-of-limit. The inspector has no rule telling whether to take a second reading, shut down or continue. The temperature rule covers both sides, so the pressure rule is the one with the hole.",
+          "quotes": [
+            "The pressure of a running boiler is within limits from 1.5 bar to 3.0 bar, both values included.",
+            "A pressure above 3.0 bar is an out-of-limit reading."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Immediate shutdown temperature lies inside the allowed range",
+          "explanation": "Section 3 says any flow temperature from 60 °C to 85 °C is within limits. Section 6 orders an immediate shutdown on a first reading above 80 °C. A reading of 82 °C is within limits under one passage and requires an immediate shutdown under the other, so the reader cannot obey both.",
+          "quotes": [
+            "The flow temperature of a running boiler is within limits from 60 °C to 85 °C, both values included.",
+            "On a first reading above 3.5 bar or above 80 °C, the inspector shuts the boiler down at once instead of waiting for a second reading."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "No role stores the completed logbooks",
+          "explanation": "The document requires each completed logbook to be stored for five years. The sentence is passive and names no role. The facilities engineer only keeps the current logbook on the shelf, so no one is responsible for the storage after completion.",
+          "quotes": [
+            "Each completed logbook is stored for five years after its last entry."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-109-uk-training-budget",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run2/case-109-uk-training-budget/P03",
+    "ended": "done",
+    "cost_usd": 0.072797,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 6900,
+      "cache_read_input_tokens": 3970,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "b9520777e19add1fae11dc9758293343",
+    "sent_at": "2026-11-30T16:26:03+00:00",
+    "request_id": "msg_011ChZRcJ8bW1ADgjEAW5RV1",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 47.6,
+    "answer": {
+      "findings": [
+        {
+          "title": "Для заявок на конференцію є два різні строки передачі до фінансового відділу",
+          "explanation": "Конференція — це вид навчання з розділу 3, тож для заявки на конференцію вартістю понад 5000 гривень діють обидва правила. Одне вимагає передати заявку в день погодження, друге — лише після підписання договору, який готують уже після погодження. Виконати обидва правила одночасно неможливо, а пріоритету між ними документ не встановлює.",
+          "quotes": [
+            "Заявку на конференцію відділ персоналу передає до фінансового відділу в день погодження.",
+            "відділ персоналу передає до фінансового відділу протягом 2 робочих днів від дня, коли договір, передбачений розділом 7, підписали директор і працівник"
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Керівник відділу персоналу сам розраховує власне відшкодування",
+          "explanation": "Для всіх працівників суму відшкодування розраховує відділ персоналу, а для керівника цього відділу — він сам. Так одна особа визначає розмір власного боргу перед Організацією, і ніхто незалежний цей розрахунок не перевіряє. Те саме стосується й повідомлення директора про несплату, яке керівник мав би подати про себе.",
+          "quotes": [
+            "Відшкодування керівника відділу персоналу розраховує він сам."
+          ],
+          "kind": "A05"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-110-en-company-phones",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run2/case-110-en-company-phones/P03",
+    "ended": "done",
+    "cost_usd": 0.025958,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 2229,
+      "cache_read_input_tokens": 2775,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "afafd23de5cf6eb03f088299fc4130b8",
+    "sent_at": "2026-11-30T16:26:05+00:00",
+    "request_id": "msg_011ChZRcPWngXpXxtgDeWc9K",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 15.0,
+    "answer": {
+      "findings": [
+        {
+          "title": "Holder pays half of a replacement, but the Organisation bears all replacement costs",
+          "explanation": "One passage makes the holder pay half the price of a replacement after negligent loss. Another says the Organisation bears the cost of every replacement. A reader who obeys one breaks the other.",
+          "quotes": [
+            "A holder whose phone is lost through their own negligence, as the Finance Director decides, pays half the price of the replacement.",
+            "The Organisation bears the cost of every repair and every replacement."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Last working day may be a weekend, against the definition of working day",
+          "explanation": "The document defines a working day as Monday to Friday, not a public holiday. The return rule says an on-call holder's last working day may be a Saturday or Sunday. This does not follow the definition, so the return deadline is unclear and the passage breaks the definition.",
+          "quotes": [
+            "A working day is any day from Monday to Friday that is not a public holiday.",
+            "which for an on-call holder may be a Saturday or a Sunday"
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Finance Director decides own negligence when they are the holder",
+          "explanation": "The Finance Director decides whether a holder lost a phone through negligence. The stand-in rule for the case where the Finance Director is the holder only covers the monthly plan limit section. If the Finance Director loses their own phone, they decide their own negligence and their own payment. The same gap exists for the deductions from the holder's pay, which the Finance Director carries out.",
+          "quotes": [
+            "A holder whose phone is lost through their own negligence, as the Finance Director decides, pays half the price of the replacement.",
+            "When the holder is the Finance Director, the Managing Director receives the statement and the explanation and makes the decision instead."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "No role is assigned to check operator invoices",
+          "explanation": "The sentence requires a check of each operator invoice for premium-rate calls and paid subscriptions. It is in the passive voice and names no role. No other passage gives this check to anyone, and no passage says what happens when a prohibited charge is found.",
+          "quotes": [
+            "Each operator invoice is checked for premium-rate calls and paid subscriptions."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-111-uk-first-aid-kits",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run2/case-111-uk-first-aid-kits/P03",
+    "ended": "done",
+    "cost_usd": 0.02595,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 2218,
+      "cache_read_input_tokens": 3701,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "e85c491cc97f6a06d38987eb024f44f1",
+    "sent_at": "2026-11-30T16:26:09+00:00",
+    "request_id": "msg_011ChZRcjFhSGLh5eDVwWnQT",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 16.9,
+    "answer": {
+      "findings": [
+        {
+          "title": "Для аптечки третього поверху не визначено складу",
+          "explanation": "Інструкція поширюється на три аптечки, по одній на кожному поверсі. Але склад визначено лише для аптечок першого і другого поверхів. Відповідальний за третій поверх не може звірити аптечку з переліком під час щомісячної перевірки, а також не знає, що можна класти до аптечки, бо заборонено класти засоби поза переліком.",
+          "quotes": [
+            "Інструкція поширюється на три аптечки, по одній на кожному з трьох поверхів будівлі.",
+            "Аптечки першого і другого поверхів містять такі засоби."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Запис причини травми не закріплено за жодною роллю",
+          "explanation": "Речення в безособовій формі вимагає записувати причину травми до журналу обліку нещасних випадків. Жоден інший розділ не каже, хто саме це робить: працівник, відповідальний за аптечку чи хтось інший. Тому ніхто не відповідає за цей запис.",
+          "quotes": [
+            "Після кожного використання аптечки причину травми записують до журналу обліку нещасних випадків."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-112-en-visitors",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run2/case-112-en-visitors/P03",
+    "ended": "done",
+    "cost_usd": 0.027716,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 2406,
+      "cache_read_input_tokens": 2660,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "ed54301bacf88ad81ed467810612ef6c",
+    "sent_at": "2026-11-30T16:26:10+00:00",
+    "request_id": "msg_011ChZRcmnVPmVwAU3brmfrh",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 20.5,
+    "answer": {
+      "findings": [
+        {
+          "title": "Saturday guest registration conflicts with the working-hours rule",
+          "explanation": "Section 3 lets the receptionist register a guest only in working hours, which are Monday to Friday. Section 8 tells a guest to register on a Saturday between 08:00 and 10:00. A receptionist who follows section 3 must refuse the Saturday training guest, and one who follows section 8 must admit the guest. Section 8 is not marked as an exception to section 3.",
+          "quotes": [
+            "The receptionist registers a guest only during working hours and refuses entry to a guest at any other time.",
+            "A guest who attends a training day on a Saturday registers at reception between 08:00 and 10:00 on that Saturday."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "\"Working hours\" is defined one way and used for a different thing in the contractor rules",
+          "explanation": "Section 2 defines working hours as 08:00 to 17:00 Monday to Friday. Sections 3 and 7 use the same term for hours that the work permit names for each date, and these may differ from the defined hours. The contractor's leaving time \"by the end of working hours\" can therefore mean 17:00 or the end of the permit hours. Two readers would send the contractor away at different times.",
+          "quotes": [
+            "Working hours are 08:00 to 17:00 from Monday to Friday.",
+            "The receptionist registers a contractor only within the working hours named in the work permit and refuses entry to a contractor at any other time.",
+            "A contractor leaves the site by the end of working hours, instead of by 18:00."
+          ],
+          "kind": "A04"
+        },
+        {
+          "title": "Unclear which host the receptionist informs after a host handover",
+          "explanation": "Section 4 lets a host hand the visitor to another employee, who is recorded in the visitor register as the new host. Section 8 says the receptionist informs the host named in the visit request when the leaving time has passed. After a handover, the visit request still names the original host, who may have left the site. One reader would call the original host, and another would call the new host from the register.",
+          "quotes": [
+            "the receptionist informs the host named in the visit request at once.",
+            "informs the receptionist, who records that employee in the visitor register as the new host."
+          ],
+          "kind": "A02"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-113-uk-sponsorship-donations",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run2/case-113-uk-sponsorship-donations/P03",
+    "ended": "done",
+    "cost_usd": 0.027215,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 2342,
+      "cache_read_input_tokens": 3948,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "ce12a6ca8a360a1c1cd1e17717545076",
+    "sent_at": "2026-11-30T16:26:13+00:00",
+    "request_id": "msg_011ChZRcyhc92gRk8u7cr5X6",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 15.9,
+    "answer": {
+      "findings": [
+        {
+          "title": "Заявки із сукупною сумою від 40 000 до 50 000 гривень не мають рішення",
+          "explanation": "Директор вирішує заявки до 40 000 гривень включно, а Комітет — заявки понад 50 000 гривень. Для сукупної суми понад 40 000 і до 50 000 гривень включно жодне правило не називає, хто ухвалює рішення. Виконавець за наказом не може передати таку заявку на рішення.",
+          "quotes": [
+            "Рішення щодо заявки із сукупною сумою до 40 000 гривень включно ухвалює директор.",
+            "Рішення щодо заявки із сукупною сумою понад 50 000 гривень ухвалює Комітет з підтримки замість директора."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Директор і Комітет затверджують рішення один одного",
+          "explanation": "Рішення директора затверджує Комітет, а рішення Комітету затверджує директор. Це коло: жодна сторона не має остаточного рішення, і незрозуміло, чи набуває рішення чинності до затвердження. Наприклад, рішення Комітету про заявку понад 50 000 гривень затверджує директор, якого воно замінило.",
+          "quotes": [
+            "Рішення директора за цим розділом затверджує Комітет, а рішення Комітету — директор."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Не визначено, хто забезпечує перерахування коштів, передачу товарів і надання послуг",
+          "explanation": "Речення вимагає перерахувати кошти, передати товари й надати послуги, але не називає ні посаду, ні підрозділ, відповідальні за ці дії. Жоден інший пункт наказу не покладає ці дії на конкретну роль. Тому договір може бути підписаний, а виконання підтримки ніхто не зобовʼязаний забезпечити.",
+          "quotes": [
+            "Перерахування коштів, передачу товарів і надання послуг забезпечують у строки, визначені договором."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-114-en-tile-laying",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run2/case-114-en-tile-laying/P03",
+    "ended": "done",
+    "cost_usd": 0.02168,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 1800,
+      "cache_read_input_tokens": 2895,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "6d93d961cd8edebfdfa7c2142d7dd593",
+    "sent_at": "2026-11-30T16:26:14+00:00",
+    "request_id": "msg_011ChZRd6tChGyGmKp6qj5ZW",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 11.9,
+    "answer": {
+      "findings": [
+        {
+          "title": "Two different usable times for mixed adhesive",
+          "explanation": "One passage says mixed adhesive stays usable for **3 hours** after the second mixing. Another says the Tiler discards adhesive that remains **2 hours** after the second mixing ended. A Tiler cannot tell whether adhesive that is 2.5 hours old is usable or must be thrown away.",
+          "quotes": [
+            "Mixed adhesive stays usable for 3 hours after the second mixing.",
+            "The Tiler discards any adhesive that remains 2 hours after the second mixing ended."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "\"Large tile\" is defined with two different sizes",
+          "explanation": "The scope defines a large tile as one with a longest side over 300 mm. The joint width section uses \"large tile\" for tiles of 600 mm or more. A tile of 400 mm is large under the first definition and not large under the second. The Tiler cannot tell whether to use 3 mm or 2 mm joints, which also leaves the trowel choice and the floor starting corner unclear for such tiles.",
+          "quotes": [
+            "A large tile is a tile whose longest side is more than 300 mm, and a small tile is a tile whose longest side is 300 mm or less.",
+            "a large tile here being one of 600 mm or more"
+          ],
+          "kind": "A04"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-115-uk-internal-audit",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run2/case-115-uk-internal-audit/P03",
+    "ended": "done",
+    "cost_usd": 0.037003,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 3321,
+      "cache_read_input_tokens": 3929,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "e58145878f204de85f85bb7bc3d935c5",
+    "sent_at": "2026-11-30T16:26:20+00:00",
+    "request_id": "msg_011ChZRdVhPuUW1eiBDX4tDb",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 21.9,
+    "answer": {
+      "findings": [
+        {
+          "title": "Генеральний директор затверджує план заходів щодо зауважень до власної діяльності",
+          "explanation": "Генеральний директор затверджує план заходів, і це прямо охоплює зауваження до його власної діяльності. Отже, він сам схвалює заходи щодо власних недоліків. Жодна інша роль не перевіряє і не затверджує такий план, тому незалежного погодження немає.",
+          "quotes": [
+            "Генеральний директор затверджує план заходів, зокрема щодо зауважень до власної діяльності, протягом п’яти робочих днів після його отримання і надсилає керівникові Служби."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Не вказано, хто передає копію звіту керівникові підрозділу",
+          "explanation": "Речення в безособовій формі вимагає передати копію звіту керівникові підрозділу, але не називає того, хто це робить. Також незрозуміло, хто саме отримує звіт, від моменту отримання якого рахується строк. Від цієї копії залежить десятиденний строк подання плану заходів у розділі 6, тому ніхто не відповідає за початок процедури усунення зауважень.",
+          "quotes": [
+            "Копію звіту про аудит передають керівникові структурного підрозділу, у якому Служба провела аудит, протягом двох робочих днів після отримання звіту."
+          ],
+          "kind": "A06"
+        },
+        {
+          "title": "Термін «зауваження» вжито в іншому значенні, ніж у визначенні",
+          "explanation": "У розділі 1 зауваження — це порушення або недолік, які Служба записала у звіті. У розділі 5 «зауваження керівника підрозділу» означає заперечення чи коментарі підрозділу до проєкту звіту. Виконавець може сплутати їх із зауваженнями за розділом 6 і діяти за неправильним значенням.",
+          "quotes": [
+            "Зауваження означає записане у звіті про аудит порушення або недолік, який Служба виявила під час аудиту.",
+            "Зауваження керівника підрозділу до проєкту звіту керівник Служби розглядає разом із поясненнями."
+          ],
+          "kind": "A04"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-116-en-meeting-minutes",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run2/case-116-en-meeting-minutes/P03",
+    "ended": "done",
+    "cost_usd": 0.017201,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 1353,
+      "cache_read_input_tokens": 2812,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "a1138bcfa91ebc587534dea15c0af051",
+    "sent_at": "2026-11-30T16:26:26+00:00",
+    "request_id": "msg_011ChZRdyiNLpQHfvqWMbqdf",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 9.7,
+    "answer": {
+      "findings": [
+        {
+          "title": "Secretary approves minutes that the secretary signed",
+          "explanation": "If the chair is absent for two working days, the secretary approves the minutes. The secretary prepared and signed the final text, so the secretary approves their own work. No independent check remains in that case.",
+          "quotes": [
+            "When the chair is absent for those two working days, the secretary approves the minutes instead."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "No circulation rule for meetings held by video link",
+          "explanation": "The standard covers meetings in person and by video link, and both need minutes. The rule on sending the draft and the comment period applies only to a meeting held in person. For a video-link meeting, the secretary does not know when or how to send the draft, and the later approval deadlines depend on that comment period.",
+          "quotes": [
+            "It applies to every meeting that employees of the Organisation hold in the course of their work, whether in person or by video link.",
+            "The secretary sends the draft minutes of a meeting held in person to all participants by the Organisation's e-mail within three working days after the day of the meeting."
+          ],
+          "kind": "A03"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-117-uk-cold-chain-samples",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run2/case-117-uk-cold-chain-samples/P03",
+    "ended": "done",
+    "cost_usd": 0.047295,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 4351,
+      "cache_read_input_tokens": 3853,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "4f37aa8c474f016c70c483cd66a7a328",
+    "sent_at": "2026-11-30T16:26:26+00:00",
+    "request_id": "msg_011ChZRdyjMqXoQmbtEhL55t",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 30.8,
+    "answer": {
+      "findings": [
+        {
+          "title": "Заступник завідувача є черговим лаборантом у вихідні, хоча його виключено з графіка чергувань",
+          "explanation": "Черговий лаборант визначений як лаборант, якого призначає графік чергувань, а заступника до графіка не включають. Інший пункт прямо називає заступника черговим лаборантом у вихідні. Виконавець не може дотриматися обох правил одночасно.",
+          "quotes": [
+            "Завідувача лабораторії та його заступника до графіка чергувань не включають.",
+            "У вихідні дні черговим лаборантом є заступник завідувача лабораторії."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Заступник у вихідні перевіряє і вирішує щодо власних дій",
+          "explanation": "У вихідні заступник є черговим лаборантом: записує показники, позначає зразки та переносить їх. За відсутності завідувача він виконує і всі обов'язки завідувача, тобто підписує журнал температури, який сам вів, і вирішує, придатні чи непридатні зразки, які сам позначив. Так заступник схвалює власні дії, а незалежної перевірки немає.",
+          "quotes": [
+            "За відсутності завідувача лабораторії всі його обов'язки за цією процедурою виконує заступник завідувача лабораторії.",
+            "У вихідні дні черговим лаборантом є заступник завідувача лабораторії.",
+            "Завідувач лабораторії щопонеділка перевіряє записи за попередній тиждень і підписує журнал температури."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Для низькотемпературного морозильника не встановлено діапазон",
+          "explanation": "Діапазон визначено як межі температури, встановлені в розділі 3. Для низькотемпературного морозильника вказано лише одну температуру без меж. Лаборант не може визначити, чи є показник, наприклад мінус 78 °C, температурним відхиленням, і чи діяти за розділом 5.",
+          "quotes": [
+            "Низькотемпературний морозильник працює за температури мінус 80 °C.",
+            "Діапазон — це межі температури, встановлені для типу сховища в розділі 3."
+          ],
+          "kind": "A03"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-118-en-performance-reviews",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run2/case-118-en-performance-reviews/P03",
+    "ended": "done",
+    "cost_usd": 0.035906,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 3223,
+      "cache_read_input_tokens": 2859,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "3b43da653d81c11ed4b17e97fbeef4d0",
+    "sent_at": "2026-11-30T16:26:29+00:00",
+    "request_id": "msg_011ChZRe9mrmMCMrksneGSBh",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 23.0,
+    "answer": {
+      "findings": [
+        {
+          "title": "Panel members can vote on their own rating",
+          "explanation": "The Calibration Panel is made up of the HR Lead and all heads of departments, and it sets the final rating of each employee. The only recusal is for a member who proposed the rating as line manager. A head of department (or the HR Lead, if in scope) who is rated is not excluded from the vote on their own rating, so the panel approves its own members' ratings. The document does not say how this case is handled.",
+          "quotes": [
+            "The Calibration Panel consists of the HR Lead and all heads of departments, and answers to the Director General for its decisions.",
+            "A member who proposed a rating as line manager takes no part in the decision on that rating."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "HR Lead alone reviews a head's rating that the HR Lead helped decide",
+          "explanation": "The HR Lead sits on the Calibration Panel, which sets the final rating of a head of department. If that head appeals, the HR Lead decides the appeal alone, with no independent body. The HR Lead therefore reviews a decision the HR Lead took part in, and the appeal is not independent.",
+          "quotes": [
+            "The HR Lead decides an appeal of a head of department alone, instead of the Appeals Committee."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "No role is assigned to keep the review forms",
+          "explanation": "The document requires review forms to be kept for three years, but the sentence is in the passive voice and names no role. No other passage gives the keeping of forms to the HR Lead or anyone else. A reader cannot tell who must keep them.",
+          "quotes": [
+            "Each review form is kept for three years after 30 April."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-119-uk-social-media",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run2/case-119-uk-social-media/P03",
+    "ended": "done",
+    "cost_usd": 0.027732,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 2394,
+      "cache_read_input_tokens": 3924,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "5fb020d23f28942591db893afe844371",
+    "sent_at": "2026-11-30T16:26:30+00:00",
+    "request_id": "msg_011ChZReHbepuGV4SZGNsCwH",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 16.5,
+    "answer": {
+      "findings": [
+        {
+          "title": "Заступник керівника відділу комунікацій — редактор — сам погоджує власні дописи й відповіді",
+          "explanation": "Під час відсутності керівника відділу комунікацій його обовʼязки виконує редактор соціальних мереж. Але керівник погоджує дописи і проєкти відповідей, які готує саме редактор. Тому заступник-редактор погоджує власну роботу, і незалежного погодження немає.",
+          "quotes": [
+            "На цю заміну директор призначає редактора соціальних мереж.",
+            "Редактор соціальних мереж готує дописи, а керівник відділу комунікацій погоджує кожен допис до публікації.",
+            "У всіх інших випадках редактор соціальних мереж готує проєкт відповіді і того самого робочого дня надсилає його керівникові відділу комунікацій."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Для редактора соціальних мереж не передбачено заміщення",
+          "explanation": "Директор і керівник відділу комунікацій мають заступників, а редактор — ні. Водночас редактор має строкові обовʼязки: зупинити заплановані дописи за тридцять хвилин і щодня переглядати коментарі. Коли редактор відсутній, документ не каже, хто це робить.",
+          "quotes": [
+            "Редактор соціальних мереж зупиняє публікацію всіх запланованих дописів протягом тридцяти хвилин після отримання рішення.",
+            "Редактор соціальних мереж щоробочого дня переглядає коментарі в усіх офіційних акаунтах."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Термін «допис» вжито для особистого акаунта попри визначення",
+          "explanation": "Визначення каже, що допис — це те, що Організація публікує в офіційному акаунті. У розділі про особисті акаунти цим словом названо публікацію працівника в особистому акаунті. Читач може застосувати до особистих публікацій правила для дописів: погодження, кризовий порядок.",
+          "quotes": [
+            "Допис — це текст, зображення або відео, які Організація публікує в офіційному акаунті.",
+            "Коли працівник публікує в особистому акаунті допис про Організацію або її роботу, він зазначає, що це його особиста думка."
+          ],
+          "kind": "A04"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-120-en-courier-samples",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run2/case-120-en-courier-samples/P03",
+    "ended": "done",
+    "cost_usd": 0.020623,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 1695,
+      "cache_read_input_tokens": 2834,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "7a9ff00446ed95da1e8334d1b04a0f06",
+    "sent_at": "2026-11-30T16:26:32+00:00",
+    "request_id": "msg_011ChZReNqBMotrvRkTbWNrL",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 12.2,
+    "answer": {
+      "findings": [
+        {
+          "title": "Reach of the urgent-box exception is unclear",
+          "explanation": "The sentence \"This rule does not apply to a box that the Sample Owner marks as urgent\" can mean only the Monday to Wednesday limit for Chilled and Frozen boxes. It can also mean the whole booking rule, including the earliest-day rule and the service type. Two careful readers would book an urgent box differently, and the document does not say which collection day or service applies to it.",
+          "quotes": [
+            "This rule does not apply to a box that the Sample Owner marks as urgent on the dispatch request."
+          ],
+          "kind": "A02"
+        },
+        {
+          "title": "No rule for an uncollected Frozen box",
+          "explanation": "The section on uncollected boxes covers Ambient and Chilled boxes only. A Frozen box that is closed but not handed over has no rule. The Dispatch Technician does not know whether to keep it closed, open it, or return the samples to storage, and the document gives no time limit for it. The hand-over section also sends the reader to this section for a box that is refused.",
+          "quotes": [
+            "If an Ambient box has not been handed over by the end of the collection day, the Dispatch Technician keeps it closed and books a new collection under the section \"Courier booking\".",
+            "If a Chilled box has not been handed over within four hours after it was closed, the Dispatch Technician opens it, returns the samples to their storage and books a new collection under the section \"Courier booking\"."
+          ],
+          "kind": "A03"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-121-uk-translation-official-papers",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run2/case-121-uk-translation-official-papers/P03",
+    "ended": "done",
+    "cost_usd": 0.052371,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 4859,
+      "cache_read_input_tokens": 3807,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "f9c95151f94c0d41d85fc0ad524ae623",
+    "sent_at": "2026-11-30T16:26:35+00:00",
+    "request_id": "msg_011ChZRecn4UbmdAs1R1mTdG",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 33.3,
+    "answer": {
+      "findings": [
+        {
+          "title": "Немає правила засвідчення перекладу статуту й довіреності для іноземного контрагента чи банку",
+          "explanation": "Розділ 2 включає в сферу Порядку переклад статуту й довіреності, які запитує іноземний контрагент або банк. Розділ 7 має лише два випадки: документ для органу влади чи суду засвідчує нотаріус, а договір з контрагентом без подання до органу засвідчує перекладач. Статут чи довіреність для контрагента або банку не підпадають під жодне правило, тож діловод не знає, хто їх засвідчує.",
+          "quotes": [
+            "статут і довіреність Організації, копію яких запитує іноземний контрагент або іноземний банк.",
+            "Переклад договору з іноземним контрагентом, який не подають до органу влади або суду, засвідчує підписом перекладач, який його виконав."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Оплату рахунків перекладача й нотаріуса не покладено на жодну роль",
+          "explanation": "Речення про оплату рахунків у пасивній формі не називає особи, яка платить. Попереднє речення каже лише, що платить «Організація» з бюджету підрозділу, а це не роль. Тому ніхто не відповідає за те, щоб оплатити рахунки протягом десяти робочих днів.",
+          "quotes": [
+            "Рахунок перекладача й нотаріуса оплачують протягом десяти робочих днів від дня, коли діловод передав рахунок і запис журналу про передачу перекладу ініціаторові."
+          ],
+          "kind": "A06"
+        },
+        {
+          "title": "Перекладач може перевіряти власний переклад",
+          "explanation": "Перевіряльника діловод обирає серед усіх перекладачів потрібної мови за найнижчою ставкою перевірки, а перекладача обирає за найнижчою ставкою перекладу. Порядок не забороняє призначити перевіряльником того, хто виконав переклад. Тоді та сама особа виконує переклад і записує, що помилок немає, тобто сама схвалює власну роботу, після чого переклад іде на засвідчення.",
+          "quotes": [
+            "серед перекладачів з потрібної мови за найнижчою ставкою перевірки",
+            "Переклад перевіряє перекладач з Переліку (далі — перевіряльник)."
+          ],
+          "kind": "A05"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-122-en-roof-gutters",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run2/case-122-en-roof-gutters/P03",
+    "ended": "done",
+    "cost_usd": 0.014358,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 1069,
+      "cache_read_input_tokens": 2776,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "6c0b71866be0c0c8c7d8e37252570fcd",
+    "sent_at": "2026-11-30T16:26:36+00:00",
+    "request_id": "msg_011ChZReh5HfvVy6GLRUMcoZ",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 7.8,
+    "answer": {
+      "findings": [
+        {
+          "title": "Low eaves are both work at height and not work at height",
+          "explanation": "The scope says all gutter work is work at height whatever the eaves height. Section 4 says work on eaves below 2 metres is not work at height and needs no permit. Section 3 says gutter work does not start without a permit. A reader cannot obey both: for eaves below 2 metres, one passage requires a permit and another says none is needed.",
+          "quotes": [
+            "All gutter work is treated as work at height, whatever the height of the eaves.",
+            "Gutter work on eaves below 2 metres is not work at height and needs no permit."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "No role takes equipment out of use or examines it after an accident",
+          "explanation": "The sentence is in the passive voice and names no person. No other passage says who takes the access equipment out of use, who examines it, or who decides it may be used again. The action is required but nobody owns it.",
+          "quotes": [
+            "After an accident, the access equipment is taken out of use until it has been examined."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-101-uk-remote-work",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run3/case-101-uk-remote-work/P03",
+    "ended": "done",
+    "cost_usd": 0.025158,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 2136,
+      "cache_read_input_tokens": 3983,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "ecbfd68844ddf44152705ac4af76c032",
+    "sent_at": "2026-11-30T16:27:08+00:00",
+    "request_id": "msg_011ChZRh5bRQqKjvHV8xb5a9",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 15.7,
+    "answer": {
+      "findings": [
+        {
+          "title": "Різні межі кількості днів дистанційної роботи на тиждень",
+          "explanation": "Розділ 3 дозволяє зазначити в заяві не більше трьох робочих днів на тиждень. Розділ 4 дозволяє працювати дистанційно до чотирьох днів на тиждень. Працівник не може знати, чи можна просити чотири дні. Керівник не може знати, чи відхиляти заяву на чотири дні як таку, що не відповідає вимогам.",
+          "quotes": [
+            "Працівник зазначає в заяві не більше трьох робочих днів на тиждень і період не довший за дванадцять місяців.",
+            "Працівник може працювати дистанційно до чотирьох днів на тиждень."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Термін «службові документи» має два значення",
+          "explanation": "Розділ 1 визначає службові документи як будь-які паперові та електронні документи, створені або отримані під час роботи. У розділі 7 те саме поняття пояснено як документ з позначкою «Для службового користування». Працівник може вважати, що правило про двогодинне повідомлення стосується лише позначених документів. Тоді втрата іншого службового документа лишається без повідомлення.",
+          "quotes": [
+            "Службові документи в цій Політиці означають будь-які паперові та електронні документи, які працівник створив або отримав під час виконання трудових обовʼязків.",
+            "Про втрату ноутбука або службового документа, тобто документа з позначкою «Для службового користування», працівник повідомляє фахівця з інформаційної безпеки протягом двох годин після виявлення."
+          ],
+          "kind": "A04"
+        },
+        {
+          "title": "Незрозуміла сфера винятку для працівника з одним днем на тиждень",
+          "explanation": "Речення «Ці вимоги» стоїть після двох правил про паперові документи. Далі в розділі йдуть правила про знищення, електронні документи й повідомлення про втрату. Незрозуміло, чи виняток стосується лише зберігання паперових документів, чи всього розділу 7. Незрозуміло й те, чи зачіпає він заборону виносити документи з позначкою «Для службового користування». Два уважні читачі можуть діяти по-різному.",
+          "quotes": [
+            "Ці вимоги не поширюються на працівника, який працює дистанційно один день на тиждень."
+          ],
+          "kind": "A02"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-102-en-conflict-of-interest",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run3/case-102-en-conflict-of-interest/P03",
+    "ended": "done",
+    "cost_usd": 0.040874,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 3720,
+      "cache_read_input_tokens": 2841,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "b613315153f042c0f4a13d7248f6b7c6",
+    "sent_at": "2026-11-30T16:27:08+00:00",
+    "request_id": "msg_011ChZRh5ft2xo1284uUvn9x",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 26.7,
+    "answer": {
+      "findings": [
+        {
+          "title": "\"The period above\" for putting measures into effect does not point to one period",
+          "explanation": "The line manager must put the measures into effect \"within the period above\". Above this sentence there are two periods: the 10 working days for the Ethics Officer's decision, and the period that a decision sets for ending an interest. Decisions that list measures set no period of their own. Two careful readers could give the line manager two different deadlines, or none.",
+          "quotes": [
+            "The line manager puts the measures into effect within the period above and confirms this in writing to the Ethics Officer.",
+            "the employee must end the interest within the period that the decision sets."
+          ],
+          "kind": "A02"
+        },
+        {
+          "title": "No role is assigned to record and follow up late declarations",
+          "explanation": "The document says a late declaration is \"recorded as late and followed up with the employee\" but names no one who does this. Section 5 gives the Ethics Officer only the entry of post, kind and date of receipt, not a late marker. No passage says who follows up, how, or when, so no role owns this duty.",
+          "quotes": [
+            "A late declaration is recorded as late and followed up with the employee."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-103-uk-whistleblowing",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run3/case-103-uk-whistleblowing/P03",
+    "ended": "done",
+    "cost_usd": 0.072181,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 6839,
+      "cache_read_input_tokens": 3908,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "c613d6e170ae3f4ceadd0586587f5f85",
+    "sent_at": "2026-11-30T16:27:08+00:00",
+    "request_id": "msg_011ChZRh5cudHn6n3TiBgzF7",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 47.5,
+    "answer": {
+      "findings": [
+        {
+          "title": "Уповноважений сам розглядає заперечення проти власного висновку",
+          "explanation": "Уповноважений готує висновок про те, чи підтвердилося порушення. Якщо заявник не згоден, заперечення щодо цього висновку розглядає той самий Уповноважений, тобто він перевіряє власну дію. Незалежного органу, який переглядає висновок, Порядок не називає. Це стосується й повідомлень про Директора, які розглядає Уповноважений.",
+          "quotes": [
+            "Заперечення заявника щодо висновку розглядає сам Уповноважений.",
+            "Уповноважений перевіряє викладені в повідомленні факти і подає Директорові письмовий висновок протягом 25 календарних днів від дня надходження."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Інформування заявника про вжиті заходи через шість місяців не має виконавця",
+          "explanation": "Речення в безособовій формі вимагає поінформувати заявника про вжиті заходи, але не називає, хто це робить. Жоден інший пункт не доручає цю дію Уповноваженому, Директорові чи іншій особі. Також незрозуміло, чи йдеться про шість місяців від рішення. Тому ніхто не відповідає за виконання.",
+          "quotes": [
+            "Через шість місяців після рішення заявника інформують про вжиті заходи."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-104-en-personal-data-requests",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run3/case-104-en-personal-data-requests/P03",
+    "ended": "done",
+    "cost_usd": 0.021998,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 1832,
+      "cache_read_input_tokens": 2883,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "657daaab27cb7e56951b7947398cf50d",
+    "sent_at": "2026-11-30T16:27:08+00:00",
+    "request_id": "msg_011ChZRh5etgNQYfeNH16H17",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 13.0,
+    "answer": {
+      "findings": [
+        {
+          "title": "Two different review deadlines for a refusal",
+          "explanation": "Section 6 tells the Records Clerk to state in each refusal that the requester can ask for a review within **14 days**. Section 7 gives the requester **20 days** from the day the refusal is sent. A requester told 14 days may think the right has lapsed. The Head of Legal could also reject a request sent on day 15 to 20.",
+          "quotes": [
+            "stating the reason and the right to ask for a review within 14 days under section 7",
+            "The requester may ask the Records Clerk in writing for a review of a refusal within 20 days of the day the refusal is sent."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "No rule for carrying out a granted erasure request",
+          "explanation": "The scope covers three kinds of request, including erasure. Section 7 on carrying out a decision covers only granted access and granted correction requests. No rule says who deletes the data after an erasure is granted, or how deletion is confirmed before the reply. A reader cannot tell what to do once an erasure is granted.",
+          "quotes": [
+            "For a granted access request, the Records Clerk sends the copy in electronic form.",
+            "For a granted correction request, the head of each unit that holds the data makes the change and confirms it to the Records Clerk in writing before the reply is sent."
+          ],
+          "kind": "A03"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-105-uk-petty-cash",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run3/case-105-uk-petty-cash/P03",
+    "ended": "done",
+    "cost_usd": 0.059753,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 5597,
+      "cache_read_input_tokens": 3834,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "429e22de00346a5e997344cbe4caeaf6",
+    "sent_at": "2026-11-30T16:27:08+00:00",
+    "request_id": "msg_011ChZRh5df2JHLvLJwajdjJ",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 39.1,
+    "answer": {
+      "findings": [
+        {
+          "title": "Два різні строки подання звіту за аванс",
+          "explanation": "Розділ «Звіт за аванс» вимагає подати звіт протягом п'яти робочих днів, а розділ «Щомісячний підрахунок» дозволяє десять робочих днів. Працівник, який подасть звіт на сьомий день, виконає одне правило і порушить інше. Головний бухгалтер не знає, коли вважати аванс простроченим і коли вимагати звіт письмово.",
+          "quotes": [
+            "Працівник протягом п'яти робочих днів після дня отримання авансу подає головному бухгалтерові звіт разом з документами, що підтверджують витрати.",
+            "Звіт за аванс працівник подає не пізніше десяти робочих днів після отримання авансу."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Слово «аванс» вжито для двох різних речей",
+          "explanation": "Аванс визначено як готівку з каси на витрати Організації, за яку подають звіт. Речення про «аванс у рахунок заробітної плати» називає так виплату зарплати, яка не має мети витрат і звіту. Читач може застосувати до зарплатної виплати заяву, видатковий ордер, ліміт 5 000 гривень і звіт, або не застосовувати їх.",
+          "quotes": [
+            "Аванс у рахунок заробітної плати працівник отримує разом із заробітною платою за першу половину місяця.",
+            "Аванс — це готівка, яку працівник отримує з каси на витрати в інтересах Організації і за яку він подає звіт."
+          ],
+          "kind": "A04"
+        },
+        {
+          "title": "Фінансовий директор і директор взаємно затверджують авансові ордери один одного",
+          "explanation": "Коли аванс отримує фінансовий директор, другий підпис ставить директор. Коли аванс отримує директор, другий підпис ставить фінансовий директор. Кожен із них вирішує про видачу готівки іншому, тобто виходить коло взаємного схвалення. Незалежного підписанта немає.",
+          "quotes": [
+            "Якщо аванс отримує фінансовий директор, другий підпис замість нього в той самий строк ставить директор Організації.",
+            "Якщо аванс отримує директор Організації, другий підпис ставить фінансовий директор."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Головний бухгалтер і фінансовий директор взаємно схвалюють аванси та звіти один одного",
+          "explanation": "Коли аванс або звіт стосується головного бухгалтера, його дії (ордер, перевірку звіту) виконує фінансовий директор. Коли аванс або звіт стосується фінансового директора, ці самі дії за загальним правилом виконує головний бухгалтер. Кожен схвалює або відхиляє аванс чи звіт іншого, тож виходить коло взаємного схвалення.",
+          "quotes": [
+            "Якщо аванс отримує головний бухгалтер, усі дії головного бухгалтера за цим розділом виконує замість нього фінансовий директор, а якщо аванс перевищує 5 000 гривень, другий підпис у той самий строк ставить директор Організації.",
+            "Якщо звіт подає головний бухгалтер, усі дії головного бухгалтера за цим розділом щодо цього звіту виконує замість нього фінансовий директор.",
+            "Головний бухгалтер протягом двох робочих днів після отримання заяви складає і підписує видатковий ордер або письмово відмовляє працівникові із зазначенням підстави."
+          ],
+          "kind": "A05"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-106-en-internships",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run3/case-106-en-internships/P03",
+    "ended": "done",
+    "cost_usd": 0.017873,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 1420,
+      "cache_read_input_tokens": 2826,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "7c62bf71a9b1257b7117c644a14527d5",
+    "sent_at": "2026-11-30T16:27:08+00:00",
+    "request_id": "msg_011ChZRh5cf1ECJTQA6TYBJJ",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 10.5,
+    "answer": {
+      "findings": [
+        {
+          "title": "No stipend rate for an agreed duration of 9 weeks",
+          "explanation": "Section 3 allows any whole number of weeks from 4 to 26. The stipend bands cover 4 to 8, 10 to 16 and 17 to 26 weeks, so 9 weeks is in no band. For a 9-week internship the Payroll Officer cannot tell what rate to pay.",
+          "quotes": [
+            "For 4 to 8 weeks inclusive, the rate is 300 crowns per week.",
+            "For 10 to 16 weeks inclusive, the rate is 350 crowns per week."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "\"Approving officer\" is used for the head of the host department in Section 5",
+          "explanation": "Section 2 defines the approving officer as the People Team Lead, or the Operations Director for People Team internships. Section 5 calls the head of the host department \"approving officer\" when approving the learning plan. A reader cannot tell whether the plan goes to the head of the department or to the defined approving officer.",
+          "quotes": [
+            "The head of the host department, as approving officer, approves the learning plan",
+            "The approving officer is the People Team Lead, except for an internship hosted by the People Team, where the approving officer is the Operations Director instead."
+          ],
+          "kind": "A04"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-107-uk-generator-test",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run3/case-107-uk-generator-test/P03",
+    "ended": "done",
+    "cost_usd": 0.028254,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 2447,
+      "cache_read_input_tokens": 3839,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "eacf055043542a87e1b6f8503d029740",
+    "sent_at": "2026-11-30T16:27:08+00:00",
+    "request_id": "msg_011ChZRh5bvBorh83W82NGRf",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 17.7,
+    "answer": {
+      "findings": [
+        {
+          "title": "Дві різні тривалості роботи під навантаженням: 30 і 45 хвилин",
+          "explanation": "Розділ про випробування під навантаженням велить працювати **рівно 30 хвилин** і знімати покази до завершення цих 30 хвилин. Розділ про зупинку велить перемикати щит на мережу лише **після 45 хвилин** роботи під навантаженням. Черговий електрик не може виконати обидва розділи: він або перемикає на мережу на 30-й хвилині, або чекає до 45-ї.",
+          "quotes": [
+            "Генератор працює під навантаженням щита Щ-2 рівно 30 хвилин.",
+            "Після 45 хвилин роботи під навантаженням черговий електрик перемикає живлення щита Щ-2 з генератора на мережу."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Незрозуміло, які саме вимоги не застосовуються до повторного випробування",
+          "explanation": "Речення «Ці вимоги не застосовуються до повторного випробування» стоїть наприкінці розділу про періодичність. Незрозуміло, чи воно стосується лише дня і часу (перший вівторок, 10:00–12:00), чи також повідомлення керівників підрозділів за день до випробування. Розділ про відхилення, навпаки, велить проводити повторне випробування «повністю за цією інструкцією». Двоє уважних читачів можуть по-різному вирішити, чи треба попереджати керівників перед повторним випробуванням.",
+          "quotes": [
+            "Ці вимоги не застосовуються до повторного випробування.",
+            "Повторне випробування черговий електрик проводить у день, який призначив головний енергетик, повністю за цією інструкцією."
+          ],
+          "kind": "A02"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-108-en-boiler-room-inspection",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run3/case-108-en-boiler-room-inspection/P03",
+    "ended": "done",
+    "cost_usd": 0.025869,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 2219,
+      "cache_read_input_tokens": 2890,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "03f5eac8f60fa70419ca9dcda80a8460",
+    "sent_at": "2026-11-30T16:27:08+00:00",
+    "request_id": "msg_011ChZRh5ftDKgjSGZFVbQke",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 15.5,
+    "answer": {
+      "findings": [
+        {
+          "title": "Pressure below 1.5 bar is not handled",
+          "explanation": "A running boiler is within limits from 1.5 to 3.0 bar. Only a pressure above 3.0 bar is called an out-of-limit reading. A pressure below 1.5 bar is not within limits and is not named as out of limit, so the second-reading and shutdown rules in section 6 do not clearly apply and the inspector cannot tell what to do.",
+          "quotes": [
+            "A pressure above 3.0 bar is an out-of-limit reading."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Shutdown threshold of 80 °C conflicts with the 85 °C limit",
+          "explanation": "Section 3 says a flow temperature up to 85 °C is within limits. Section 6 orders an immediate shutdown on a first reading above 80 °C. A reading of 82 °C is both within limits and a reason for immediate shutdown, so an inspector who obeys one passage breaks the other.",
+          "quotes": [
+            "The flow temperature of a running boiler is within limits from 60 °C to 85 °C, both values included.",
+            "On a first reading above 3.5 bar or above 80 °C, the inspector shuts the boiler down at once instead of waiting for a second reading."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "No role is assigned to store the completed logbook",
+          "explanation": "The storage of completed logbooks for five years is written in the passive voice. The facilities engineer only keeps the logbook on the shelf. No passage names the role that stores completed logbooks and keeps them for five years.",
+          "quotes": [
+            "Each completed logbook is stored for five years after its last entry."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-109-uk-training-budget",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run3/case-109-uk-training-budget/P03",
+    "ended": "done",
+    "cost_usd": 0.059167,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 5537,
+      "cache_read_input_tokens": 3970,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "b9520777e19add1fae11dc9758293343",
+    "sent_at": "2026-11-30T16:27:19+00:00",
+    "request_id": "msg_011ChZRhrNxqqmzN2BQxYAtk",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 39.3,
+    "answer": {
+      "findings": [
+        {
+          "title": "Керівник відділу персоналу сам розраховує своє відшкодування",
+          "explanation": "Для всіх працівників суму відшкодування розраховує відділ персоналу, який очолює керівник відділу. Для відшкодування самого керівника правило каже, що він розраховує його сам. Отже, особа, яка винна кошти, сама визначає розмір свого боргу, і ніхто інший цього не перевіряє і не погоджує.",
+          "quotes": [
+            "Відшкодування керівника відділу персоналу розраховує він сам."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Дві різні дати передачі заявки на конференцію до фінансового відділу",
+          "explanation": "Для конференції вартістю понад 5000 гривень діють два правила. Згідно з одним, заявку передають у день погодження, ще до договору. Згідно з іншим, її передають лише після підписання договору директором і працівником. Документ не каже, яке правило переважає, тому працівник відділу персоналу не знає, коли передавати заявку.",
+          "quotes": [
+            "Заявку на конференцію відділ персоналу передає до фінансового відділу в день погодження.",
+            "Заявку з вартістю навчання понад 5000 гривень відділ персоналу передає до фінансового відділу протягом 2 робочих днів від дня, коли договір, передбачений розділом 7, підписали директор і працівник."
+          ],
+          "kind": "A02"
+        },
+        {
+          "title": "«Вартість навчання» має два значення для мовних курсів",
+          "explanation": "У розділі 1 вартість навчання — це вся сума, яку Організація сплачує надавачу за заявкою. Для мовних курсів цей самий термін означає плату лише за один місяць. Через це резерв бюджету, рівень погодження, договір про відшкодування й оплата можуть рахуватися з неповної суми, і незрозуміло, хто сплачує решту курсу.",
+          "quotes": [
+            "Вартість навчання — це сума, яку Організація сплачує надавачу навчання за одного працівника за однією заявкою.",
+            "Для мовних курсів вартістю навчання вважається плата за один місяць."
+          ],
+          "kind": "A04"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-110-en-company-phones",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run3/case-110-en-company-phones/P03",
+    "ended": "done",
+    "cost_usd": 0.024768,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 2110,
+      "cache_read_input_tokens": 2775,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "afafd23de5cf6eb03f088299fc4130b8",
+    "sent_at": "2026-11-30T16:27:21+00:00",
+    "request_id": "msg_011ChZRi35dkNmMyiGcoqqSd",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 15.1,
+    "answer": {
+      "findings": [
+        {
+          "title": "Last working day can fall on a weekend, against the definition",
+          "explanation": "The definition says a working day is Monday to Friday and not a public holiday. The return rule says the last working day of an on-call holder may be a Saturday or a Sunday. Both cannot be true, so the reader cannot tell the real return deadline for on-call holders.",
+          "quotes": [
+            "A working day is any day from Monday to Friday that is not a public holiday.",
+            "which for an on-call holder may be a Saturday or a Sunday"
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Organisation pays all replacements, but the holder pays half after negligent loss",
+          "explanation": "One passage says the Organisation bears the cost of every replacement. Another says a holder who loses a phone through negligence pays half the price of the replacement. A replacement after negligent loss is paid in full by the Organisation under one rule and half by the holder under the other.",
+          "quotes": [
+            "The Organisation bears the cost of every repair and every replacement.",
+            "pays half the price of the replacement"
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Finance Director decides own negligence with no stand-in",
+          "explanation": "The Finance Director decides whether a holder lost the phone through negligence. If the Finance Director is the holder, they judge their own negligence and their own payment. Unlike the monthly plan section, this section names no replacement decision-maker such as the Managing Director.",
+          "quotes": [
+            "A holder whose phone is lost through their own negligence, as the Finance Director decides, pays half the price of the replacement."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "No role checks operator invoices for prohibited use",
+          "explanation": "The document requires each operator invoice to be checked for premium-rate calls and paid subscriptions. The sentence is in the passive voice and no passage gives the check to a role. The IT service desk receives the invoice, but the document does not say it does the check, so nobody is accountable for it.",
+          "quotes": [
+            "Each operator invoice is checked for premium-rate calls and paid subscriptions."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-111-uk-first-aid-kits",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run3/case-111-uk-first-aid-kits/P03",
+    "ended": "done",
+    "cost_usd": 0.03317,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 2940,
+      "cache_read_input_tokens": 3701,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "e85c491cc97f6a06d38987eb024f44f1",
+    "sent_at": "2026-11-30T16:27:24+00:00",
+    "request_id": "msg_011ChZRiDeP6cNLQDjWnQRKa",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 21.8,
+    "answer": {
+      "findings": [
+        {
+          "title": "Для аптечки третього поверху немає переліку засобів",
+          "explanation": "Інструкція поширюється на три аптечки, але склад визначено лише для аптечок першого і другого поверхів. Для третього поверху немає ні переліку, ні вказівки, що діє той самий. Відповідальний за аптечку третього поверху не може звірити склад під час щомісячної перевірки. Він також не може нічого докласти до аптечки, бо забороно класти засоби, яких немає в цьому переліку.",
+          "quotes": [
+            "Інструкція поширюється на три аптечки, по одній на кожному з трьох поверхів будівлі.",
+            "Аптечки першого і другого поверхів містять такі засоби."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Запис причини травми в журнал не закріплено за жодною роллю",
+          "explanation": "Речення в безособовій формі вимагає записувати причину травми до журналу обліку нещасних випадків, але не вказує, хто це робить. Жодний інший розділ не покладає цей обов'язок ні на працівника, який узяв засоби, ні на відповідального за аптечку, ні на іншу особу. Невідомо, хто веде цей журнал і хто відповідає за запис, тож обов'язок можуть не виконувати.",
+          "quotes": [
+            "Після кожного використання аптечки причину травми записують до журналу обліку нещасних випадків."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-112-en-visitors",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run3/case-112-en-visitors/P03",
+    "ended": "done",
+    "cost_usd": 0.027486,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 2383,
+      "cache_read_input_tokens": 2660,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "ed54301bacf88ad81ed467810612ef6c",
+    "sent_at": "2026-11-30T16:27:24+00:00",
+    "request_id": "msg_011ChZRiEXxhUfLU2nW1YNWD",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 16.7,
+    "answer": {
+      "findings": [
+        {
+          "title": "Saturday training guests conflict with the working-hours rule for guests",
+          "explanation": "Section 3 says a guest is registered only during working hours, which are Monday to Friday, 08:00 to 17:00, and is refused at any other time. Section 8 tells a guest to register on a Saturday between 08:00 and 10:00. The receptionist cannot both refuse and register this guest, and section 8 is not marked as an exception to section 3.",
+          "quotes": [
+            "The receptionist registers a guest only during working hours and refuses entry to a guest at any other time.",
+            "A guest who attends a training day on a Saturday registers at reception between 08:00 and 10:00 on that Saturday.",
+            "Working hours are 08:00 to 17:00 from Monday to Friday."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "\"Working hours\" means the site hours in one place and the work permit hours in another",
+          "explanation": "Section 2 defines working hours as 08:00 to 17:00 from Monday to Friday. Section 3 uses the term for the hours named in the work permit, which can be different. Section 8 says a contractor leaves by the end of working hours without saying which meaning applies. A contractor with a permit for other hours could be made to leave at the wrong time.",
+          "quotes": [
+            "A contractor leaves the site by the end of working hours, instead of by 18:00.",
+            "The receptionist registers a contractor only within the working hours named in the work permit and refuses entry to a contractor at any other time."
+          ],
+          "kind": "A04"
+        },
+        {
+          "title": "Unclear which host is told after a host handover",
+          "explanation": "Section 4 says that when a host hands over a visitor, the receptionist records the new host in the visitor register. Section 8 says the receptionist informs the host named in the visit request. If the host changed, one reader informs the original host, who may have left the site. Another reader informs the new host in the register. The document does not say which.",
+          "quotes": [
+            "informs the host named in the visit request at once.",
+            "informs the receptionist, who records that employee in the visitor register as the new host."
+          ],
+          "kind": "A02"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-113-uk-sponsorship-donations",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run3/case-113-uk-sponsorship-donations/P03",
+    "ended": "done",
+    "cost_usd": 0.026195,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 2240,
+      "cache_read_input_tokens": 3948,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "ce12a6ca8a360a1c1cd1e17717545076",
+    "sent_at": "2026-11-30T16:27:26+00:00",
+    "request_id": "msg_011ChZRiP4BD5WWd6BQ2VhCt",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 17.6,
+    "answer": {
+      "findings": [
+        {
+          "title": "Немає правила для сукупної суми від 40 000 до 50 000 гривень",
+          "explanation": "Директор ухвалює рішення до 40 000 гривень включно, а Комітет — понад 50 000 гривень. Для заявки із сукупною сумою, наприклад, 45 000 гривень жодне правило не визначає, хто ухвалює рішення. Виконавець не може діяти за наказом.",
+          "quotes": [
+            "Рішення щодо заявки із сукупною сумою до 40 000 гривень включно ухвалює директор.",
+            "Рішення щодо заявки із сукупною сумою понад 50 000 гривень ухвалює Комітет з підтримки замість директора."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Директор і Комітет затверджують рішення один одного",
+          "explanation": "Рішення директора затверджує Комітет, а рішення Комітету затверджує директор. Це замкнене коло: жоден орган не має незалежного затвердження, і незрозуміло, чия думка остаточна, якщо вони не збігаються.",
+          "quotes": [
+            "Рішення директора за цим розділом затверджує Комітет, а рішення Комітету — директор."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Не визначено, хто забезпечує перерахування коштів, передачу товарів і надання послуг",
+          "explanation": "Речення безособове: воно вимагає виконати дії за договором, але не називає роль, яка це робить. У наказі немає іншого місця, що доручало б ці дії підрозділу чи посадовій особі.",
+          "quotes": [
+            "Перерахування коштів, передачу товарів і надання послуг забезпечують у строки, визначені договором."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-114-en-tile-laying",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run3/case-114-en-tile-laying/P03",
+    "ended": "done",
+    "cost_usd": 0.02468,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 2100,
+      "cache_read_input_tokens": 2895,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "6d93d961cd8edebfdfa7c2142d7dd593",
+    "sent_at": "2026-11-30T16:27:35+00:00",
+    "request_id": "msg_011ChZRj3LYNVeZEicHsH5bQ",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 15.4,
+    "answer": {
+      "findings": [
+        {
+          "title": "Two different usable times for mixed adhesive",
+          "explanation": "One passage says mixed adhesive stays usable for **3 hours** after the second mixing. Another says the Tiler must discard adhesive that remains **2 hours** after the second mixing. A reader cannot tell whether adhesive between 2 and 3 hours old is usable or must be thrown away.",
+          "quotes": [
+            "Mixed adhesive stays usable for 3 hours after the second mixing.",
+            "The Tiler discards any adhesive that remains 2 hours after the second mixing ended."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "\"Large tile\" is defined twice with different limits",
+          "explanation": "The scope defines a large tile as longer than 300 mm, and the trowel rule uses that meaning. The joint width section redefines a large tile as 600 mm or more. A tile of more than 300 mm and less than 600 mm is large for the trowel but not large for the joint width. It is not small either, so the reader does not know which joint width (2 mm or 3 mm) to use.",
+          "quotes": [
+            "A large tile is a tile whose longest side is more than 300 mm, and a small tile is a tile whose longest side is 300 mm or less.",
+            "a large tile here being one of 600 mm or more"
+          ],
+          "kind": "A04"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-115-uk-internal-audit",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run3/case-115-uk-internal-audit/P03",
+    "ended": "done",
+    "cost_usd": 0.031383,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 2759,
+      "cache_read_input_tokens": 3929,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "e58145878f204de85f85bb7bc3d935c5",
+    "sent_at": "2026-11-30T16:27:36+00:00",
+    "request_id": "msg_011ChZRj9VsypVVRhd64fmAu",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 20.2,
+    "answer": {
+      "findings": [
+        {
+          "title": "Генеральний директор сам затверджує план заходів щодо зауважень до своєї діяльності",
+          "explanation": "Розділ 6 дозволяє Генеральному директору затверджувати план заходів і тоді, коли зауваження стосуються його власної діяльності. Так він схвалює заходи щодо власних порушень. Інший орган, який перевіряв би такий план, не названий. Також далі саме він встановлює новий строк, якщо захід не виконано.",
+          "quotes": [
+            "зокрема щодо зауважень до власної діяльності"
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Не вказано, хто передає копію звіту керівникові підрозділу",
+          "explanation": "Речення в безособовій формі вимагає передати копію звіту протягом двох робочих днів. Жоден пункт Положення не називає роль, яка це робить. Від цієї передачі залежить десятиденний строк подання плану заходів за розділом 6, тому ніхто не відповідає за дію, а строк може не розпочатися.",
+          "quotes": [
+            "Копію звіту про аудит передають керівникові структурного підрозділу, у якому Служба провела аудит, протягом двох робочих днів після отримання звіту."
+          ],
+          "kind": "A06"
+        },
+        {
+          "title": "Термін «зауваження» вживається у двох значеннях",
+          "explanation": "У розділі 1 зауваження — це порушення або недолік, які Служба записала у звіті. У розділі 5 «зауваження» — це коментарі керівника підрозділу до проєкту звіту. Читач може сплутати ці поняття: наприклад, віднести такі коментарі до зауважень, за якими складають план заходів і які враховують у квартальному звіті.",
+          "quotes": [
+            "Зауваження означає записане у звіті про аудит порушення або недолік, який Служба виявила під час аудиту.",
+            "Зауваження керівника підрозділу до проєкту звіту керівник Служби розглядає разом із поясненнями."
+          ],
+          "kind": "A04"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-116-en-meeting-minutes",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run3/case-116-en-meeting-minutes/P03",
+    "ended": "done",
+    "cost_usd": 0.023431,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 1976,
+      "cache_read_input_tokens": 2812,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "a1138bcfa91ebc587534dea15c0af051",
+    "sent_at": "2026-11-30T16:27:41+00:00",
+    "request_id": "msg_011ChZRjTsgNLNpjDuAMA77W",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 14.5,
+    "answer": {
+      "findings": [
+        {
+          "title": "No rule for circulating the draft of a video-link meeting",
+          "explanation": "The standard covers meetings held in person or by video link. The draft circulation rule applies only to a meeting \"held in person\". For a meeting by video link, the secretary has no rule on sending the draft, on the time limit, or on the comment period that the later approval deadlines depend on.",
+          "quotes": [
+            "whether in person or by video link",
+            "The secretary sends the draft minutes of a meeting held in person to all participants by the Organisation's e-mail within three working days after the day of the meeting."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "The secretary approves the minutes that the secretary wrote and signed",
+          "explanation": "The secretary prepares and signs the final text. If the chair is absent for two working days, the secretary approves the same minutes instead. The author of the minutes then gives the approval and no independent person checks it.",
+          "quotes": [
+            "The secretary prepares the final text of the minutes and signs it within two working days after the comment period described in the section \"Circulation of the draft\" ends.",
+            "When the chair is absent for those two working days, the secretary approves the minutes instead."
+          ],
+          "kind": "A05"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-117-uk-cold-chain-samples",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run3/case-117-uk-cold-chain-samples/P03",
+    "ended": "done",
+    "cost_usd": 0.052365,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 4858,
+      "cache_read_input_tokens": 3853,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "4f37aa8c474f016c70c483cd66a7a328",
+    "sent_at": "2026-11-30T16:27:44+00:00",
+    "request_id": "msg_011ChZRjgRUiXd5cYVNGtXfy",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 35.6,
+    "answer": {
+      "findings": [
+        {
+          "title": "Заступник завідувача і виключений із графіка чергувань, і є черговим лаборантом у вихідні",
+          "explanation": "Черговий лаборант — це той, кого призначає графік, а заступника до графіка не включають. Проте у вихідні дні черговим лаборантом названо саме заступника. Виконавець не знає, чи може заступник чергувати і чи є він черговим лаборантом за визначенням.",
+          "quotes": [
+            "Завідувача лабораторії та його заступника до графіка чергувань не включають.",
+            "У вихідні дні черговим лаборантом є заступник завідувача лабораторії."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Для низькотемпературного морозильника не задано діапазон",
+          "explanation": "Температурне відхилення визначено як показник поза діапазоном, а діапазон — як межі, встановлені в розділі 3. Для низькотемпературного морозильника вказано лише одну температуру, без меж. Черговий лаборант не може визначити, чи є відхилення, і не знає, коли діяти за розділом 5.",
+          "quotes": [
+            "Низькотемпературний морозильник працює за температури мінус 80 °C.",
+            "Діапазон — це межі температури, встановлені для типу сховища в розділі 3."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Заступник у вихідні може сам собі дозволити перенесення зразків",
+          "explanation": "За відсутності завідувача заступник виконує його обов'язки, зокрема письмово дозволяє планове перенесення. У вихідні заступник водночас є черговим лаборантом і сам виконує перенесення. Він виходить і той, хто дозволяє, і той, хто виконує, а іншої особи для затвердження немає.",
+          "quotes": [
+            "За відсутності завідувача лабораторії всі його обов'язки за цією процедурою виконує заступник завідувача лабораторії.",
+            "У вихідні дні черговим лаборантом є заступник завідувача лабораторії.",
+            "Планове перенесення лаборант виконує після письмового дозволу завідувача лабораторії в журналі перенесень, де названо сховище призначення."
+          ],
+          "kind": "A05"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-118-en-performance-reviews",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run3/case-118-en-performance-reviews/P03",
+    "ended": "done",
+    "cost_usd": 0.034156,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 3048,
+      "cache_read_input_tokens": 2859,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "3b43da653d81c11ed4b17e97fbeef4d0",
+    "sent_at": "2026-11-30T16:27:45+00:00",
+    "request_id": "msg_011ChZRjprjp1n3tpiijGvNd",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 23.0,
+    "answer": {
+      "findings": [
+        {
+          "title": "HR Lead alone decides appeals against a rating the Calibration Panel set",
+          "explanation": "The HR Lead sits on the Calibration Panel, which sets the final rating. For a head of department, the HR Lead alone decides the appeal against that rating. The HR Lead therefore reviews a decision that the HR Lead helped make, and no independent body checks it. This is why the Appeals Committee is made up of non-members of the panel.",
+          "quotes": [
+            "The Calibration Panel consists of the HR Lead and all heads of departments",
+            "The HR Lead decides an appeal of a head of department alone, instead of the Appeals Committee."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Heads of department rate themselves in the Calibration Panel",
+          "explanation": "All heads of departments are panel members, and heads of department are in scope of the process (section 7 handles their appeals). The only recusal rule covers a member who proposed the rating as line manager. A head whose own rating is being decided is not excluded, so that head can vote on their own final rating.",
+          "quotes": [
+            "A member who proposed a rating as line manager takes no part in the decision on that rating."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "No role is made responsible for keeping the review forms",
+          "explanation": "The retention rule is in the passive voice and names no role. No other passage tells the HR Lead, the line manager or anyone else to store the forms for three years. A reader cannot tell who must do this.",
+          "quotes": [
+            "Each review form is kept for three years after 30 April."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-119-uk-social-media",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run3/case-119-uk-social-media/P03",
+    "ended": "done",
+    "cost_usd": 0.030572,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 2678,
+      "cache_read_input_tokens": 3924,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "5fb020d23f28942591db893afe844371",
+    "sent_at": "2026-11-30T16:27:47+00:00",
+    "request_id": "msg_011ChZRjxhmcTj5tsh2RXjwM",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 19.8,
+    "answer": {
+      "findings": [
+        {
+          "title": "Заступник керівника комунікацій, якого завжди призначають із редакторів, погоджує власні дописи й відповіді",
+          "explanation": "Редактор готує дописи та проєкти відповідей, а керівник відділу комунікацій їх погоджує. Коли керівника немає, його обовʼязки виконує редактор, якого директор призначає на цю заміну. Тоді редактор сам погоджує те, що сам підготував, і незалежного погодження немає.",
+          "quotes": [
+            "На цю заміну директор призначає редактора соціальних мереж.",
+            "Редактор соціальних мереж готує дописи, а керівник відділу комунікацій погоджує кожен допис до публікації.",
+            "У разі відсутності керівника відділу комунікацій його обовʼязки за цими рекомендаціями виконує працівник, якого директор письмово призначив на цей час."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Для редактора соціальних мереж немає заміщення, а в нього є обовʼязки зі строками",
+          "explanation": "Розділ «Заміщення» називає заступників директора та керівника відділу комунікацій, але не редактора. Редактор мусить зупинити заплановані дописи за тридцять хвилин і переглядати коментарі щороботи дня. Якщо його немає, жодне правило не каже, хто це робить.",
+          "quotes": [
+            "Редактор соціальних мереж зупиняє публікацію всіх запланованих дописів протягом тридцяти хвилин після отримання рішення.",
+            "Редактор соціальних мереж щоробочого дня переглядає коментарі в усіх офіційних акаунтах."
+          ],
+          "kind": "A03"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-120-en-courier-samples",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run3/case-120-en-courier-samples/P03",
+    "ended": "done",
+    "cost_usd": 0.026663,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 2299,
+      "cache_read_input_tokens": 2834,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "7a9ff00446ed95da1e8334d1b04a0f06",
+    "sent_at": "2026-11-30T16:27:50+00:00",
+    "request_id": "msg_011ChZRkB6A72HBsseHqKhcZ",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 16.6,
+    "answer": {
+      "findings": [
+        {
+          "title": "No booking rule for urgent boxes",
+          "explanation": "The booking section says that \"this rule\" does not apply to a box marked urgent, but no passage says how an urgent box is booked. It is also unclear whether the exception removes the whole booking rule or only the Monday to Wednesday limit. The Dispatch Technician cannot tell which day or service to book for an urgent Chilled or Frozen box.",
+          "quotes": [
+            "This rule does not apply to a box that the Sample Owner marks as urgent on the dispatch request."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "No rule for an uncollected Frozen box",
+          "explanation": "The section on uncollected boxes handles Ambient boxes (end of the collection day) and Chilled boxes (four hours after closing). A Frozen box is packed and closed in the same way but has no rule. If a Frozen box is not collected, the Dispatch Technician does not know whether to keep it closed, open it, or return the samples to storage.",
+          "quotes": [
+            "If a Chilled box has not been handed over within four hours after it was closed"
+          ],
+          "kind": "A03"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-121-uk-translation-official-papers",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run3/case-121-uk-translation-official-papers/P03",
+    "ended": "done",
+    "cost_usd": 0.059181,
+    "usage": {
+      "input_tokens": 1700,
+      "output_tokens": 5540,
+      "cache_read_input_tokens": 3807,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "f9c95151f94c0d41d85fc0ad524ae623",
+    "sent_at": "2026-11-30T16:27:55+00:00",
+    "request_id": "msg_011ChZRkXt46CH1ffFbV94Wa",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 38.2,
+    "answer": {
+      "findings": [
+        {
+          "title": "Не визначено, хто засвідчує переклад статуту й довіреності для іноземного контрагента чи банку",
+          "explanation": "Розділ 2 включає до сфери Порядку переклад статуту й довіреності, які запитує іноземний контрагент або банк. Розділ 7 дозволяє засвідчувати лише за двома правилами: нотаріус для документів, що подають до органу влади чи суду, і перекладач для договору. Статут і довіреність під жодне правило не підпадають, тому діловод не знає, хто їх засвідчує.",
+          "quotes": [
+            "статут і довіреність Організації, копію яких запитує іноземний контрагент або іноземний банк",
+            "Переклад документа, який подають до органу влади або суду, засвідчує нотаріус.",
+            "Переклад договору з іноземним контрагентом, який не подають до органу влади або суду, засвідчує підписом перекладач, який його виконав."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Перекладач може сам перевіряти власний переклад",
+          "explanation": "Перекладача й перевіряльника діловод обирає з одного й того самого списку для потрібної мови, кожного за найнижчою ставкою. Ніщо не забороняє, щоб найнижчі ставки перекладу й перевірки мав той самий перекладач. Тоді він сам схвалює результат своєї роботи, а це знецінює перевірку та умову для засвідчення.",
+          "quotes": [
+            "Діловод обирає для заявки того перекладача з потрібної мови, чия ставка перекладу найнижча.",
+            "Діловод обирає перевіряльника в день розрахунку вартості заявки серед перекладачів з потрібної мови за найнижчою ставкою перевірки, а за однакових ставок перевірки — за вищим місцем у Переліку."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Оплату рахунків не покладено на жодну роль",
+          "explanation": "Речення про оплату рахунків складене безособово: «оплачують». Воно не каже, яка роль здійснює оплату, а «Організація» не є роллю. Також не сказано, кому діловод передає рахунок. Тому виконати цю дію з визначеним строком у десять днів нікому.",
+          "quotes": [
+            "Рахунок перекладача й нотаріуса оплачують протягом десяти робочих днів від дня, коли діловод передав рахунок і запис журналу про передачу перекладу ініціаторові."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-122-en-roof-gutters",
+    "call": "evals/P03-read-document/results/2026-11-30-sonnet-high-439dff913344-held-out/calls/run3/case-122-en-roof-gutters/P03",
+    "ended": "done",
+    "cost_usd": 0.013788,
+    "usage": {
+      "input_tokens": 1695,
+      "output_tokens": 1012,
+      "cache_read_input_tokens": 2776,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "6c0b71866be0c0c8c7d8e37252570fcd",
+    "sent_at": "2026-11-30T16:27:56+00:00",
+    "request_id": "msg_011ChZRkaQc2HWTPX7YrMzW7",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 8.1,
+    "answer": {
+      "findings": [
+        {
+          "title": "Work below 2 metres is both work at height needing a permit and exempt from it",
+          "explanation": "The scope says all gutter work is work at height whatever the eaves height, and section 3 requires a permit for gutter work without any height exception. Section 4 says work on eaves below 2 metres is not work at height and needs no permit. A reader cannot both require and not require a permit for this work.",
+          "quotes": [
+            "All gutter work is treated as work at height, whatever the height of the eaves.",
+            "Gutter work does not start without a written permit issued by the site supervisor.",
+            "Gutter work on eaves below 2 metres is not work at height and needs no permit."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "No role must take equipment out of use and have it examined after an accident",
+          "explanation": "The sentence is in the passive voice. It requires that the equipment is taken out of use and examined, but it names no role to do either. It also names no role to decide when the equipment may be used again.",
+          "quotes": [
+            "After an accident, the access equipment is taken out of use until it has been examined."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  }
+]
