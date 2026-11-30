@@ -108,3 +108,10 @@ residue:
   - One leave day is deducted for each leave day of absence, and half a leave day for an absence of half of the contracted hours of that day.
   confidence: 0.15
   note: The term is defined as a kind of calendar day and is then used as a unit of entitlement (which can be a half and can be below zero). The last line uses both senses in one sentence. No reader acts differently because of it, so I would not key it; a model may report it.
+accepted:
+- id: AC-1
+  heuristic: A02
+  passages:
+  - Only the final result is rounded up, to the nearest half day.
+  note: Line 24 says both “rounded up” and “to the nearest half day.” For 12.6 days, the next half-day increment is 13, while the closest is 12.5. Both results satisfy the policy’s half-day increment, and no later clause settles which to record.
+  source: 2026-11-26-sonnet-high-a8966a518567-all U-01, U-02

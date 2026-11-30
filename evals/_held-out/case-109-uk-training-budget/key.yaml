@@ -85,3 +85,10 @@ residue:
       - "Працівник сплачує суму відшкодування на рахунок Організації не пізніше останнього робочого дня."
     confidence: 0.15
     note: "Слова «останнього робочого дня» не кажуть, чийого саме, але речення двозначне лише окремо, бо рядок про наказ про звільнення вище дає прочитання «останній робочий день працівника»."
+accepted:
+- id: AC-1
+  heuristic: A06
+  passages:
+  - а працівник підписує його протягом 3 робочих днів від дня отримання.
+  note: HR prepares the contract and the director signs for the organisation. Neither is assigned to deliver it to the employee, whose three-working-day signing period starts on receipt. Even if the director signs immediately, that clock can remain unstarted. This is distinct from R-4, which covers the director’s missing signing deadline.
+  source: 2026-11-30-sonnet-high-a8966a518567-held-out U-04
