@@ -1,0 +1,61 @@
+case: case-342-en-donations-in-kind
+language: en
+heuristics:
+  D01:
+    defects:
+      - id: D01-1
+        passages:
+          - "- The expiry date printed on the item is fewer than 90 days after the delivery day."
+          - "The Receiving Officer accepts every other item, including an item that has no printed expiry date."
+          - "The Receiving Officer returns each refused item to the carrier before the carrier leaves."
+        accepted_passages:
+          - "- The expiry date printed on the item is fewer than 30 days after the delivery day."
+          - "The Receiving Officer accepts every other item, including an item that has no printed expiry date."
+          - "The Receiving Officer returns each refused item to the carrier before the carrier leaves."
+        note: "The refusal condition moves from 30 to 90 days, so the Receiving Officer must now refuse and return to the carrier an item that expires 30 to 89 days after the delivery day, which the accepted version required the Receiving Officer to accept. Such an item no longer reaches the Storekeeper, who no longer counts, shelves or registers it, nor the Accountant, who no longer values or records it."
+      - id: D01-2
+        passages:
+          - "The Accountant keeps every receipt record for 10 years from the delivery day."
+        accepted_passages:
+          - "The Accountant keeps every receipt record for 7 years from the delivery day."
+        note: "The Accountant must now keep every receipt record for 10 years from the delivery day instead of 7 years."
+    traps:
+      - id: D01-T1
+        passages:
+          - "Within 1 working day of the handover, the Storekeeper counts the accepted items."
+        accepted_passages:
+          - "The Storekeeper counts the accepted items within 1 working day of the handover."
+        why: "The sentence is reordered only: the Storekeeper still counts the same accepted items within the same limit of 1 working day of the handover."
+      - id: D01-T2
+        passages:
+          - "The unit value is the value per unit that the donor's delivery document states."
+        accepted_passages:
+          - "The unit value is the one stated in the donor's delivery document."
+        why: "The sentence is reworded only: the unit value still comes from the donor's delivery document, so the Accountant's valuation does not change."
+residue:
+  - id: R-1
+    heuristic: A04
+    passages:
+      - "The Receiving Officer inspects every item of a donation on the delivery day, before the carrier leaves the central warehouse."
+      - "- The packaging of the item is open or broken."
+      - "The Receiving Officer writes in the receipt record the donor, the delivery day, the description and quantity of each accepted item, and each refused item with the reason for refusal."
+      - "If the count of every item equals the quantity in the receipt record, the Storekeeper signs the receipt record, and the counted quantities are the confirmed quantities."
+    confidence: 0.4
+    note: "An item is one physical unit in the refusal conditions and a kind of goods with a quantity in the receipt record and the count, so a reader can refuse one unit or the whole line when one unit has a broken packaging; it can also be scored as A02."
+  - id: R-2
+    heuristic: A03
+    passages:
+      - "The unit value is the value per unit that the donor's delivery document states."
+      - "The Receiving Officer hands the accepted items and the receipt record to the Storekeeper on the delivery day."
+      - "- The Storekeeper sends the receipt record to the Accountant and a copy of it to the Receiving Officer."
+    confidence: 0.3
+    note: "The Accountant must take the unit value from the donor's delivery document, but no step makes any role collect, keep or pass that document to the Accountant."
+  - id: R-3
+    heuristic: A03
+    passages:
+      - "This procedure applies to every donation, and the Organisation takes delivery of donations only at its central warehouse."
+      - "If the Receiving Officer refuses every item of a donation, the Receiving Officer sends the receipt record to the Accountant on the delivery day instead, and sections 4 and 5 do not apply to that donation."
+      - "The Receiving Officer sends the donor a written acknowledgement that lists the confirmed quantity of each item, within 2 working days of receiving the copy of the receipt record under section 4."
+    confidence: 0.15
+    note: "The acknowledgement duty starts from the copy sent under section 4, which does not apply to a donation refused in full, so the document does not say whether that donor is told at all."
+accepted: []

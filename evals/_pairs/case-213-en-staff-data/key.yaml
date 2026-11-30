@@ -1,0 +1,66 @@
+case: case-213-en-staff-data
+language: en
+heuristics:
+  B01:
+    defects:
+      - id: B01-1
+        passages:
+          - "The sections \"Confidentiality\" and \"Reporting a breach\" of this Policy apply to all staff records, personal files included."
+          - "That person does not pass the data to anyone who has no right to see that staff record under this Policy or under section 5 of the Procedure."
+        neighbour_passages:
+          - "Безпосередній керівник, який ознайомився з особовою справою, може переказати відомості з неї своєму керівникові."
+        note: "The Procedure lets a line manager who has read a personal file pass what it holds to his or her own manager, while the Policy forbids passing the data to anyone without a right to see the file, and section 5 of the Procedure gives the manager's manager no such right, so both cannot be obeyed."
+    traps: []
+  B02: {defects: [], traps: []}
+  B03:
+    defects: []
+    traps:
+      - id: B03-T1
+        passages:
+          - "Who may see a personal file, and how a request to see one is made and handled, is set by section 5 of the Procedure instead of these two sections."
+        neighbour_passages:
+          - "## 5. Доступ до особових справ"
+        why: "The reference names the section by number only, with no title, and crosses languages, but section 5 of the Procedure is exactly the access to personal files, so nothing is broken."
+  B05:
+    defects:
+      - id: B05-1
+        passages:
+          - "Personal file means the set of documents about one staff member that the HR Department keeps, his or her performance reviews included; it is the term «особова справа» defined in section 2 of the Procedure."
+          - "This section and the section \"Requests for access\" apply to staff records that are not part of a personal file."
+        neighbour_passages:
+          - "Особова справа — сукупність документів про одного працівника, яку відділ кадрів заводить під час прийняття працівника на роботу і зберігає за цим Порядком."
+          - "- До особової справи входить особова картка працівника."
+        note: "The Policy calls its personal file the Procedure's «особова справа» but puts performance reviews in it, which the Procedure's list of contents does not hold, so a request to see a performance review goes either under section 5 of the Procedure (line manager only, with the HR head's permission) or under the Policy's own rules, where the Data Protection Officer decides."
+    traps: []
+residue:
+  - id: R-1
+    heuristic: B02
+    passages:
+      - "The sections \"Confidentiality\" and \"Reporting a breach\" of this Policy apply to all staff records, personal files included."
+      - "That person does not pass the data to anyone who has no right to see that staff record under this Policy or under section 5 of the Procedure."
+    neighbour_passages:
+      - "Цей Порядок регулює заведення, ведення і зберігання особових справ та доступ до особових справ."
+      - "Право ознайомитися з особовою справою мають лише такі особи."
+    confidence: 0.25
+    note: "The Procedure says it governs access to personal files, and the Policy sets its own rule on who may receive the data of a personal file, though it names section 5 as the source of the right and passing data on can be read as confidentiality, not access."
+  - id: R-2
+    heuristic: B02
+    passages:
+      - "The sections \"Confidentiality\" and \"Reporting a breach\" of this Policy apply to all staff records, personal files included."
+      - "A staff member who learns that a person without the right to see a staff record has seen it reports this in writing to the Data Protection Officer within 1 working day of learning of it."
+    neighbour_passages:
+      - "Цей Порядок регулює заведення, ведення і зберігання особових справ та доступ до особових справ."
+      - "Начальник відділу кадрів перевіряє реєстр особових справ і журнал ознайомлення з особовими справами протягом першого місяця кожного кварталу."
+    confidence: 0.12
+    note: "The Policy sets a duty to report unauthorised access to personal files, which touches the access that the Procedure governs and controls in its section 6, but reporting a breach is not a rule on who may see a file, and both duties can be obeyed."
+  - id: R-3
+    heuristic: B02
+    passages:
+      - "Personal file means the set of documents about one staff member that the HR Department keeps, his or her performance reviews included; it is the term «особова справа» defined in section 2 of the Procedure."
+      - "The opening, keeping and storage of personal files and access to personal files are governed by the Procedure for Keeping HR Records («Порядок ведення кадрового обліку»), called \"the Procedure\" below, and this Policy sets no rule on them."
+    neighbour_passages:
+      - "Цей Порядок регулює заведення, ведення і зберігання особових справ та доступ до особових справ."
+      - "Особова справа містить такі документи."
+    confidence: 0.4
+    note: "The Procedure says it governs the keeping of personal files and lists their contents in its section 3, and the Policy itself says that performance reviews are part of a personal file instead of referring to the Procedure, though the words are a definition and not an instruction to the HR Department to file the reviews."
+accepted: []

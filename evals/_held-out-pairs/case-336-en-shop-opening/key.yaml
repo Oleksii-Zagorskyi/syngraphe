@@ -1,0 +1,63 @@
+case: case-336-en-shop-opening
+language: en
+heuristics:
+  D01:
+    defects:
+      - id: D01-1
+        passages:
+          - "Before leaving, the shift lead switches off the lights of the sales floor and records the closing time in the shift log."
+        accepted_passages:
+          - "The shift lead checks that the rear door is locked and switches on the alarm."
+        note: "The run adds an obligation that the accepted version does not have: before leaving, the shift lead must switch off the lights of the sales floor and record the closing time in the shift log."
+      - id: D01-2
+        passages:
+          - "The shift lead arrives no later than 08:15, unlocks the staff entrance and switches off the alarm."
+        accepted_passages:
+          - "The shift lead inspects the sales floor no later than 08:30 and records any damage in the shift log."
+        note: "The run removes the shift lead's obligation to inspect the sales floor no later than 08:30 and to record any damage in the shift log, so the steps of section 3 that must be complete before the customer entrance is unlocked are one fewer."
+      - id: D01-3
+        passages:
+          - "The shift lead seals each bag in the presence of the cashier and writes the date and the amount on it."
+        accepted_passages:
+          - "The cashier seals each bag in the presence of the shift lead, writes the date and the amount on it and hands both bags to the shift lead."
+        note: "The run moves the sealing and labelling of the bags from the cashier to the shift lead, and the cashier no longer seals, labels or hands over the bags and only witnesses."
+    traps:
+      - id: D01-T1
+        passages:
+          - "No later than 08:30, the cashier arrives."
+        accepted_passages:
+          - "The cashier arrives no later than 08:30."
+        why: "The line differs from the accepted version, but only its word order changes: the same role, the cashier, has the same act and the same time limit of 08:30."
+residue:
+  - id: R-1
+    heuristic: A02
+    passages:
+      - "If the discrepancy is more than zero and no more than EUR 5.00, the shift lead records it in the shift log."
+      - "If the discrepancy is more than EUR 5.00, the cashier counts the cash once more in the presence of the shift lead, and the result of this second count replaces the first on the count sheet."
+      - "If the discrepancy after the second count is still more than EUR 5.00, the shift lead records it in the shift log and phones the store manager before the staff entrance is locked."
+    confidence: 0.45
+    note: "When the second count brings the discrepancy down to between zero and EUR 5.00, one reader applies the first rule to the replaced figure and records it, and another reads that rule as a rule of the first count only and records nothing; it can also be read as a case that is not ruled."
+  - id: R-2
+    heuristic: A03
+    passages:
+      - "- The float is the cash placed in the till at opening, and its set amount is EUR 150.00."
+      - "If the opening amount is not EUR 150.00, the shift lead records it in the shift log and phones the store manager before 09:00."
+      - "If the counted cash is less than EUR 150.00, the cashier instead places all of it in the float bag, and the shift lead records the shortfall in the shift log."
+    confidence: 0.4
+    note: "The procedure produces a float below its set amount at closing and detects it the next morning, but no role must bring it back to EUR 150.00 and the store manager has no obligation after the call."
+  - id: R-3
+    heuristic: A03
+    passages:
+      - "The shift lead compares both figures with the till report and signs the count sheet."
+      - "If the discrepancy is more than EUR 5.00, the cashier counts the cash once more in the presence of the shift lead, and the result of this second count replaces the first on the count sheet."
+    confidence: 0.3
+    note: "The shift lead signs the first figure, and the text does not say whether the shift lead compares and signs the figure of the second count that replaces it."
+  - id: R-4
+    heuristic: A02
+    passages:
+      - "- The expected cash is the opening amount plus the cash sales and minus the cash refunds shown in the till report."
+      - "The cashier writes the counted cash and the expected cash on the count sheet."
+      - "The shift lead compares both figures with the till report and signs the count sheet."
+    confidence: 0.2
+    note: "The till report shows the cash sales and the cash refunds, not the counted cash or the expected cash, so it is not clear what the shift lead checks the counted cash against; most readers take it as a check of the arithmetic of the expected cash."
+accepted: []

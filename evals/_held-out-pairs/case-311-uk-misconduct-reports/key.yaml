@@ -1,0 +1,60 @@
+case: case-311-uk-misconduct-reports
+language: uk
+heuristics:
+  B01: {defects: [], traps: []}
+  B02:
+    defects: []
+    traps:
+      - id: B02-T1
+        passages:
+          - "Отримувач і Розслідувач не розкривають особу заявника нікому, крім одне одного."
+        neighbour_passages:
+          - "This procedure governs the internal investigation of a report: who investigates, how, in what time, and how the investigation ends."
+          - "How a report is made, received, registered and protected is governed by the policy «Політика повідомлення про порушення», and this procedure sets no rule of its own on those matters."
+          - "The Investigator handles the identity of the Reporter as section 6 of the policy «Політика повідомлення про порушення» requires."
+        why: "Політика встановлює обов'язок Розслідувача, ролі розслідування, яке регулює «Internal Investigation Procedure», і це схоже на перебирання чужого питання, але сам сусідній документ відсилає Розслідувача до розділу 6 політики щодо особи заявника, а захист заявника є питанням політики."
+  B03:
+    defects:
+      - id: B03-1
+        passages:
+          - "Строк розслідування встановлює розділ 8 «Extensions» того самого документа."
+        neighbour_passages:
+          - "## 5. Time limits"
+          - "## 7. Records"
+        note: "Документ «Internal Investigation Procedure» має сім розділів і жодного з назвою «Extensions», тож читач за посиланням не знаходить строку розслідування, який встановлює розділ 5 «Time limits»."
+    traps: []
+  B05:
+    defects:
+      - id: B05-1
+        passages:
+          - "Повідомлення стосується особи, якщо воно називає цю особу такою, що вчинила порушення або знала про нього і не повідомила."
+          - "Отримувачем повідомлення, яке стосується Уповноваженого з доброчесності, є Голова наглядової ради замість Уповноваженого з доброчесності."
+          - "Політика не поширюється на повідомлення в тій частині, у якій воно стосується члена наглядової ради."
+        neighbour_passages:
+          - "A report concerns a person if it names that person as the one who committed the misconduct."
+          - "The Subject means a person whom the report concerns."
+          - "- The worker is not the Subject and is not the Reporter."
+          - "The Deciding Role means the Director, except for a report that concerns the Director."
+          - "This procedure does not apply to a report in the part in which it concerns a member of the Supervisory Board."
+        note: "Повідомлення, яке називає особу такою, що знала про порушення і не повідомила, за політикою стосується цієї особи, а за сусіднім документом не стосується. Отримувач від цього не різниться, бо сусідній документ визначає Receiving Officer за розділом 3 політики: для повідомлення, яке так називає Уповноваженого з доброчесності, ним в обох текстах є Голова наглядової ради. Різняться наслідки: за сусіднім документом Уповноважений з доброчесності не є Subject такого повідомлення, тож умова «is not the Subject» не забороняє призначити його Розслідувачем повідомлення, яке за політикою стосується його; Директор лишається Deciding Role для повідомлення, яке називає його таким, що знав і не повідомив; а виняток щодо члена наглядової ради в політиці охоплює повідомлення, яке називає його таким, що знав і не повідомив, і в сусідньому документі не охоплює."
+    traps: []
+residue:
+  - id: R-1
+    heuristic: B01
+    passages:
+      - "Такий працівник не розкриває зміст повідомлення та особу заявника нікому, крім Отримувача."
+    neighbour_passages:
+      - "The Investigator may request documents and written explanations from any worker of the Organisation."
+      - "A worker who receives such a request answers it within five working days after the day of the request."
+    confidence: 0.25
+    note: "Працівник, який помилково отримав повідомлення і якого Розслідувач просить письмово пояснити сказане заявником, за сусіднім документом мусить відповісти, а за політикою не розкриває зміст нікому, крім Отримувача; це слабко, бо він може відповісти, не називаючи змісту й особи заявника."
+  - id: R-2
+    heuristic: B02
+    passages:
+      - "Отримувач реєструє анонімне повідомлення і передає його на розслідування так само, як повідомлення з іменем заявника."
+    neighbour_passages:
+      - "This procedure governs the internal investigation of a report: who investigates, how, in what time, and how the investigation ends."
+      - "The Receiving Officer assigns one Investigator to each registered report within three working days after the day of registration."
+    confidence: 0.15
+    note: "Слова «передає його на розслідування» схожі на власне правило політики про передачу зареєстрованого повідомлення на розслідування без посилання на сусідній документ, але рядок встановлює лише однакове поводження з анонімним повідомленням, а посилання на розділ 3 «Assigning the Investigator» є в розділі 5 політики."
+accepted: []

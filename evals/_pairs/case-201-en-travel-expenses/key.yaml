@@ -1,0 +1,46 @@
+case: case-201-en-travel-expenses
+language: en
+heuristics:
+  B01:
+    defects:
+      - id: B01-1
+        passages:
+          - "The employee submits the claim within 30 calendar days after the day of return."
+          - "The Organisation does not pay a claim submitted later than that."
+        neighbour_passages:
+          - "An employee claims an expense reimbursed under a valid exception within 60 calendar days after the day of return."
+        note: "For an expense under a valid exception the Finance Policy allows the claim within 60 calendar days after the day of return, and this policy refuses every claim submitted later than 30 calendar days, so a claim on day 45 is in time under one text and unpaid under the other."
+    traps: []
+  B02: {defects: [], traps: []}
+  B03:
+    defects:
+      - id: B03-1
+        passages:
+          - "An exception to the nightly hotel cap or to a transport cap is requested and decided as section 7 of the Finance Policy provides."
+        neighbour_passages:
+          - "## 7. Responsibilities and review"
+          - "## 6. Exceptions to an expense cap"
+          - "An employee who expects an expense to be higher than its expense cap may ask the Finance Director in writing for an exception."
+        note: "The policy sends the reader to section 7 of the Finance Policy for exceptions, but section 7 is the review section and says nothing on exceptions, which section 6 holds, so a reader who follows the reference does not find how to ask."
+    traps: []
+  B05:
+    defects: []
+    traps:
+      - id: B05-T1
+        passages:
+          - "The nightly hotel cap is the largest amount that the Organisation reimburses for one night of accommodation."
+        neighbour_passages:
+          - "An expense cap is the largest amount that the Organisation reimburses for one expense of a given kind."
+          - "The nightly hotel cap is 130 EUR for one night of accommodation."
+        why: "The policy defines the nightly hotel cap in its own words instead of by reference, but the words give the same meaning as the Finance Policy's expense cap applied to one night of accommodation, so no reader reckons differently."
+residue:
+  - id: R-1
+    heuristic: B02
+    passages:
+      - "The daily meal allowance needs no receipt."
+    neighbour_passages:
+      - "This policy sets every expense cap of the Organisation and the daily meal allowance."
+      - "No other document of the Organisation sets an expense cap or the daily meal allowance."
+      - "The employee does not present receipts for meals."
+    confidence: 0.4
+    note: "The policy states the receipt rule of the daily meal allowance as its own, without naming section 4 of the Finance Policy, which governs the allowance; a reader can also take it as a rule of the claim, which is this policy's own matter."

@@ -1,0 +1,57 @@
+case: case-308-en-printing
+language: en
+heuristics:
+  B01:
+    defects: []
+    traps:
+      - id: B01-T1
+        passages:
+          - "The person who releases a job collects every page from the output tray before leaving the print room."
+        neighbour_passages:
+          - "The person who prints a Restricted document stays at the printer from release until they hold every page."
+        why: "The two rules set different moments for the same person and the same pages, but a person who stays at the printer until they hold every page also collects every page before leaving the print room, so obeying the Policy obeys the Procedure."
+  B02:
+    defects:
+      - id: B02-1
+        passages:
+          - "The Office Manager places each Public paper copy found in a tray in a paper recycling bin or a shredding console, and delivers each classified paper copy found there to the Information Security Officer on the same working day, reading no further than its label."
+          - "The Information Classification Policy governs every classification label and its handling."
+        neighbour_passages:
+          - "It governs every classification label and the handling of all information that the Organisation holds, on paper and in electronic form."
+          - "A person who finds an unattended paper copy of a Public document places it in a paper recycling bin or a shredding console."
+          - "A person who finds an unattended paper copy of a classified document delivers it to the Information Security Officer on the same working day and reads no further than its label."
+        note: "The Policy governs the handling of every label, and the Procedure sets by label, as its own rule and without naming the section \"Paper copies\", what the Office Manager does with a paper copy found in a tray, though the Procedure itself says that the Policy governs every label and its handling. The two rules agree in what is done for each label: a Public paper copy goes into a paper recycling bin or a shredding console, and a classified paper copy goes to the Information Security Officer on the same working day, read no further than its label. They do not agree in the condition: the Policy's rules apply to an unattended paper copy, and the Procedure's rule applies to each paper copy found in a tray and does not repeat that condition. The agreement does not excuse the override."
+    traps: []
+  B03: {defects: [], traps: []}
+  B05: {defects: [], traps: []}
+residue:
+  - id: R-1
+    heuristic: B02
+    passages:
+      - "While the cross-cut shredder is out of order, the holder of a paper copy that may go only into the shredder keeps it and stores it as the same section requires."
+      - "The Information Classification Policy governs every classification label and its handling."
+    neighbour_passages:
+      - "It governs every classification label and the handling of all information that the Organisation holds, on paper and in electronic form."
+      - "- A Restricted paper copy goes only into a cross-cut shredder of the Organisation, and the holder feeds it in personally."
+    confidence: 0.3
+    note: "A paper copy that may go only into the shredder is the Restricted paper copy under another name, so the Procedure may set its own handling rule (\"keeps it\") for one label, though the rule follows from the Policy's only route and storage is referred to the Policy by name."
+  - id: R-2
+    heuristic: B02
+    passages:
+      - "The person who releases a job collects every page from the output tray before leaving the print room."
+    neighbour_passages:
+      - "It governs every classification label and the handling of all information that the Organisation holds, on paper and in electronic form."
+      - "The person who prints a Restricted document stays at the printer from release until they hold every page."
+    confidence: 0.25
+    note: "The Policy claims the handling of all information on paper and sets a collection rule for the Restricted label only, and the Procedure sets its own collection rule for every paper copy without naming the Policy, though that rule is not by label and concerns the use of the print room."
+  - id: R-3
+    heuristic: B05
+    passages:
+      - "The premises are floors 2 and 3 of the Organisation's office building."
+      - "From release until destruction, the holder of a classified paper copy follows the section \"Paper copies\" of that Policy on staying at the printer, on storage, on handing over and on taking the paper copy off the premises."
+    neighbour_passages:
+      - "The holder of a Restricted paper copy keeps it in a locked cabinet whenever they are not using it, gives it only to persons on the access list and does not take it off the premises."
+      - "A person prints a classified document only on a printer that is on the Organisation's premises and uses held-print release."
+    confidence: 0.15
+    note: "The Procedure fixes the premises as two floors and the Policy uses the word without a definition, so a reader of the Procedure may apply the two-floor sense to the Policy's rule on taking a Restricted paper copy off the premises, though the two texts cannot be shown to differ."
+accepted: []

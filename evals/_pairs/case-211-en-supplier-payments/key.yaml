@@ -1,0 +1,59 @@
+case: case-211-en-supplier-payments
+language: en
+heuristics:
+  B01:
+    defects:
+      - id: B01-1
+        passages:
+          - "The Accounts Payable Clerk sends the request for approval within one working day after the day the invoice passes the checks."
+        neighbour_passages:
+          - "Where the Chair of the Board is absent, the Accounts Payable Clerk sends the request for approval on the first working day on which the absence register no longer shows the Chair of the Board as away."
+          - "An approver is absent when the absence register kept by the Human Resources Officer shows the approver as away on the day the request for approval is to be sent."
+        note: "When an invoice passes the checks while the Chair of the Board, who is to approve instead, is absent, the Policy requires the request for approval on the next working day and the Regulation requires it only on the first working day after the Chair's absence ends, so the Accounts Payable Clerk cannot obey both."
+    traps: []
+  B02: {defects: [], traps: []}
+  B03:
+    defects:
+      - id: B03-1
+        passages:
+          - "The approver decides within the time limit and records the decision as section 6 of the Signing Authority Regulation requires."
+        neighbour_passages:
+          - "## 6. Ownership and revision"
+          - "The approver signs the decision in the payment register and enters its date."
+        note: "The Policy cites section 6 of the Regulation for the time limit and the record of the decision, but section 6 is \"Ownership and revision\" and holds neither, and the rules are in section 5, so an approver who follows the reference finds nothing to apply."
+    traps: []
+  B05:
+    defects: []
+    traps:
+      - id: B05-T1
+        passages:
+          - "The payment amount is the total of one supplier invoice, including taxes, or, where several invoices are issued under one purchase order, the total value of that purchase order, including taxes."
+        neighbour_passages:
+          - "The payment amount is the total of one supplier invoice, including taxes, except that where several invoices are issued under one purchase order the payment amount is the total value of that purchase order, including taxes."
+        why: "The Policy defines the payment amount in its own words instead of taking the Regulation's definition, which looks like a second meaning, but the two definitions give the same amount for every invoice and every purchase order."
+residue:
+  - id: R-1
+    heuristic: B03
+    passages:
+      - 'The approver of a payment depends on its payment amount and is the role named for the band in section 3 "Amount bands and approvers" of the Signing Authority Regulation.'
+    confidence: 0.15
+    note: "The Policy cites \"the role named for the band\" in the singular while the third band of the Regulation names two approvers, which is loose wording, because the reference still resolves."
+  - id: R-2
+    heuristic: B02
+    passages:
+      - "The Organisation pays no invoice without approval."
+      - "Where a payment is refused, the Accounts Payable Clerk informs the supplier and the ordering role of the reason within two working days after the day of the refusal, and the Organisation does not pay that invoice."
+    confidence: 0.15
+    note: "The Policy states that approval is required and what a refusal causes, which a reviewer can stretch into the Regulation's matter of who approves, but these are matters next to the governed ones."
+  - id: R-3
+    heuristic: B02
+    passages:
+      - "The payment amount is the total of one supplier invoice, including taxes, or, where several invoices are issued under one purchase order, the total value of that purchase order, including taxes."
+      - 'The terms approver, ordering role, payment register and request for approval have the meanings given in section 2 "Terms" of the Signing Authority Regulation.'
+    neighbour_passages:
+      - "It governs the amount bands and the roles that sign the approval for each band."
+      - "Other documents of the Organisation refer to this Regulation on these matters and do not set their own rules on them."
+      - "Every supplier payment falls into one of three bands according to its payment amount."
+    confidence: 0.45
+    note: "The Regulation governs the amount bands, a payment falls into a band by its payment amount, and the Policy defines that amount in its own words while it takes four other terms from section 2 of the Regulation, which a reviewer can read as an override, but the Regulation's scope names the amount bands and not the definition of the payment amount."
+accepted: []

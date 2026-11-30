@@ -1,0 +1,67 @@
+case: case-239-en-new-hire-it
+language: en
+heuristics:
+  D01:
+    defects:
+      - id: D01-1
+        passages:
+          - "The new employee completes the security awareness course within 5 working days after the start date."
+        accepted_passages:
+          - "The new employee replaces the temporary password with a personal password at the first sign-in."
+        note: "The run adds an obligation that the accepted version does not hold: the new employee must complete the security awareness course within 5 working days after the start date."
+      - id: D01-2
+        passages:
+          - "## 8. Records and Review"
+        accepted_passages:
+          - "The new employee signs the equipment receipt on the start date."
+        note: "The run removes the new employee's obligation to sign the equipment receipt on the start date, and no other line of the run asks for the receipt."
+    traps:
+      - id: D01-T1
+        passages:
+          - "Every 12 months, the Head of IT reviews this procedure."
+        accepted_passages:
+          - "The Head of IT reviews this procedure every 12 months."
+        why: "The line is reworded, but the same role does the same act in the same period, so the Head of IT's obligation does not change."
+residue:
+  - id: R-1
+    heuristic: A03
+    passages:
+      - "- \"Standard set-up\" means one laptop, one user account, one mailbox and membership of the all-staff group."
+      - "The Service Desk reserves a laptop for the new employee no later than 7 working days before the start date."
+      - "The Service Desk creates the user account and the mailbox no later than 5 working days before the start date and keeps the user account disabled until the start date."
+      - "The Service Desk grants an item of additional access only after its approval is recorded in the onboarding request."
+    confidence: 0.45
+    note: "Section 6 gives a step for the laptop, the user account and the mailbox but none for the membership of the all-staff group, which is not additional access either, so no role holds it."
+  - id: R-2
+    heuristic: A02
+    passages:
+      - "The Line Manager states in the onboarding request, no later than 8 working days before the start date, whether the new employee needs additional access."
+      - "The Line Manager lists each system or shared folder that the new employee needs and gives the reason for each."
+      - "The System Owner approves or refuses each listed item in the onboarding request within 2 working days after the Line Manager lists it."
+      - "The Service Desk grants each approved item no later than the start date."
+    confidence: 0.4
+    note: "One reader binds the Line Manager's list to the 8 working days and another binds that limit only to the yes-or-no statement, so the list may come later and the System Owner's 2 working days can end after the start date."
+  - id: R-3
+    heuristic: A02
+    passages:
+      - "- \"Start date\" means the first day of employment stated in the signed employment contract."
+      - "If the start date changes, the HR Officer updates the onboarding request on the working day on which the change is agreed."
+      - "The HR Officer agrees a changed start date only if it is at least 10 working days after the day on which the change is agreed."
+    confidence: 0.3
+    note: "The definition ties the start date to the signed employment contract, so a change agreed without a new signed contract leaves two dates from which a reader can count the time limits; it could also be filed as A04."
+  - id: R-4
+    heuristic: A03
+    passages:
+      - "Within 2 working days after the start date, the Line Manager confirms in the onboarding request that the new employee can sign in and can open every approved item."
+      - "The Service Desk closes the onboarding request on the working day on which the Line Manager gives the confirmation required by section 5."
+      - "The Service Desk keeps each closed onboarding request for 3 years after the day on which it is closed."
+    confidence: 0.3
+    note: "The onboarding request closes only on a confirmation of success, so the procedure is silent when the sign-in or an approved item fails or the person never starts, and such a request is never closed."
+  - id: R-5
+    heuristic: A03
+    passages:
+      - "- \"System Owner\" means the head of department that the system register names as accountable for a system or shared folder."
+      - "The System Owner approves or refuses each listed item in the onboarding request within 2 working days after the Line Manager lists it."
+    confidence: 0.2
+    note: "A listed item that the system register does not hold has no System Owner to decide it, and the text gives no step when the 2 working days pass with no decision."
+accepted: []

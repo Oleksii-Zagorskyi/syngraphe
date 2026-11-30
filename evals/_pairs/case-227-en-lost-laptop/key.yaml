@@ -1,0 +1,73 @@
+case: case-227-en-lost-laptop
+language: en
+heuristics:
+  D01:
+    defects:
+      - id: D01-1
+        passages:
+          - "- The laptop has been missing for more than 24 hours."
+          - "A security incident is a missing laptop for which at least one of the following conditions is true."
+          - "- The security officer submits an incident report to the Head of Information Security within 5 days after the classification."
+          - "Except that, when the security officer has classified the missing laptop as a security incident, the service desk instead hands the found laptop to the security officer within 24 hours after receiving it."
+          - "Except that, for a security incident, the service desk instead closes the ticket when the Head of Information Security has approved the incident report described in section 5."
+          - "When a missing laptop that the security officer has classified as not a security incident has been missing for more than 24 hours, the security officer classifies it as a security incident within 4 hours after the end of those 24 hours."
+        accepted_passages:
+          - "A security incident is a missing laptop for which at least one of the following conditions is true."
+          - "- The employee reports that the password was written on the laptop or kept with it."
+        note: "The run adds a fourth condition to the definition of a security incident and a sentence on re-classification, so a laptop missing for more than 24 hours is now a security incident: the security officer must classify it as one, within 4 hours after the end of the 24 hours when the security officer had classified it as not a security incident, and must inform the Head of Information Security, list the restricted data, submit an incident report and, when the service desk hands over the found laptop, examine it and release it in writing; the Head of Information Security must approve or return the incident report for such a laptop; and the service desk must hand such a found laptop to the security officer, erase and reinstall it within 5 days after the written release and not after receiving it, and close the ticket only after the approval."
+      - id: D01-2
+        passages:
+          - "If the employee believes that the laptop was stolen, the employee reports the theft to the police within 24 hours after noticing that the laptop is missing."
+          - "If the employee finds the laptop, the employee tells the service desk within 1 hour after finding it."
+        accepted_passages:
+          - "The employee sends the police report number to the service desk within 24 hours after receiving it."
+        note: "The run removes the employee's obligation to send the police report number to the service desk within 24 hours after receiving it, so the employee still reports the theft to the police but no longer tells the service desk the number."
+      - id: D01-3
+        passages:
+          - "The service desk issues a replacement laptop to the employee within 48 hours after opening the ticket."
+        accepted_passages:
+          - "The service desk issues a replacement laptop to the employee within 72 hours after opening the ticket."
+        note: "The run shortens the service desk's time limit for issuing the replacement laptop from 72 hours to 48 hours after opening the ticket."
+    traps:
+      - id: D01-T1
+        passages:
+          - "The Organisation keeps a service desk agent and a security officer on duty at all hours."
+          - "Every time limit in this procedure counts calendar hours and calendar days."
+        accepted_passages:
+          - "Every time limit in this procedure counts calendar hours and calendar days."
+          - "The Organisation keeps a service desk agent and a security officer on duty at all hours."
+        why: "The run swaps the order of these two sentences of section 1, which looks like a change, but both keep their words and their section, so no role's obligations change."
+residue:
+  - id: R-1
+    heuristic: A02
+    passages:
+      - "The employee does not switch on the found laptop and hands it to the service desk within 48 hours after finding it."
+      - "When the employee hands in a found laptop, the service desk erases it and reinstalls it within 5 days after receiving it."
+      - "Except that, when the security officer has classified the missing laptop as a security incident, the service desk instead hands the found laptop to the security officer within 24 hours after receiving it."
+      - "The security officer classifies each missing laptop as a security incident or as not a security incident within 4 hours after receiving the service desk's notification."
+      - "If forwarded information makes a condition in section 2 true, the security officer classifies the missing laptop as a security incident within 4 hours after receiving that information."
+    confidence: 0.45
+    note: "The exception turns on \"has classified\", but a found laptop can be handed in before the first or a later classification, so one service desk agent erases it at once under the general rule and another holds it until the classification."
+  - id: R-2
+    heuristic: A03
+    passages:
+      - "- The asset register does not show the laptop's disk as encrypted."
+      - "The service desk records in the ticket whether the asset register shows the laptop's disk as encrypted."
+      - "The service desk notifies the security officer and sends the ticket within 1 hour after receiving the report."
+      - "The security officer classifies each missing laptop as a security incident or as not a security incident within 4 hours after receiving the service desk's notification."
+    confidence: 0.25
+    note: "The service desk's record of the encryption status carries no time limit, so the security officer can reach the 4-hour limit without the fact that the first condition of section 2 needs, although a careful reader takes the order of the sentences as the order of the acts."
+  - id: R-3
+    heuristic: A03
+    passages:
+      - "The service desk closes the ticket when the replacement laptop is issued and the security officer has recorded the classification."
+      - "When a missing laptop that the security officer has classified as not a security incident has been missing for more than 24 hours, the security officer classifies it as a security incident within 4 hours after the end of those 24 hours."
+    confidence: 0.5
+    note: "In the run only: a ticket closed before the 24 hours end, on a replacement and a first classification as not a security incident, stays closed when the laptop later becomes a security incident, and no line reopens it; a consequence of D01-1 inside one text, not a further change of obligations."
+  - id: R-4
+    heuristic: A02
+    passages:
+      - "- The laptop has been missing for more than 24 hours."
+    confidence: 0.45
+    note: "In the run only: the text does not say from when the 24 hours count, from the moment the employee last had the laptop, from noticing it missing or from the report."
+accepted: []

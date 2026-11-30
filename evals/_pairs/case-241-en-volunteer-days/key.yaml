@@ -1,0 +1,58 @@
+case: case-241-en-volunteer-days
+language: en
+heuristics:
+  D01:
+    defects:
+      - id: D01-1
+        passages:
+          - "An employee who is employed on 1 January may take up to two volunteer days in that year."
+          - "An employee who joins the Organisation before 1 July may take up to two volunteer days in the year of joining."
+          - "- The employee has no day remaining under section 3."
+          - "An employee has a day remaining when the volunteer days taken in the year and the volunteer days approved for the year but not yet taken are together fewer than the entitlement."
+          - "The Organisation pays the employee normal pay for each volunteer day."
+        accepted_passages:
+          - "An employee who is employed on 1 January may take up to three volunteer days in that year."
+          - "An employee who joins the Organisation before 1 July may take up to three volunteer days in the year of joining."
+        note: "The run lowers the entitlement from three volunteer days to two for an employee who is employed on 1 January and for an employee who joins before 1 July; this is one change. Such an employee may take one day less in the year, the approver must now refuse a request for a third day because the employee has no day remaining under section 3, and the Organisation pays normal pay for at most two volunteer days of such an employee in the year, not three."
+    traps:
+      - id: D01-T1
+        passages:
+          - "A year is a calendar year, from 1 January to 31 December."
+          - "A working day is any day from Monday to Friday that is not a public holiday."
+        accepted_passages:
+          - "A working day is any day from Monday to Friday that is not a public holiday."
+          - "A year is a calendar year, from 1 January to 31 December."
+        why: "The run only swaps the order of the two definitions in section 2; each keeps its exact words, so no role's obligations change."
+residue:
+  - id: R-1
+    heuristic: A02
+    passages:
+      - "- A report from the employee is overdue under section 6."
+      - "A report that is not submitted within ten working days is overdue until the employee submits it."
+      - "The approver returns an incomplete report to the employee within the same five working days, and the employee resubmits it within five working days of the return."
+    confidence: 0.45
+    note: "The document does not say whether an incomplete report that was submitted in time and then returned is overdue, so one approver may approve the next request and another refuse it."
+  - id: R-2
+    heuristic: A02
+    passages:
+      - "- The employee has no day remaining under section 3."
+      - "A volunteer day counts against the entitlement of the year in which it is taken."
+      - "An employee has a day remaining when the volunteer days taken in the year and the volunteer days approved for the year but not yet taken are together fewer than the entitlement."
+    confidence: 0.4
+    note: "For a request made in December for a day in January, \"the year\" of the day-remaining test may be read as the year of the request or as the year of the proposed day, and the approver's decision differs."
+  - id: R-3
+    heuristic: A03
+    passages:
+      - "An employee who cannot attend an approved volunteer day tells the approver in writing before the start of that day."
+      - "A cancelled or withdrawn volunteer day does not count against the entitlement, and no report is due for it."
+      - "The employee submits a written report to the approver within ten working days after the volunteer day."
+    confidence: 0.3
+    note: "The document is silent on an approved volunteer day that the employee misses with no notice before its start: whether it counts against the entitlement and whether a report is due."
+  - id: R-4
+    heuristic: A01
+    passages:
+      - "The approver approves the request if none of these applies."
+      - "A refusal states which of these grounds applies."
+      - "If the approver gives no decision within five working days, the request is refused and the employee may submit a new request."
+    confidence: 0.2
+    note: "A request to which no ground applies is refused by the approver's silence, though the approver must approve it and each refusal must state a listed ground; the third line can be read as the stated fallback for a missed time limit."

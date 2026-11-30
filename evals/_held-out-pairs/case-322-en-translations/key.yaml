@@ -1,0 +1,43 @@
+case: case-322-en-translations
+language: en
+heuristics:
+  B01: {defects: [], traps: []}
+  B02:
+    defects:
+      - id: B02-1
+        passages:
+          - "The Records Clerk stores each registered translation in the electronic archive, in the same folder as its source document."
+        neighbour_passages:
+          - "Вона регулює реєстрацію та зберігання службових документів."
+          - "Діловод зберігає кожен службовий документ в електронному архіві Організації."
+        note: "The Instruction says it governs the storage of official documents, and a registered translation is one, yet the Policy sets its own storage rule with a folder requirement the Instruction does not hold and without naming the Instruction; both rules can be obeyed, so the flaw is authority, not a contradiction."
+    traps: []
+  B03:
+    defects:
+      - id: B03-1
+        passages:
+          - "The requesting unit head hands the approved translation to the Records Clerk for registration, as section 3 of the Instruction sets."
+        neighbour_passages:
+          - "## 3. Шаблони документів"
+          - "## 4. Реєстрація документів"
+        note: "The Policy cites section 3 of the Instruction for the handover for registration, but section 3 holds templates and section 4 holds registration, so the requesting unit head who follows the reference finds no time limit for the handover."
+    traps: []
+  B05:
+    defects: []
+    traps:
+      - id: B05-T1
+        passages:
+          - "An official document has the meaning that section 2 of the Instruction gives to the term «службовий документ»."
+        neighbour_passages:
+          - "Службовий документ — це документ, який працівник Організації створив або отримав під час виконання службових обов'язків і який діловод зареєстрував у реєстрі документів."
+        why: "The two texts use different words in different languages, which can look like two terms, but the Policy ties its English term to the Instruction's Ukrainian term by definition, so both name the same registered documents."
+residue:
+  - id: R-1
+    heuristic: B02
+    passages:
+      - "The corrected translation is reviewed, approved and handed for registration in the manner this Policy sets for a new translation."
+    neighbour_passages:
+      - "Вона регулює реєстрацію та зберігання службових документів."
+      - "Переклад службового документа передає діловодові працівник, який затвердив цей переклад, не пізніше наступного робочого дня після затвердження."
+    confidence: 0.15
+    note: "The sentence says the handing for registration follows the manner this Policy sets, a matter the Instruction governs, without naming the Instruction, but that manner is the Policy's own line that refers the handover to the Instruction, so the reference is carried through."

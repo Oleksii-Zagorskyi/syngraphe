@@ -1,0 +1,61 @@
+case: case-328-en-secondments
+language: en
+heuristics:
+  D01:
+    defects:
+      - id: D01-1
+        passages:
+          - "A secondment lasts at least 1 calendar month and at most 9 calendar months, counted from the start date."
+          - "The Head of People approves a proposal that was submitted on time, contains every item listed in section \"Proposal\" and keeps within every limit in section \"Time limits\"."
+        accepted_passages:
+          - "A secondment lasts at least 1 calendar month and at most 6 calendar months, counted from the start date."
+          - "The Head of People approves a proposal that was submitted on time, contains every item listed in section \"Proposal\" and keeps within every limit in section \"Time limits\"."
+        note: "The run raises the longest secondment from 6 to 9 calendar months, so the Head of People (or the Director of Operations acting instead) must now approve a proposal of 7 to 9 months that had to be refused, and the Home Manager and the Host Manager carry their duties for those longer secondments."
+      - id: D01-2
+        passages:
+          - "- The Host Manager sends the Home Manager and the employee written feedback on the employee's work within 10 working days after the last day of the secondment."
+        accepted_passages:
+          - "- The Host Manager sends the Home Manager a written report on the employee's attendance and progress by the fifth working day of each calendar month of the secondment."
+        note: "The run removes the Host Manager's duty to send the Home Manager a monthly written report on the employee's attendance and progress; only the feedback after the last day of the secondment remains."
+    traps:
+      - id: D01-T1
+        passages:
+          - "Within 10 working days after receiving a proposal, the Head of People decides on it."
+        accepted_passages:
+          - "The Head of People decides on each proposal within 10 working days after receiving it."
+        why: "The sentence is reordered, but the Head of People still decides on every proposal within the same 10 working days after receiving it, so no role's obligations change."
+residue:
+  - id: R-1
+    heuristic: A02
+    passages:
+      - "The Head of People approves a proposal that was submitted on time, contains every item listed in section \"Proposal\" and keeps within every limit in section \"Time limits\"."
+      - "A secondment lasts at least 1 calendar month and at most 9 calendar months, counted from the start date."
+      - "A secondment may be extended once, by at most 3 calendar months."
+      - "For an extension, the 20 working days are counted back from the current end date instead of the proposed start date, and the proposal states the new end date together with the original start date."
+    confidence: 0.45
+    note: "The document does not say if the longest duration counted from the start date also binds an extended secondment, so one Head of People approves an extension beyond that limit and another refuses it."
+  - id: R-2
+    heuristic: A01
+    passages:
+      - "A secondment lasts at least 1 calendar month and at most 9 calendar months, counted from the start date."
+      - "The employee, the Home Manager and the Host Manager may each end a secondment early by written notice to the Head of People, without giving reasons."
+      - "After such a notice, the last day of the secondment is the fifteenth working day after the day on which the Head of People receives the notice, instead of the approved end date."
+    confidence: 0.4
+    note: "A notice given in the first days of a secondment ends it before 1 calendar month has passed, and the document does not say if the minimum limits only the approved dates or also an early ending (the reader named A01 and A02)."
+  - id: R-3
+    heuristic: A03
+    passages:
+      - "Where the Head of People is the Home Manager or the Host Manager of a secondment, the Director of Operations performs every duty of the Head of People under this policy for that secondment instead."
+      - "The employee, the Home Manager and the Host Manager may each end a secondment early by written notice to the Head of People, without giving reasons."
+      - "After such a notice, the last day of the secondment is the fifteenth working day after the day on which the Head of People receives the notice, instead of the approved end date."
+    confidence: 0.2
+    note: "The substitution moves the duties of the Head of People to the Director of Operations, but receiving a notice or a proposal is not a duty, so in the substituted case the document does not say who receives them."
+  - id: R-4
+    heuristic: A05
+    passages:
+      - "This policy applies to every employee who has completed the probation period, except heads of department and the Director of Operations."
+      - "Within 10 working days after receiving a proposal, the Head of People decides on it."
+      - "Where the Head of People is the Home Manager or the Host Manager of a secondment, the Director of Operations performs every duty of the Head of People under this policy for that secondment instead."
+    confidence: 0.15
+    note: "The document never says that the Head of People is a head of department, so the Head of People could be in scope as an employee and decide on the proposal of the Head of People's own secondment."
+accepted: []

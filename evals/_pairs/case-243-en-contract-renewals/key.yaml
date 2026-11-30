@@ -1,0 +1,59 @@
+case: case-243-en-contract-renewals
+language: en
+heuristics:
+  D01:
+    defects:
+      - id: D01-1
+        passages:
+          - "- The proposed renewal term is longer than 12 months."
+          - "A rise in annual value of 10 percent or less, and a renewal term of 12 months or less, are not material changes."
+          - "The legal counsel reviews every renewal request that contains a material change."
+          - "Where the renewal contains a material change, the procurement officer sends the request to the legal counsel within 2 working days of making that record."
+          - "Where the opinion states that the Organisation may accept the material change, the procurement officer sends the request and the opinion to the approver named in section 6 within 2 working days."
+          - "Where the opinion states that the Organisation may not accept it, the procurement officer returns the request to the contract owner within 2 working days and does not send it to the approver."
+          - "Within 5 working days of that return, the contract owner either sends the procurement officer a revised renewal request, which is handled as a new request under section 3, or instructs the procurement officer in writing not to renew the contract."
+          - "The approver does not approve a renewal that contains a material change unless the legal counsel's opinion states that the Organisation may accept it."
+        accepted_passages:
+          - "- The proposed renewal term is longer than 24 months."
+          - "A rise in annual value of 10 percent or less, and a renewal term of 24 months or less, are not material changes."
+        note: "The definition of a material change now starts at a renewal term longer than 12 months, not 24, so a renewal with a term longer than 12 months and not longer than 24, and with no other material change, now takes the path of a material change: the procurement officer must send the request to the legal counsel, and then must send it with the opinion to the approver or return it to the contract owner; the legal counsel must review it; the approver may not approve it without a favourable opinion; and the contract owner, within 5 working days of a returned request, must send a revised request or instruct the procurement officer not to renew."
+      - id: D01-2
+        passages:
+          - "Within 5 working days of an approval or of a notice of non-renewal, the procurement officer records the outcome in the contract register and tells the contract owner."
+        accepted_passages:
+          - "Within 5 working days of an approval or of a notice of non-renewal, the procurement officer records the outcome in the contract register."
+        note: "The procurement officer gains an obligation: within the same 5 working days it must also tell the contract owner the outcome, where the accepted version required only the record in the contract register."
+      - id: D01-3
+        passages:
+          - "The procurement officer notifies the contract owner in writing 90 days before the notice date of each contract."
+          - "No later than 60 days before the notice date, the contract owner does one of two things."
+        accepted_passages:
+          - "The procurement officer notifies the contract owner in writing 120 days before the notice date of each contract."
+        note: "The procurement officer now notifies the contract owner 90 days before the notice date, not 120, so the contract owner has 30 days, not 60, for the review before the 60-day deadline for the renewal request."
+    traps:
+      - id: D01-T1
+        passages:
+          - "The procurement officer informs the contract owner of a refused renewal on the same working day."
+        accepted_passages:
+          - "Where the approver refuses a renewal, the procurement officer informs the contract owner on the same working day."
+        why: "The sentence is reworded, but the procurement officer still informs the contract owner of the same event, a refused renewal, on the same working day, so no role's obligations change."
+residue:
+  - id: R-1
+    heuristic: A05
+    passages:
+      - "The contract owner is the department head whom the contract register names as responsible for the contract."
+      - "The legal counsel reviews every renewal request that contains a material change."
+      - "Where the approver under these rules is the contract owner of the contract, the chief executive approves or refuses the renewal instead."
+      - "The approver does not approve a renewal that contains a material change unless the legal counsel's opinion states that the Organisation may accept it."
+    confidence: 0.25
+    note: "Section 6 replaces an approver who is also the contract owner, but no rule replaces the legal counsel where the legal counsel is the contract owner, so the legal counsel could give the opinion that clears its own renewal request."
+  - id: R-2
+    heuristic: A01
+    passages:
+      - "The procurement officer sends the supplier a written notice of non-renewal no later than 5 working days before the notice date in either of two situations."
+      - "- The contract owner has instructed non-renewal under section 4 or section 5."
+      - "The procurement officer processes a renewal request received after that deadline in the same way."
+      - "Within 5 working days of that return, the contract owner either sends the procurement officer a revised renewal request, which is handled as a new request under section 3, or instructs the procurement officer in writing not to renew the contract."
+    confidence: 0.2
+    note: "A late renewal request is processed in the same way, so an instruction not to renew under section 5 can arrive less than 5 working days before the notice date, and the procurement officer then cannot meet the deadline for the notice of non-renewal."
+accepted: []

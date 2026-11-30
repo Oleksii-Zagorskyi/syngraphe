@@ -1,0 +1,68 @@
+case: case-340-en-sabbaticals
+language: en
+heuristics:
+  D01:
+    defects:
+      - id: D01-1
+        passages:
+          - "Continuous service is the period of employment with the Organisation, counted from the employee's first day of employment, and includes an earlier employment with it that ended no more than 12 months before the current employment began."
+          - "An employee may apply for sabbatical leave if the employee holds an open-ended employment contract and will have at least 5 years of continuous service on the start date."
+          - "An employee who holds a fixed-term contract, or who will have fewer than 5 years of continuous service on the start date, is not eligible."
+          - "An employee who has already taken sabbatical leave is eligible again only if the employee will have at least 5 years of continuous service counted from the return date of the previous sabbatical leave, instead of from the first day of employment."
+          - 'The decision-maker refuses an application from an employee who is not eligible under the section "Eligibility" or whose proposed leave does not meet the section "Length and pay".'
+        accepted_passages:
+          - "Continuous service is the unbroken period of employment with the Organisation, counted from the employee's first day of employment."
+          - "An employee may apply for sabbatical leave if the employee holds an open-ended employment contract and will have at least 5 years of continuous service on the start date."
+          - "An employee who holds a fixed-term contract, or who will have fewer than 5 years of continuous service on the start date, is not eligible."
+          - "An employee who has already taken sabbatical leave is eligible again only if the employee will have at least 5 years of continuous service counted from the return date of the previous sabbatical leave, instead of from the first day of employment."
+          - 'The decision-maker refuses an application from an employee who is not eligible under the section "Eligibility" or whose proposed leave does not meet the section "Length and pay".'
+        note: "The run's definition of continuous service counts an earlier employment that ended no more than 12 months before the current one, so an employee who reaches 5 years only with that earlier employment may now apply, and the decision-maker, who had to refuse that application, must no longer refuse it as not eligible; the same change reaches the 5 years that the rule for a second sabbatical leave counts from the return date of the previous one."
+      - id: D01-2
+        passages:
+          - "Sabbatical leave lasts no fewer than 4 weeks and no more than 52 weeks, counted from the start date to the end date inclusive."
+          - 'The decision-maker refuses an application from an employee who is not eligible under the section "Eligibility" or whose proposed leave does not meet the section "Length and pay".'
+        accepted_passages:
+          - "Sabbatical leave lasts no fewer than 4 weeks and no more than 26 weeks, counted from the start date to the end date inclusive."
+          - 'The decision-maker refuses an application from an employee who is not eligible under the section "Eligibility" or whose proposed leave does not meet the section "Length and pay".'
+        note: "The run raises the longest sabbatical leave from 26 to 52 weeks, so the employee may now take a leave of more than 26 and no more than 52 weeks, the decision-maker, who had to refuse an application for such a leave, must no longer refuse it for its length, and the Head of People must keep the health insurance cover throughout the longer leave."
+      - id: D01-3
+        passages:
+          - "The employee submits a written application to the Line Manager at least 60 calendar days before the start date."
+          - "The Line Manager returns an application submitted fewer than 60 calendar days before the start date to the employee within 5 working days of receiving it, and the application is not considered further."
+          - 'Within 10 working days of receiving an application that meets the section "Application", the Line Manager sends the application to the Head of People with a written recommendation.'
+        accepted_passages:
+          - "The employee submits a written application to the Line Manager at least 90 calendar days before the start date."
+          - "The Line Manager returns an application submitted fewer than 90 calendar days before the start date to the employee within 5 working days of receiving it, and the application is not considered further."
+          - 'Within 10 working days of receiving an application that meets the section "Application", the Line Manager sends the application to the Head of People with a written recommendation.'
+        note: "The run shortens the time limit for an application from 90 to 60 calendar days before the start date, so the employee may apply later and the Line Manager must now send on with a recommendation, not return, an application submitted 60 to 89 calendar days ahead."
+    traps:
+      - id: D01-T1
+        passages:
+          - "No salary is paid by the Organisation for the period of sabbatical leave."
+        accepted_passages:
+          - "The Organisation pays no salary for the period of sabbatical leave."
+        why: "The run only turns the sentence into the passive: the Organisation still pays no salary for the period of sabbatical leave, and no role's obligation changes."
+residue:
+  - id: R-1
+    heuristic: A01
+    passages:
+      - "The Line Manager does not decide on the application."
+      - "Where the Managing Director is the applicant's Line Manager, no recommendation is made and the Managing Director decides within 30 working days of receiving the application."
+    confidence: 0.35
+    note: "The rule that the Line Manager does not decide is unqualified, while the Managing Director decides as the applicant's Line Manager, and the section \"Decision\" names its exceptions only against the Head of People's decision; most readers let the specific rule govern."
+  - id: R-2
+    heuristic: A02
+    passages:
+      - "An employee may apply for sabbatical leave if the employee holds an open-ended employment contract and will have at least 5 years of continuous service on the start date."
+      - "An employee who has already taken sabbatical leave is eligible again only if the employee will have at least 5 years of continuous service counted from the return date of the previous sabbatical leave, instead of from the first day of employment."
+    confidence: 0.3
+    note: "The rule for a second sabbatical leave does not say on which date the 5 years are measured, so one reader measures them on the new start date and another on the day of the application or of the decision; most readers carry \"on the start date\" over."
+  - id: R-3
+    heuristic: A03
+    passages:
+      - "The Head of People ensures that the Organisation continues the employee's health insurance cover throughout the sabbatical leave."
+      - "The decision-maker sends the decision in writing, with reasons for any refusal, to the employee and to the Line Manager on the day the decision is made."
+      - "Where the Managing Director is the applicant's Line Manager, no recommendation is made and the Managing Director decides within 30 working days of receiving the application."
+      - "If the Line Manager agrees, the new end date replaces the approved end date, provided the leave still lasts no fewer than 4 weeks."
+    confidence: 0.2
+    note: "No role must tell the Head of People of an approval that the Managing Director gives to a direct report, or of an earlier end date, so the duty to keep the health insurance cover rests on information that no one must give; this is a gap of notification, which A06 can also report."

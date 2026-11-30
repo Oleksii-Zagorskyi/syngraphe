@@ -1,0 +1,50 @@
+case: case-306-en-software-licences
+language: en
+heuristics:
+  B01: {defects: [], traps: []}
+  B02:
+    defects:
+      - id: B02-1
+        also: [B01]
+        passages:
+          - "When the budget holder has not decided on a form within five working days of receiving it, the IT Procurement Officer sends the form to the Finance Director, who approves or refuses it within two working days."
+          - "Every purchase of software is governed by the IT Purchasing Procedure."
+        neighbour_passages:
+          - "This procedure governs every purchase of software by the Organisation."
+          - "The approver approves or refuses the form within five working days of receiving it, writes the decision and its date on the form, and returns the form to the IT Procurement Officer."
+        note: "The IT Purchasing Procedure governs every purchase of software and its approval, and the policy sets its own escalation to the Finance Director for a budget holder who has not decided, which the procedure does not hold and for which the policy names no section of the procedure as its source; the flaw is authority, whether or not the two rules can both be obeyed."
+    traps: []
+  B03:
+    defects:
+      - id: B03-1
+        passages:
+          - "The Licence Administrator enters each bought licence in the register within three working days of receiving the handover described in the IT Purchasing Procedure, section 8 \"Licence handover\"."
+        neighbour_passages:
+          - "## 5. Receipt and handover"
+          - "## 7. Records and ownership"
+        note: "The IT Purchasing Procedure ends at section 7 and has no section titled \"Licence handover\", so the Licence Administrator who follows the reference finds no handover and no event from which the three working days run."
+    traps: []
+  B05: {defects: [], traps: []}
+residue:
+  - id: R-1
+    heuristic: B02
+    passages:
+      - "A budget holder who decides to renew the licence submits a Licence Request Form as set out in the IT Purchasing Procedure, section 6 \"Renewal\"."
+      - "Every purchase of software is governed by the IT Purchasing Procedure."
+    neighbour_passages:
+      - "This procedure governs every purchase of software by the Organisation."
+      - "A purchase of software is any acquisition of a licence for payment, including a first licence, an additional licence and a renewal."
+      - "The requester is the employee who submits a Licence Request Form."
+      - "When the requester is the budget holder, the Finance Director is the approver instead of the budget holder."
+    confidence: 0.3
+    note: "A renewal is a purchase that the procedure governs and the procedure lets any employee be the requester, yet the policy names the budget holder as the one who submits the renewal form, which section 6 of the procedure does not say; the sentence names its source and can be read as a condition and not as a rule that only the budget holder submits, so this is probably not an override."
+  - id: R-2
+    heuristic: B02
+    passages:
+      - "An employee who needs software that requires a licence submits a Licence Request Form as set out in the IT Purchasing Procedure, section 2 \"Request\"."
+    neighbour_passages:
+      - "The requester is the employee who submits a Licence Request Form."
+      - "One Licence Request Form requests one licence for one user."
+      - "The requester completes the form and sends it to the IT Procurement Officer."
+    confidence: 0.15
+    note: "The procedure keeps the requester and the user apart, and the policy says that the employee who needs the software submits the form; the sentence names its source and reads as a pointer, not as a rule."

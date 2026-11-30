@@ -1,0 +1,57 @@
+case: case-233-en-month-end-close
+language: en
+heuristics:
+  D01:
+    defects:
+      - id: D01-1
+        passages:
+          - "No preparer submits a journal for the closed month after 18:00 on working day 2."
+          - "For each error reported to the controller or found by the controller after that time, the controller instructs the accountant assigned to the affected account to correct it by a journal in the next month's close."
+        accepted_passages:
+          - "An accountant who finds an error in the closed month after that time reports it to the controller in writing within 1 working day."
+        note: "The run removes the accountant's duty to report in writing within 1 working day an error found in the closed month after the journal deadline. Only the accountant's obligations change: the controller's duty to instruct a correction for each error reported or found is the same in both texts, but in the run no role must report an error to the controller."
+      - id: D01-2
+        passages:
+          - "Each accountant reconciles every balance sheet account assigned to that accountant to its supporting record and signs the reconciliation."
+        accepted_passages:
+          - "Each accountant reconciles every balance sheet account assigned to that accountant to its supporting record."
+        note: "The run adds an obligation for the accountant: each accountant must now sign every reconciliation, which the accepted version did not require."
+    traps:
+      - id: D01-T1
+        passages:
+          - "## 9. Keeping of records"
+        accepted_passages:
+          - "## 9. Records"
+        why: "The heading of section 9 is renamed, but the section keeps the same two keeping duties of the controller and of each preparer, and no line of the text refers to the section by its name, so no role's obligations change."
+residue:
+  - id: R-1
+    heuristic: A03
+    passages:
+      - "Before working day 1 of each close, the controller assigns every supplier account, customer account and balance sheet account to one accountant in the account assignment list."
+      - "For each error reported to the controller or found by the controller after that time, the controller instructs the accountant assigned to the affected account to correct it by a journal in the next month's close."
+    confidence: 0.45
+    note: "Only supplier, customer and balance sheet accounts are assigned, so an error that affects only income or expense accounts, or two accounts assigned to two accountants, leaves the controller with no single accountant to instruct; the item is also readable as A06."
+  - id: R-2
+    heuristic: A02
+    passages:
+      - "The accountant records in the reconciliation every difference that the accountant cannot explain."
+      - "The controller approves a reconciliation that agrees with its supporting record or that records every remaining difference."
+      - "The controller lists in the pack every reconciliation that is not approved, every recorded difference and every rejected journal."
+    confidence: 0.35
+    note: "The accountant must record only the differences the accountant cannot explain, but the controller approves only a reconciliation that records every remaining difference, so for an explained difference that still remains one reader has the controller approve and another has the controller return the reconciliation."
+  - id: R-3
+    heuristic: A02
+    passages:
+      - "For each error reported to the controller or found by the controller after that time, the controller instructs the accountant assigned to the affected account to correct it by a journal in the next month's close."
+      - "The controller does not reopen a locked month."
+    confidence: 0.3
+    note: "The words after that time have no end, so the next month's close can mean the close of the month after the closed month, which may already be locked, or the next close after the error is found, and the two readers post the correction in different months."
+  - id: R-4
+    heuristic: A03
+    passages:
+      - "The preparer of a journal is the accountant or the controller who drafts it."
+      - "Each accountant attaches to every journal the calculation and the source document that support it."
+      - "The CFO approves or rejects every journal prepared by the controller, whatever its amount."
+      - "Each preparer keeps the journals that the preparer posted, with their attachments, for 7 years."
+    confidence: 0.25
+    note: "The controller is a preparer and section 9 expects attachments from each preparer, but the duty to attach the calculation and the source document is laid on accountants only, so a controller's journal reaches the CFO with no required support."

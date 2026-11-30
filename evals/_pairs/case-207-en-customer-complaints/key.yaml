@@ -1,0 +1,34 @@
+case: case-207-en-customer-complaints
+language: en
+heuristics:
+  B01: {defects: [], traps: []}
+  B02:
+    defects:
+      - id: B02-1
+        passages:
+          - "Retention holds and the disposal of records are governed by the Records Retention Policy."
+          - "The Organisation keeps a complaint file for 6 years from its closure date."
+        neighbour_passages:
+          - "This policy governs every retention period for the records of the Organisation."
+          - "No other document of the Organisation sets a retention period, and a document that needs one refers to section 4 of this policy."
+          - "- Complaint file: the record owner is the Complaints Officer, and the retention period is 6 years from the closure date of the complaint."
+        note: "The Records Retention Policy governs every retention period and requires any other document to refer to its section 4, yet this policy sets the 6 years of a complaint file itself instead of referring to it, and the present agreement of the two periods does not excuse the override."
+    traps: []
+  B03:
+    defects:
+      - id: B03-1
+        passages:
+          - "The Complaints Officer disposes of a complaint file only under section 6 \"Disposal\" of the Records Retention Policy, after the approval of the Archive Officer that section requires."
+        neighbour_passages:
+          - "The Records Manager approves or refuses the proposal in writing within 15 calendar days after receiving it."
+        note: "The policy cites an approval of the Archive Officer as required by section 6 of the Records Retention Policy, but that section has the Records Manager approve a disposal and names no Archive Officer, so a Complaints Officer who follows the reference waits for an approval from a role that does not exist."
+    traps: []
+  B05: {defects: [], traps: []}
+residue:
+  - id: R-1
+    heuristic: A02
+    passages:
+      - "Any other employee who receives a complaint passes it to the Complaints Officer within 2 calendar days after the receipt date."
+    confidence: 0.3
+    note: "The word \"other\" follows a sentence about the employee who receives a spoken complaint, so a reader can take it as other than that employee and not as other than the Complaints Officer."
+accepted: []

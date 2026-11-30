@@ -1,0 +1,54 @@
+case: case-316-en-referral-bonuses
+language: en
+heuristics:
+  B01:
+    defects:
+      - id: B01-1
+        passages:
+          - "For a vacancy that is marked as hard to fill, the referral bonus is 2,000 euros gross instead of 1,000 euros."
+        neighbour_passages:
+          - "No one-off payment is larger than 1,500 euros gross, and the Finance Controller approves no request for a larger amount."
+        note: "For a referral to a hard-to-fill vacancy the document sets a referral bonus of 2,000 euros gross, and the Pay Policy forbids any one-off payment above 1,500 euros gross, so the Finance Controller cannot approve the request for the amount the document sets."
+    traps: []
+  B02: {defects: [], traps: []}
+  B03:
+    defects: []
+    traps:
+      - id: B03-T1
+        passages:
+          - "The Recruitment Lead, on behalf of the Head of People as policy owner, prepares the payment request for each earned bonus under section 3 of the Pay Policy."
+          - "The Head of People owns this policy."
+        neighbour_passages:
+          - "\"Policy owner\" means the role that the policy creating a one-off payment names as its owner."
+          - "The policy owner, or a role acting on the policy owner's behalf under that policy, prepares the payment request and sends it to the Finance Controller within 5 working days after the day the payment becomes due."
+        why: "The document cites the role \"policy owner\" and has a different role prepare the payment request, which looks like a reference the Pay Policy does not hold, but the Pay Policy defines the role, lets a role acting on its behalf prepare the request, and holds that rule in section 3."
+  B05:
+    defects:
+      - id: B05-1
+        passages:
+          - "\"Working day\" means a day from Monday to Friday, public holidays included."
+          - "The Recruitment Lead checks each referral within 5 working days after the form is submitted and tells the referrer in writing whether it is valid."
+        neighbour_passages:
+          - "\"Working day\" means a day from Monday to Friday that is not a public holiday observed by the Organisation."
+        note: "The document counts a public holiday on a weekday as a working day and the Pay Policy does not, so in a week with such a holiday the Recruitment Lead must answer a day earlier than a reader who uses the Pay Policy's term, and the 20 and 10 working days of a disagreement move the same way."
+    traps: []
+residue:
+  - id: R-1
+    heuristic: B02
+    passages:
+      - "The Recruitment Lead, on behalf of the Head of People as policy owner, prepares the payment request for each earned bonus under section 3 of the Pay Policy."
+    confidence: 0.05
+    note: "The document names who prepares the payment request, a matter the Pay Policy governs, but the Pay Policy delegates exactly this to a role acting on the policy owner's behalf and the document names the Pay Policy as its source."
+  - id: R-2
+    heuristic: B02
+    passages:
+      - "The referral bonus is 1,000 euros gross."
+    confidence: 0.05
+    note: "The document says the amount is gross, a matter section 5 of the Pay Policy speaks of, but the Pay Policy leaves the amount to the policy that creates the payment and lets that policy say otherwise."
+  - id: R-3
+    heuristic: B01
+    passages:
+      - "That decision is final."
+    confidence: 0.05
+    note: "The Head of People's final decision on a referral could look as if it clashes with the Finance Controller's check of the payment request, but the two roles decide different things."
+accepted: []

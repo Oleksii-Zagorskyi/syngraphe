@@ -1,0 +1,46 @@
+case: case-318-en-pest-control
+language: en
+heuristics:
+  B01:
+    defects:
+      - id: B01-1
+        passages:
+          - "Food preparation starts or resumes in a treated area as soon as the Contractor has left it."
+        neighbour_passages:
+          - "The Shift Supervisor on duty carries out an additional hygiene check of an area after a treatment in that area and before food preparation starts or resumes there."
+        note: "After a treatment the document lets food preparation resume in the area once the Contractor has left, while the Food Safety Plan forbids it there until the Shift Supervisor on duty has carried out the additional hygiene check, so one text permits what the other forbids."
+    traps: []
+  B02:
+    defects: []
+    traps:
+      - id: B02-T1
+        passages:
+          - "A hygiene defect seen during a pest inspection is handled as section 4, \"Hygiene defects\", of the Food Safety Plan requires."
+        neighbour_passages:
+          - "It governs every hygiene check in the kitchen: who carries it out, when, against which checklist, how it is recorded and what follows a hygiene defect."
+          - "No other document of the Organisation sets a rule for a hygiene check."
+        why: "The line speaks of what follows a hygiene defect, a matter that the Food Safety Plan reserves, but it sets no rule of its own and names section 4 of the Food Safety Plan as the rule that applies."
+  B03:
+    defects:
+      - id: B03-1
+        passages:
+          - "Food that may have been in contact with a pest or a pest sign is handled as section 6, \"Food that may be contaminated\", of the Food Safety Plan requires."
+        neighbour_passages:
+          - "## 5. Food that may be contaminated"
+          - "## 6. Records"
+        note: "The reference gives section 6 with the title of section 5, and section 6 of the Food Safety Plan is the keeping of records and holds no handling of food, so a reader who follows the number finds no isolation rule."
+    traps: []
+  B05: {defects: [], traps: []}
+residue:
+  - id: R-1
+    heuristic: B02
+    passages:
+      - "A pest sign is a live or dead pest outside a trap, droppings, gnaw marks, nest material or packaging damaged by a pest."
+      - "After entering a pest sign, the Shift Supervisor assigns a member of kitchen staff to remove any droppings, nest material, damaged packaging or dead pest and to clean the place before food preparation starts or continues in that area."
+    neighbour_passages:
+      - "This plan also governs the handling of food that may be contaminated."
+      - "Food may be contaminated when it has been in contact with a pest, a pest sign or a pesticide, when it has touched a surface or equipment that a hygiene defect concerns, or when its packaging is damaged."
+      - "The Shift Supervisor on duty places the food in the container marked for isolated food within 30 minutes after finding it or being told of it, and enters it in the isolation record."
+    confidence: 0.25
+    note: "The document has an assigned member of kitchen staff remove damaged packaging, which may still hold food whose handling the Food Safety Plan governs and gives to the Shift Supervisor on duty, though the packaging can be read as the material alone and the food can be isolated first."
+accepted: []

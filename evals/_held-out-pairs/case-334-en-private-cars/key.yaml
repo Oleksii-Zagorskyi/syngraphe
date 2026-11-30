@@ -1,0 +1,78 @@
+case: case-334-en-private-cars
+language: en
+heuristics:
+  D01:
+    defects:
+      - id: D01-1
+        passages:
+          - "Despite the first sentence of this definition, a journey between an employee's home and the employee's usual place of work is a business journey when the employee makes it on a day off at the Line Manager's written request, and is not a business journey otherwise."
+          - "The employee requests approval in writing from the Line Manager before each business journey and states the date, the destination and the planned distance."
+          - "The Line Manager approves or refuses the request in writing within 2 working days of receiving it."
+          - "The Organisation pays mileage only for a business journey approved under section 4."
+          - "The employee submits a mileage claim to the Finance Controller within 10 working days after the day on which the business journey ends."
+          - "An employee may use a private car for a business journey only while the car is entered in the register of private cars."
+          - "A business journey with a planned distance of more than 300 kilometres needs the approval of the Line Manager and then the approval of the Director."
+          - "The Finance Controller checks each mileage claim against section 4 and section 5 within 5 working days of receiving it."
+          - "The Payroll Officer pays each confirmed claim together with the employee's salary for the month after the month of confirmation."
+        accepted_passages:
+          - "A journey between an employee's home and the employee's usual place of work is not a business journey."
+          - "The employee requests approval in writing from the Line Manager before each business journey and states the date, the destination and the planned distance."
+          - "The Line Manager approves or refuses the request in writing within 2 working days of receiving it."
+          - "The Organisation pays mileage only for a business journey approved under section 4."
+          - "The employee submits a mileage claim to the Finance Controller within 10 working days after the day on which the business journey ends."
+          - "An employee may use a private car for a business journey only while the car is entered in the register of private cars."
+          - "A business journey with a planned distance of more than 300 kilometres needs the approval of the Line Manager and then the approval of the Director."
+          - "The Finance Controller checks each mileage claim against section 4 and section 5 within 5 working days of receiving it."
+          - "The Payroll Officer pays each confirmed claim together with the employee's salary for the month after the month of confirmation."
+        note: "The run changes the definition so that a journey between home and the usual place of work, made on a day off at the Line Manager's written request, is a business journey: the employee must now request approval and may claim mileage, the Line Manager must decide the request, the Director must decide such a journey of more than 300 kilometres, the car must be in the register, the Finance Controller must check the claim and the Payroll Officer must pay a confirmed claim; in the accepted version none of these applied."
+    traps:
+      - id: D01-T1
+        passages:
+          - "The register of private cars is kept by the Finance Controller."
+        accepted_passages:
+          - "The Finance Controller keeps the register of private cars."
+        why: "The sentence changed from active to passive, but the same role, the Finance Controller, keeps the same register, so no role's obligations change."
+      - id: D01-T2
+        passages:
+          - "The mileage rate per kilometre is 4.50 crowns."
+        accepted_passages:
+          - "The mileage rate is 4.50 crowns per kilometre."
+        why: "The words changed their order, but the rate is the same 4.50 crowns for the same kilometre, so no amount and no role's obligations change."
+residue:
+  - id: R-1
+    heuristic: A05
+    passages:
+      - "The Director performs the duties of the Finance Controller under this section for the Finance Controller's own car."
+      - "The Finance Controller checks each mileage claim against section 4 and section 5 within 5 working days of receiving it."
+      - "The Director checks the Finance Controller's own claim instead of the Finance Controller."
+      - "It applies to every employee of the Organisation, including the Director."
+    confidence: 0.35
+    note: "The Finance Controller enters the Director's car and confirms the Director's claims and the Director does both for the Finance Controller, so the two roles approve each other's acts, though each act is a different act and the substitution is the usual cure for self-approval."
+  - id: R-2
+    heuristic: A03
+    passages:
+      - "An employee may use a private car for a business journey only while the car is entered in the register of private cars."
+      - "The Organisation pays mileage only for a business journey approved under section 4."
+      - "The claim states the date, the destination and both odometer readings, and includes every written approval."
+      - "The Finance Controller checks each mileage claim against section 4 and section 5 within 5 working days of receiving it."
+    confidence: 0.3
+    note: "No role checks the register when a journey is approved or a claim is checked, and the claim does not name the car, so the text is silent on a claim for an approved journey made in a car that is not in the register."
+  - id: R-3
+    heuristic: A02
+    passages:
+      - "The employee submits a mileage claim to the Finance Controller within 10 working days after the day on which the business journey ends."
+      - "The Finance Controller checks each mileage claim against section 4 and section 5 within 5 working days of receiving it."
+      - "The Finance Controller then confirms the claim in writing, or rejects it in writing with the reason."
+      - "The Director checks the Finance Controller's own claim instead of the Finance Controller."
+    confidence: 0.25
+    note: "The text does not say whether the Finance Controller submits the own claim to the Director, nor whether the Director's check carries the 5 working days and the duty to confirm or reject in writing, so the Director's obligations can be listed in two ways."
+  - id: R-4
+    heuristic: A03
+    passages:
+      - "If either document is not valid, the Finance Controller refuses the entry in writing, with the reason, within the same 5 working days."
+      - "The employee submits a copy of the new insurance certificate to the Finance Controller before the certificate on record expires."
+      - "The employee notifies the Finance Controller in writing within 3 working days after the driving licence ceases to be valid."
+      - "The Finance Controller removes a car from the register on the working day after the insurance certificate on record expires without a new one, and on the working day on which the notice about the driving licence arrives."
+    confidence: 0.2
+    note: "The validity check is set only for the first entry, so the text is silent on a new insurance certificate that is not valid, and for up to 3 working days after the driving licence ceases to be valid the car is still in the register."
+accepted: []

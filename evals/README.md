@@ -7,6 +7,8 @@ The cases and the dated results of the AI reader's prompts (`docs/evaluation-str
 | `_cases/<case>/document.md` | An invented document, written clean and then planted with defects. Its frontmatter marks it as invented and names its language |
 | `_cases/<case>/key.yaml` | What the heuristics must find in that document |
 | `_held-out/<case>/` | The held-out set, in the same form, numbered from `case-101`: written without sight of the prompt, never read to tune it; its result decides the target and the load (DL-0579) |
+| `_pairs/<case>/` | The development set of the heuristics across documents and of D01, numbered from `case-201` (DL-0582). A B case holds `document.md`, the document analysed, and `neighbour.md`, its neighbour; a D01 case holds `document.md`, the run, and `accepted.md`, its accepted version; one `key.yaml` each |
+| `_held-out-pairs/<case>/` | Their held-out set, in the same form, numbered from `case-301`, under DL-0579's rules |
 | `progress.md` | Every API result of every prompt in date order — generated from the result folders; not edited by hand |
 | `<id>-<slug>/cases.yaml` | The cases of one prompt's set |
 | `<id>-<slug>/results/<date>-<model>-<effort>-<hash12>/` | One measurement of one prompt version: the set run three times. `<hash12>` begins the prompt version's hash (`prompts/README.md`) |
@@ -17,6 +19,8 @@ For each heuristic, the key lists:
 
 - **`defects`** — each planted defect, with the `passages` it rests on. A finding whose quotes overlap a defect's passages matches it. `also` names other heuristics whose finding on the same passages is right as well, where one flaw is honestly two kinds.
 - **`traps`** — passages that look like that heuristic's defect but are not one, each with `why`. A finding on a trap counts as wrong.
+
+In a case of two texts, a key item's `passages` are lines of `document.md`, as in every key; its `neighbour_passages` are lines of `neighbour.md`, and for D01 its `accepted_passages` are lines of `accepted.md`. Each D01 defect is one change the run makes, its `note` naming every role whose obligations it changes; a duty moved from one role to another is one item. A D01 trap is an edit that changes no role's obligations (DL-0582). Every B case is in the set of each of B01, B02, B03 and B05; an override is a B02 defect even where the two rules agree, and that agreement is a B01 trap (DL-0583).
 
 **`residue`** lists flaws that came with the writing and were not planted, each with the heuristic most likely to report it and a `confidence`, from 0 to 1, that it is a real defect of that kind. A finding on residue stays unmatched and waits on a ruling; the residue shows the reviewer what is already known on those lines. A `note` explains a judgment a reader might not share.
 

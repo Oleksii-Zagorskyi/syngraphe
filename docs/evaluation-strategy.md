@@ -44,6 +44,8 @@ Set by DL-0570, DL-0576 and DL-0577. Prompts are the code, evals the tests and t
 | `prompts/<id>-<slug>/` | one prompt's versions, `prompt-01.md` onward, never edited once written, and its settings — the heuristics it covers, model, effort and the version it loads; `P01-base-read` is the shared base, `P02-judge` the judge, `P03-read-document` the six heuristics within a document (`prompts/README.md`, ADR-0026) |
 | `evals/_cases/<case>/` | the development set: an invented document and its key, naming each heuristic's planted defects and traps; used freely to tune |
 | `evals/_held-out/<case>/` | the held-out set, in the same form, numbered from `case-101`; written without sight of the prompt, never read to tune it; its result decides the target and the load (DL-0579) |
+| `evals/_pairs/<case>/` | the development set of B01, B02, B03, B05 and D01: a document and one neighbour, or a run and its accepted version, and one key, from `case-201` (DL-0582) |
+| `evals/_held-out-pairs/<case>/` | their held-out set, in the same form, from `case-301` |
 | `evals/_adversarial/` | the injection set |
 | `evals/<id>-<slug>/` | a list naming the documents of the prompt's set, and every dated result of its versions under each version's hash |
 
@@ -52,6 +54,7 @@ A document serves several heuristics (DL-0566), so the documents are shared and 
 ## The case set
 
 - **A case is an invented document and its key**, in `evals/_cases/<case>/` (DL-0570, DL-0573). The key names each planted defect, the heuristic it belongs to and the passages it rests on, and each **trap** — a passage that looks like a defect of that heuristic and is not (DL-0563). **Planted defects alone are what a prompt must find**: they form the recall denominator, fixed by the case's design. A real flaw found after the key was written becomes an **accepted finding** — correct for precision, outside recall — and is promoted to a planted defect only on the owner's word, when a careful human reviewer of that kind of document would be expected to catch it and it changes what a reader does. A held-out key's planted defects are frozen when the owner approves the set; the three added before that rule stay planted (DL-0581).
+- **A case of two texts is one folder** (DL-0582): for B01, B02, B03 and B05 the document and one neighbour, for D01 the run and its accepted version, both whole, since the call reads both. Its key says which text each quoted line is in. Every B case is scored by each of the four B heuristics, so a case without one heuristic's defects tests its restraint.
 - **A document may serve several heuristics.** Each heuristic is scored on every document of its set, so a document without its defects tests its restraint (DL-0566).
 - **The language is what these tests are about**: the documents the agents read are mostly Ukrainian, so every set has Ukrainian and English cases.
 - **Every document is invented.** Nothing from a real document enters the repository, as a case or as a key (`CLAUDE.md § The data boundary`).
@@ -112,7 +115,7 @@ Context: the document alone, read from the prose. A passive obligation the docum
 Context: the document and one neighbour of the reviewer's scope per call (DL-0559). Cost grows with each neighbour.
 
 ### B02 — Override of a matter another document governs
-Context: the document and one neighbour per call. Agreement between the two documents is a trap: B02 is about authority, not contradiction.
+Context: the document and one neighbour per call. B02 is about authority, not contradiction: a document that sets its own rule on a matter its neighbour governs is a defect even where the two rules agree, and that agreement is a B01 trap. A B02 trap is a passage that looks like an override and is not one — the neighbour's rule restated with the neighbour named as its source, a ruling on a matter next to the governed one, a delegation the neighbour gives (DL-0583).
 
 ### B03 — Broken outbound reference
 Context: the document and one neighbour per call.

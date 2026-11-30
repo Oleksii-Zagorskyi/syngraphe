@@ -1,0 +1,64 @@
+case: case-203-en-goods-receiving
+language: en
+heuristics:
+  B01:
+    defects:
+      - id: B01-1
+        passages:
+          - 'No lot leaves the inspection area until the Receiving Clerk and the Shift Supervisor have received its Incoming Inspection Record.'
+          - 'On the working day the Rejection Notice is issued, the Forklift Operator moves all other rejected goods to the quarantine area, and the Receiving Clerk fixes a red "Rejected" label to each package.'
+          - 'The Forklift Operator then moves the quantity presented to the storage location that the warehouse system assigns.'
+        neighbour_passages:
+          - 'After the checks, the Quality Inspector returns the sample units to the lot and moves the lot to the storage location that the warehouse system assigns.'
+          - 'What the warehouse does with a lot after it receives the record is set in section 6 "Rejection" and section 7 "Put-away and records" of the Standard Operating Procedure: Goods Receiving at the Warehouse.'
+        note: 'The instruction has the Quality Inspector move every lot to storage straight after the checks, while the procedure holds the lot in the inspection area until the Incoming Inspection Record is received and then has the Forklift Operator move a failed lot to the quarantine area and a passed lot to storage, so a failed lot cannot go both ways and for a passed lot the actor and the moment differ.'
+    traps: []
+  B02:
+    defects: []
+    traps:
+      - id: B02-T1
+        passages:
+          - 'The Quality Inspector checks the sample units under section 4 "Checks" and, as section 5 "Inspection result" of that instruction sets, gives a lot the result "fail" when one or more sample units are nonconforming.'
+        neighbour_passages:
+          - 'A lot has the result "fail" when the sample contains one or more nonconforming units.'
+          - 'It governs inspection sampling, the checks made on sample units, the inspection result and the Incoming Inspection Record.'
+        why: 'The procedure states the fail rule on a matter the instruction governs, but it names section 5 of the instruction as the source of the rule and repeats it without change, so it sets no rule of its own.'
+  B03:
+    defects:
+      - id: B03-1
+        passages:
+          - 'The Quality Inspector draws the sample under section 7 "Sampling plan" of the Quality Control Instruction for Incoming Goods.'
+        neighbour_passages:
+          - '## 3. Sampling'
+          - 'The Quality Inspector draws one sample from each lot in the inspection area.'
+        note: 'The procedure cites section 7 "Sampling plan" of the instruction, but the instruction has six sections and none with that title, and its sampling rule is in section 3 "Sampling", so a Quality Inspector who follows the reference finds nothing.'
+    traps: []
+  B05: {defects: [], traps: []}
+residue:
+  - id: R-1
+    heuristic: B03
+    passages:
+      - 'Inspection sampling, the checks on sample units, the inspection result and the inspection form are governed by the Quality Control Instruction for Incoming Goods.'
+    neighbour_passages:
+      - 'It governs inspection sampling, the checks made on sample units, the inspection result and the Incoming Inspection Record.'
+    confidence: 0.15
+    note: 'The procedure says "the inspection form" where the instruction holds the "Incoming Inspection Record"; the reference resolves in other words, and section 5 of the procedure uses the exact name.'
+  - id: R-2
+    heuristic: B01
+    passages:
+      - 'An item that the purchase order does not list has an open quantity of zero.'
+      - 'As soon as a lot is counted, the Forklift Operator moves the quantity presented to the inspection area.'
+      - 'The Receiving Clerk then notifies the Quality Inspector through the warehouse system.'
+    neighbour_passages:
+      - '- For 1 to 5 units, the sample is every unit.'
+    confidence: 0.1
+    note: 'A lot of an item that the purchase order does not list has a quantity presented of zero, and the sampling table of the instruction starts at one unit; this is a possible gap inside the procedure, not a contradiction with the instruction.'
+  - id: R-3
+    heuristic: B05
+    passages:
+      - 'The Receiving Clerk watches the unloading and records on the delivery note each package that shows visible damage.'
+    neighbour_passages:
+      - '- Condition: the unit has no visible damage, no contamination and no missing part.'
+    confidence: 0.05
+    note: 'The procedure uses "visible damage" of a package and the instruction of a unit; it is an everyday word that neither text defines, so it is not a term and not a collision.'
+accepted: []

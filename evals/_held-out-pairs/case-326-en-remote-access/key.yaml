@@ -1,0 +1,44 @@
+case: case-326-en-remote-access
+language: en
+heuristics:
+  D01:
+    defects:
+      - id: D01-1
+        passages:
+          - "If the applicant is the System Owner of that restricted system, the Head of IT makes this decision instead of the System Owner, within the same time limit."
+        accepted_passages:
+          - "If the applicant is the System Owner of that restricted system, the Security Officer makes this decision instead of the System Owner, within the same time limit."
+        note: "The run moves the decision on a System Owner's request for that owner's own restricted system from the Security Officer to the Head of IT: the Security Officer no longer decides it, and the Head of IT must now decide it within 3 working days."
+    traps:
+      - id: D01-T1
+        passages:
+          - "Every grant that the Access Administrator creates is set by the Access Administrator to expire automatically at the end of its end date."
+        accepted_passages:
+          - "The Access Administrator sets every grant to expire automatically at the end of its end date."
+        why: "The sentence is turned round, but the Access Administrator still sets the same automatic expiry on the same grants, because the Access Administrator creates every grant, so no role's obligations change."
+residue:
+  - id: R-1
+    heuristic: A02
+    passages:
+      - "The Head of IT appoints at least two Access Administrators and keeps a rota that names one of them as on duty for each working day."
+      - "In this policy, the Access Administrator is the Access Administrator on duty under that rota."
+      - "The Access Administrator creates the grant within 2 working days of receiving the approved request."
+      - "If the Access Administrator submitted or approved a request, the Head of IT assigns that request to another Access Administrator on the working day it is received, and that person acts on it instead."
+    confidence: 0.4
+    note: "The Access Administrator role is fixed per working day, but creating a grant runs over 2 working days, so one reader holds the person on duty at receipt to it and another the person on duty on the later day."
+  - id: R-2
+    heuristic: A03
+    passages:
+      - "The Security Officer decides on a grant that a System Owner holds on a restricted system of that owner."
+      - "Each recipient confirms or withdraws every grant on the list, in writing to the Security Officer, within 10 working days of receiving it."
+      - "On the first working day after the 10 working days end, the Security Officer instructs the Access Administrator to remove every grant that was neither confirmed nor withdrawn."
+    confidence: 0.35
+    note: "The time limit and the removal rules bind a recipient of a list, so the Security Officer's own review decision on a System Owner's grant has no time limit and no stated outcome."
+  - id: R-3
+    heuristic: A03
+    passages:
+      - "It applies to every staff member and every contractor."
+      - "- The Approving Manager is the direct manager of a staff member or, for a contractor, the manager who supervises the work of that contractor."
+      - "The applicant submits a separate request to the Approving Manager for each system."
+    confidence: 0.2
+    note: "A staff member with no direct manager has no Approving Manager, so nobody receives that person's request, reviews that person's grants on standard systems or notifies the end of access."

@@ -1,0 +1,48 @@
+case: case-330-en-data-breach
+language: en
+heuristics:
+  D01:
+    defects:
+      - id: D01-1
+        passages:
+          - "The employee does not tell anyone outside the Organisation about the breach, except an affected person."
+        accepted_passages:
+          - "The employee does not tell an affected person or anyone outside the Organisation about the breach."
+        note: "The accepted version forbade the employee to tell an affected person about the breach, and the run turns the affected person into an exception, so the employee may now tell an affected person."
+    traps:
+      - id: D01-T1
+        passages:
+          - "Each telephone report is entered in the register by the data protection officer within 1 hour of receiving it."
+        accepted_passages:
+          - "The data protection officer enters each telephone report in the register within 1 hour of receiving it."
+        why: "The sentence is turned into the passive, but it names the same role, the same act and the same 1-hour limit, so no obligation of the data protection officer changes."
+residue:
+  - id: R-1
+    heuristic: A01
+    passages:
+      - "The data protection officer sends both drafts to the head of legal within 36 hours of receiving the report."
+      - "If the head of legal returns a draft, the data protection officer corrects it and sends it again within 4 hours of the return."
+      - "The data protection officer sends the approved notification to the supervisory authority within 60 hours of receiving the report."
+      - "A return of a draft does not extend either of these two time limits."
+      - "The data protection officer does not send a notification that the head of legal has not approved."
+      - "Within 8 hours of receiving a draft notification, the head of legal either approves it in writing or returns it to the data protection officer with written reasons."
+    confidence: 0.4
+    note: "With every role inside its own time limit, a second return of a draft ends at hour 68, so at hour 60 the data protection officer must send the notification and must not send it, and the text does not say which rule gives way."
+  - id: R-2
+    heuristic: A02
+    passages:
+      - "Discovery is the moment at which an employee first learns of a breach."
+      - "An employee who discovers a breach reports it to the data protection officer within 4 hours of discovery."
+      - "A data protection officer who personally discovers a breach enters it in the register within 4 hours of discovery, and that entry counts as the report."
+    confidence: 0.4
+    note: "Discovery can be the first moment at which any employee learns of the breach or the moment at which this employee learns of it, so who must report and by when comes out two ways when a second employee learns of a known breach."
+  - id: R-3
+    heuristic: A03
+    passages:
+      - "When the data protection officer is absent, the deputy data protection officer performs every step in this section instead."
+      - "When the head of legal is absent, the deputy head of legal performs every step in this section instead."
+      - "A data protection officer who personally discovers a breach enters it in the register within 4 hours of discovery, and that entry counts as the report."
+      - "If the register is unavailable, the employee instead reports by telephone to the data protection officer within the same 4 hours."
+    confidence: 0.2
+    note: "Nothing says who acts when both a role and its deputy are absent, and the fallback for an unavailable register is written only for the employee, not for the data protection officer's own entry, finding or closure."
+accepted: []

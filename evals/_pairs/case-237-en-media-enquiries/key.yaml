@@ -1,0 +1,62 @@
+case: case-237-en-media-enquiries
+language: en
+heuristics:
+  D01:
+    defects:
+      - id: D01-1
+        passages:
+          - "The Head of Communications informs each new employee of section 4 within five working days of the employee's first day of work."
+        accepted_passages:
+          - "A Department Manager informs each new employee of the department of section 4 within five working days of the employee's first day of work."
+        note: "The run moves the duty to inform each new employee of section 4 from every Department Manager, for the employees of the department, to the Head of Communications, for every new employee of the Organisation; the line stays under the heading \"Duties of Department Managers\", which is the same change and not a second one."
+    traps:
+      - id: D01-T1
+        passages:
+          - "The Director approves each change to this policy before it takes effect."
+          - "The Head of Communications reviews this policy every twelve months and proposes changes to the Director."
+        accepted_passages:
+          - "The Head of Communications reviews this policy every twelve months and proposes changes to the Director."
+          - "The Director approves each change to this policy before it takes effect."
+        why: "The run only swaps the two closing lines of section 8: each duty keeps its words, its role and its time, and the order of the lines binds no one."
+residue:
+  - id: R-1
+    heuristic: A03
+    passages:
+      - "The Press Officer records in the media register the date and time of each step taken under this section."
+      - "The Head of Communications checks the media register within the first five working days of each calendar quarter and reports every missed time limit to the Director in writing."
+      - "An employee who receives a media enquiry forwards it by email to the Press Officer within one working hour of receiving it."
+      - "The Press Officer submits a corrected draft within one working day of a return, and the approver decides on it within one working day of receiving it."
+      - "The designated spokesperson reports each declined question to the Press Officer in writing within one working hour of the end of the interview."
+    confidence: 0.4
+    note: "The media register holds only the Press Officer's steps under section 5, so the Head of Communications cannot find in it the missed time limits of sections 4, 6 and 7, and a reader can list \"every limit of the policy\" or \"the limits the register shows\"; the cold reader named A03 or A06."
+  - id: R-2
+    heuristic: A05
+    passages:
+      - "The approver is the Director for a sensitive enquiry and the Head of Communications for every other media enquiry."
+      - "The approver approves the draft, or returns it to the Press Officer with written reasons, within one working day of receiving it."
+      - "The Head of Communications checks the media register within the first five working days of each calendar quarter and reports every missed time limit to the Director in writing."
+    confidence: 0.25
+    note: "The Head of Communications checks missed time limits that include its own limit as approver, and the Director receives the report on its own; it is a report and not an approval, so it may fall outside A05."
+  - id: R-3
+    heuristic: A02
+    passages:
+      - "- The Press Officer asks the Department Manager concerned in writing for any information that the response needs."
+      - "The Press Officer drafts the response and submits it to the approver within one working day of receiving the Department Manager's information."
+    confidence: 0.2
+    note: "Where a media enquiry concerns two departments, one reader starts the working day at the first Department Manager's reply and another at the last; the singular makes it weak."
+  - id: R-4
+    heuristic: A06
+    passages:
+      - "Where the journalist asks for an interview, the approver grants or refuses it in the same decision that approves the draft."
+      - "The Press Officer sends the approved response to the journalist in writing within two working hours of the approval."
+      - "Where the approver has granted an interview, the Press Officer instead proposes an interview time to the journalist within two working hours of the approval."
+    confidence: 0.2
+    note: "On a refused interview the Press Officer sends the written response, but no role is told to state the refusal to the journalist; a reader can take it as implied in the response."
+  - id: R-5
+    heuristic: A02
+    passages:
+      - "- The Press Officer acknowledges the media enquiry to the journalist and states the date by which the journalist will receive the response."
+      - "The Press Officer submits a corrected draft within one working day of a return, and the approver decides on it within one working day of receiving it."
+    confidence: 0.15
+    note: "The number of returns is open, so the policy gives the Press Officer no date to state in the acknowledgement, and two Press Officers state different dates; the date binds nobody."
+accepted: []

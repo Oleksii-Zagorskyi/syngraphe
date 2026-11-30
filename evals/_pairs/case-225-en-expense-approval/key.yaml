@@ -1,0 +1,63 @@
+case: case-225-en-expense-approval
+language: en
+heuristics:
+  D01:
+    defects:
+      - id: D01-1
+        passages:
+          - "- The Department Head decides a claim of more than 500 florins and not more than 5,000 florins within 10 working days after receiving it."
+        accepted_passages:
+          - "- The Department Head decides a claim of more than 500 florins and not more than 5,000 florins within 5 working days after receiving it."
+        note: "The run gives the Department Head 10 working days instead of 5 to decide a claim of more than 500 and not more than 5,000 florins, so the Finance Officer's duty under section 7 to pass an undecided claim to the Finance Director starts five working days later."
+      - id: D01-2
+        passages:
+          - "The Chief Executive, instead of the Finance Officer, performs every duty of the Finance Officer under this policy for a claim that the Finance Officer submits."
+        accepted_passages:
+          - "The Finance Director, instead of the Finance Officer, performs every duty of the Finance Officer under this policy for a claim that the Finance Officer submits."
+        note: "The run moves every duty of the Finance Officer for the Finance Officer's own claim from the Finance Director to the Chief Executive, so the Finance Director loses the duty and the Chief Executive gains it."
+    traps:
+      - id: D01-T1
+        passages:
+          - "Within 10 working days after the approval, the Finance Officer pays an approved claim to the Claimant."
+        why: "The line differs from the accepted version, but only the order of the words changed: the Finance Officer still pays an approved claim to the Claimant within 10 working days after the approval."
+residue:
+  - id: R-1
+    heuristic: A03
+    passages:
+      - "The Claimant may submit a returned claim again once, within 10 working days after its return, unless it was returned for being late."
+      - "The Finance Officer checks a claim submitted again as a new claim, except that the 30-day limit in section 3 does not apply to it."
+      - "- The claim was submitted later than section 3 allows."
+      - "- A receipt is missing."
+      - "The Finance Officer sends every claim that is not returned to the approver named in section 5 or section 6 within the same 2 working days."
+    confidence: 0.45
+    note: "The document limits a resubmission to one, within 10 working days and not after a return for being late, but gives the Finance Officer no ground to return a resubmission that breaks these limits, so such a claim must be sent to the approver."
+  - id: R-2
+    heuristic: A01
+    passages:
+      - "The Line Manager is the employee to whom the Claimant reports directly."
+      - "- The Finance Officer passes a claim that the Line Manager did not decide to the Department Head."
+      - "When the Chief Executive or the Chair of the Board, or a role that received a passed claim, does not decide a claim within the time limit, the Finance Officer sends that role a written reminder on the next working day, and the claim stays with that role until it is decided."
+    confidence: 0.4
+    note: "When the Chief Executive is the Line Manager of a Claimant outside section 6 and misses the time limit, one line tells the Finance Officer to pass the claim to the Department Head and another tells the Finance Officer to send a reminder and leave the claim with the Chief Executive."
+  - id: R-3
+    heuristic: A02
+    passages:
+      - "A claim is one request by one employee for repayment of one or more expenses."
+      - "The approver decides each claim by approving or rejecting it in full."
+      - "The Finance Officer does not pay a rejected claim, and the Claimant may not submit it again."
+    confidence: 0.3
+    note: "A claim is defined as the request and is rejected in full, so one reader holds that the remaining expenses of a rejected claim may go into a new claim and another holds that the rejection closes all its expenses."
+  - id: R-4
+    heuristic: A05
+    passages:
+      - "The Finance Director decides every claim submitted by a Department Head, whatever its amount, within 7 working days after receiving it."
+      - "The Chief Executive decides every claim submitted by the Finance Director, whatever its amount, within 7 working days after receiving it."
+    confidence: 0.2
+    note: "If the Finance Director also heads a department, a claim that person submits falls under both lines, and the first makes the Finance Director decide the Finance Director's own claim; the document does not state that the Finance Director heads a department."
+  - id: R-5
+    heuristic: A04
+    passages:
+      - "The Department Head is the head of the department in which the Claimant works."
+      - "For a claim submitted by a Department Head, the Finance Director or the Chief Executive, the approver named in this section decides instead of the approver named in section 5."
+    confidence: 0.15
+    note: "Section 2 defines the Department Head as one person relative to the Claimant and section 6 uses the term for any head of a department who submits a claim, though the reader's action does not change."

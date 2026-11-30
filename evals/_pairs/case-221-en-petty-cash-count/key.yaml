@@ -1,0 +1,52 @@
+case: case-221-en-petty-cash-count
+language: en
+heuristics:
+  B01:
+    defects: []
+    traps:
+      - id: B01-T1
+        passages:
+          - "The Custodian makes no payment from the Float from the start of the count until the box is locked again."
+        neighbour_passages:
+          - "The Custodian pays an expense of EUR 50 or less from the Float against a Voucher."
+        why: "The policy lets the Custodian pay and the procedure forbids it, which looks like a contradiction, but the procedure's rule covers only the time of a count, on which the policy is silent, so the Custodian obeys both by paying before or after the count."
+  B02: {defects: [], traps: []}
+  B03:
+    defects: []
+    traps:
+      - id: B03-T1
+        passages:
+          - 'The Custodian compares the sum with the amount of the Float set in Section 3 "Cash limits" of the Cash-Handling Policy.'
+        neighbour_passages:
+          - "## 3. Cash limits"
+          - "The Float of each site is EUR 500."
+        why: "The reference names a section number, a title and a content that a reviewer may suspect, but Section 3 of the Cash-Handling Policy carries that number and that title and sets the amount of the Float, so nothing is broken."
+  B05: {defects: [], traps: []}
+residue:
+  - id: R-1
+    heuristic: B02
+    passages:
+      - "The Custodian makes no payment from the Float from the start of the count until the box is locked again."
+    neighbour_passages:
+      - "It governs the amount of the Float, the limits on cash, the payments made from the Float, the replenishment of the Float, the Witnesses and the storage of cash."
+      - 'The steps of counting a Float and the handling of a difference found by a count are set in the parts "Steps of the count" and "Discrepancy" of the Standard Operating Procedure "Counting the Petty Cash", and this policy does not repeat them.'
+    confidence: 0.3
+    note: "The procedure sets a rule on payments from the Float, a matter the policy says it governs, but the rule stands in the part \"Steps of the count\" that the policy delegates to the procedure and reads as a condition of the count, not as a payment rule."
+  - id: R-2
+    heuristic: B02
+    passages:
+      - "The Custodian does not add personal money to the box to cover a shortage and does not remove a surplus from the box."
+    neighbour_passages:
+      - "The Custodian puts no other money into the petty cash box."
+    confidence: 0.2
+    note: "The first half of the procedure's line repeats a rule of the policy's Section 3 without naming the source, but the line stands in the part \"Discrepancy\" that the policy delegates to the procedure and is about the handling of a difference."
+  - id: R-3
+    heuristic: B01
+    passages:
+      - "The Custodian does not add personal money to the box to cover a shortage and does not remove a surplus from the box."
+      - "A Discrepancy is any difference between the amount of the Float and the sum of the cash counted and the Vouchers counted."
+    neighbour_passages:
+      - "At any moment the cash in the petty cash box and the Vouchers in the box together equal the Float."
+    confidence: 0.15
+    note: "The policy requires the cash and the Vouchers to equal the Float at any moment and the procedure forbids the Custodian to restore that equality, but the policy's next line forbids other money in the box and the policy delegates the handling of a difference to the procedure, so both can be obeyed."
+accepted: []

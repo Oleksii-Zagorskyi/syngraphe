@@ -1,0 +1,67 @@
+case: case-235-en-open-source
+language: en
+heuristics:
+  D01:
+    defects:
+      - id: D01-1
+        passages:
+          - "A product is software that the Organisation delivers to customers or operates for customers, and its payroll and accounting software."
+          - "A component under a strong reciprocal licence must not be added to a product."
+          - "A component under a strong reciprocal licence may be added to an internal tool with the approval of both the Team Lead and the Legal Counsel."
+        accepted_passages:
+          - "A product is software that the Organisation delivers to customers or operates for customers."
+        note: "The run widens the definition of a product to the Organisation's payroll and accounting software, so the Developer may no longer add a component under a strong reciprocal licence to that software, and the Team Lead, the Head of Engineering in the Team Lead's place for a Team Lead's own request, and the Legal Counsel may no longer approve it there, while the accepted version treated that software as an internal tool."
+      - id: D01-2
+        passages:
+          - "The Team Lead approves or refuses each addition request of the team within 5 working days of its submission."
+        accepted_passages:
+          - "The Team Lead approves or refuses each addition request of the team within 3 working days of its submission."
+        note: "The run gives the Team Lead, and the Head of Engineering when it performs the Team Lead's duties for a Team Lead's own request, 5 working days to approve or refuse an addition request, where the accepted version gave 3."
+    traps:
+      - id: D01-T1
+        passages:
+          - "An approval or a refusal takes effect on being recorded in the Component Inventory."
+        accepted_passages:
+          - "An approval or a refusal takes effect when it is recorded in the Component Inventory."
+        why: "The line is reworded, but the same event, the recording in the Component Inventory, makes an approval or a refusal effective, so no role's obligations change."
+residue:
+  - id: R-1
+    heuristic: A03
+    passages:
+      - "A component under a file-level reciprocal licence may be added to a product or an internal tool with the approval of the Team Lead, provided that its files stay unchanged."
+      - "If the Developer intends to change the files of such a component, the approval of the Legal Counsel is required in addition to the approval of the Team Lead."
+      - "The Developer submits, for each component, an addition request in the Component Inventory that states the component's name, version and licence, the software that will include it, and whether its files will be changed."
+      - "Before moving to a new version of a component, the Developer checks the licence of that version."
+    confidence: 0.5
+    note: "A Developer who decides to change the files of a component already added on the Team Lead's approval alone has no stated duty to submit a new addition request, because the only later event with a rule is a move to a new version."
+  - id: R-2
+    heuristic: A06
+    passages:
+      - "The Component Inventory is the record, kept per team, of every component in use and of every addition request."
+      - "The Legal Counsel maintains the Licence Register."
+    confidence: 0.4
+    note: "The Licence Register has a named maintainer, but the Component Inventory is kept per team with no role named, and no role has the duty to record every component in use."
+  - id: R-3
+    heuristic: A01
+    passages:
+      - "It applies to every Developer, every Team Lead and the Legal Counsel."
+      - "When a Team Lead wishes to add a component, the Team Lead acts as a Developer, and the Head of Engineering performs the duties of the Team Lead for that request."
+    confidence: 0.35
+    note: "The scope sentence names three roles, but the policy also gives duties to the Head of Engineering, so the list of roles under the policy differs by the line a reader starts from."
+  - id: R-4
+    heuristic: A06
+    passages:
+      - "- A file-level reciprocal licence requires the publication of changes made to the component's own files and of nothing else."
+      - "If the Developer intends to change the files of such a component, the approval of the Legal Counsel is required in addition to the approval of the Team Lead."
+      - "It does not cover the publication of the Organisation's own code under an open-source licence."
+    confidence: 0.3
+    note: "The policy allows a change of a component's files that, by its own definition of the licence type, brings a publication, and assigns that publication to no role, though the line may be read as a statement about the licence and not a duty of the policy."
+  - id: R-5
+    heuristic: A02
+    passages:
+      - "A component is any open-source library, tool or code fragment, and each dependency that a component brings with it is a separate component."
+      - "The Component Inventory is the record, kept per team, of every component in use and of every addition request."
+      - "A component under a permissive licence may be added to a product or an internal tool with the approval of the Team Lead."
+    confidence: 0.25
+    note: "Every rule is about a component added to software, but the definition includes tools and the Component Inventory holds every component in use, so two readers may differ on whether a build or test tool that is not part of the software needs an addition request."
+accepted: []

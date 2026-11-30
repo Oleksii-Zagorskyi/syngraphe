@@ -1,0 +1,61 @@
+case: case-229-en-staff-loans
+language: en
+heuristics:
+  D01:
+    defects:
+      - id: D01-1
+        passages:
+          - "The Loan Limit is the lower of 6,000 credits and three times the Employee's Monthly Base Salary."
+          - "The role that decides must approve the application if the amount requested is equal to or lower than the Loan Limit."
+          - "The role that decides must refuse the application if the amount requested is higher than the Loan Limit."
+        accepted_passages:
+          - "The Loan Limit is the lower of 4,000 credits and twice the Employee's Monthly Base Salary."
+        note: "The run raises the Loan Limit from the lower of 4,000 credits and twice the Monthly Base Salary to the lower of 6,000 credits and three times it, so the Head of Finance and the Managing Director must now approve applications that they had to refuse before, although no line that names a role changes."
+      - id: D01-2
+        passages:
+          - "The Head of Finance pays an approved loan to the Employee's salary account within 10 working days of receiving the written approval."
+          - "The Head of Finance does not pay a loan without the written approval required by section 5."
+        accepted_passages:
+          - "The Payroll Officer pays an approved loan to the Employee's salary account within 10 working days of receiving the written approval."
+          - "The Payroll Officer does not pay a loan without the written approval required by section 5."
+        note: "The run moves the payment of an approved loan, and the duty not to pay without the written approval, from the Payroll Officer to the Head of Finance, while the deductions stay with the Payroll Officer."
+    traps:
+      - id: D01-T1
+        passages:
+          - "No interest and no fee are charged on a loan."
+        accepted_passages:
+          - "The Organisation charges no interest and no fee on a loan."
+        why: "The line is reworded into the passive and looks like a changed rule, but a loan still carries no interest and no fee and no role's obligations change."
+      - id: D01-T2
+        passages:
+          - "## 9. Register and review"
+        accepted_passages:
+          - "## 9. Records and review"
+        why: "Only the heading is renamed: the section keeps the same register and the same review, no line refers to this heading, and no role's obligations change."
+residue:
+  - id: R-1
+    heuristic: A03
+    passages:
+      - "The Employee sends the application in writing to the Head of People or, if the Employee who applies is the Head of People, to the Payroll Officer."
+      - "If any condition is not met, the role that made the check returns the application to the Employee within the same 3 working days and states in writing which condition is not met."
+      - "The role that decides informs the Employee and the Payroll Officer of the decision in writing within 5 working days of receiving the application."
+      - "The Payroll Officer keeps a register of every application, decision, payment and deduction made under this policy."
+    confidence: 0.45
+    note: "The Payroll Officer must register every application, but an application that the Head of People returns under section 4 goes only to the Employee and no role must report it to the Payroll Officer."
+  - id: R-2
+    heuristic: A03
+    passages:
+      - "The Employee states in the application the amount requested and the number of monthly instalments, which must be from 1 to 12."
+      - "The Head of People checks the conditions of section 3 within 3 working days of receiving the application."
+      - "The role that decides must approve the application if the amount requested is equal to or lower than the Loan Limit."
+      - "The Employee repays the loan in equal monthly instalments, in the number stated in the approved application."
+    confidence: 0.35
+    note: "The check covers only the conditions of section 3 and the decision rests only on the amount, so no role enforces the rule that the number of instalments must be from 1 to 12 and no result is stated when it is broken."
+  - id: R-3
+    heuristic: A02
+    passages:
+      - "If the Employee's net salary in a month is lower than the instalment, the Payroll Officer deducts nothing in that month and extends the repayment by one month for each month so missed."
+      - "If the employment ends while a loan is an Outstanding Loan, the Payroll Officer deducts the unpaid balance from the Employee's final pay."
+      - "If the final pay is lower than the unpaid balance, the Payroll Officer informs the Employee in writing of the remaining amount on the last day of employment."
+    confidence: 0.3
+    note: "When the final pay is lower than the unpaid balance, one reader deducts the whole final pay and reports the rest, and another follows the all-or-nothing rule of section 7, deducts nothing and reports the whole balance."

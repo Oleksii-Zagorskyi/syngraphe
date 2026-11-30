@@ -1,0 +1,69 @@
+case: case-219-en-recruitment
+language: en
+heuristics:
+  B01:
+    defects:
+      - id: B01-1
+        passages:
+          - "The Recruitment Officer sends the list of shortlisted candidates to every panel member within 5 working days of the closing date."
+          - "At screening, the Recruitment Officer compares every application received on or before the closing date with the minimum requirements."
+        neighbour_passages:
+          - "Each member of an interview panel makes a declaration of interests no later than the closing date of the vacancy, instead of waiting to become aware of an interest."
+          - "The declaration states, for each candidate on the list, whether the member has an interest."
+        note: "The Conflicts of Interest Policy makes the panel member's declaration of interests due by the closing date, while the Recruitment Policy screens applications received up to that date and sends the list of shortlisted candidates up to 5 working days after it, so a member cannot declare in time on candidates who are named only after the time limit."
+    traps: []
+  B02:
+    defects: []
+    traps:
+      - id: B02-T1
+        passages:
+          - "As the section \"Declarations by interview panel members\" of the Conflicts of Interest Policy requires, each panel member states for each shortlisted candidate whether the member has an interest."
+          - "The Conflicts of Interest Policy governs every declaration of interests, and this policy sets no rule on it."
+        neighbour_passages:
+          - "The declaration states, for each candidate on the list, whether the member has an interest."
+          - "Another document of the Organisation that requires a declaration of interests refers to this policy and sets no rule of its own on those matters."
+        why: "The line states the content of the declaration, a matter the Conflicts of Interest Policy governs, but it repeats that policy's rule with the section named as its source and the next line says this policy sets no rule on declarations, so it refers and does not override."
+  B03: {defects: [], traps: []}
+  B05: {defects: [], traps: []}
+residue:
+  - id: R-1
+    heuristic: B02
+    passages:
+      - "The Recruitment Officer schedules the first interview only after receiving, for every panel member, a decision under the section \"Review of a declaration\" of the Conflicts of Interest Policy that the member may take part."
+      - "The Conflicts of Interest Policy governs every declaration of interests, and this policy sets no rule on it."
+    neighbour_passages:
+      - "This policy governs every declaration of interests in the Organisation: its content, its form, its time limit, its review and its consequences."
+      - "Another document of the Organisation that requires a declaration of interests refers to this policy and sets no rule of its own on those matters."
+      - "The member takes no part in an interview until the reviewer notifies a decision that the member may take part."
+    confidence: 0.3
+    note: "The neighbour governs the consequences of a declaration and already stops the member's part in an interview while a decision is pending, and the document adds a wider consequence (no first interview is scheduled until every member has a decision), although the rule is on the Recruitment Officer's scheduling and cites the neighbour's section."
+  - id: R-2
+    heuristic: B02
+    passages:
+      - "If a member is replaced after the first interview, the panel interviews again every candidate already interviewed, and the scores given before the replacement are disregarded."
+    neighbour_passages:
+      - "This policy governs every declaration of interests in the Organisation: its content, its form, its time limit, its review and its consequences."
+      - "An employee who must withdraw takes no further part in the matter, except to hand its records to the employee who takes it over."
+    confidence: 0.2
+    note: "Where the replacement follows a withdrawal, the document sets a consequence of a declaration (earlier scores are disregarded and the interviews are repeated), although the rule covers every replacement and is a rule on scoring, not on the declaration."
+  - id: R-3
+    heuristic: B01
+    passages:
+      - "The Recruitment Officer keeps the applications, scores, references and decisions of each recruitment for 2 years after it closes."
+      - "The Recruitment Officer schedules the first interview only after receiving, for every panel member, a decision under the section \"Review of a declaration\" of the Conflicts of Interest Policy that the member may take part."
+    neighbour_passages:
+      - "The Compliance Officer keeps each entry for 5 years after the decision."
+    confidence: 0.15
+    note: "The words \"decisions of each recruitment\" can be read to include the reviewer's decisions that the Recruitment Officer receives, which would give one decision two retention periods (B01, or B02), although the actors and the records differ and both rules can be obeyed."
+  - id: R-4
+    heuristic: B01
+    passages:
+      - "The Hiring Manager is the manager to whom the person appointed will report."
+      - "The members are the Hiring Manager, who chairs the panel, the Recruitment Officer, and one employee from a department other than the Hiring Manager's, whom the Head of People appoints."
+      - "Where a member cannot serve, or must withdraw under the section \"Review of a declaration\" of the Conflicts of Interest Policy, the Head of People appoints a replacement."
+    neighbour_passages:
+      - "Where the Executive Director must withdraw, the Chair of the Board assigns the matter to another employee."
+      - "A withdrawn member of an interview panel is replaced under the section \"The interview panel\" of the Recruitment Policy, instead of by the line manager."
+    confidence: 0.45
+    note: "Where a vacancy reports to the Executive Director, the Executive Director is the Hiring Manager and a panel member, and on withdrawal the document makes the Head of People appoint the replacement while the neighbour can be read to make the Chair of the Board assign the matter, although the neighbour's two exceptions overlap in this case, so part of the problem is inside the neighbour."
+accepted: []

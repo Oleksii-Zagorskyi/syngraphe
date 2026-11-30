@@ -1,0 +1,46 @@
+case: case-310-en-flexible-hours
+language: en
+heuristics:
+  B01:
+    defects:
+      - id: B01-1
+        passages:
+          - "- The interval between the start time and the finish time equals the working time set in section 3 of the Working Time Regulation."
+        neighbour_passages:
+          - "Робочий час працівника становить вісім годин за кожний робочий день."
+          - "Обідня перерва не входить до робочого часу."
+          - "Працівник бере обідню перерву тривалістю 60 хвилин кожного робочого дня."
+        note: "The Policy makes a flexible schedule span exactly the eight hours of working time, while the Working Time Regulation requires eight hours of working time and a 60-minute lunch break outside it, which need nine hours, so an employee cannot finish at the schedule's time and also work eight hours with the break."
+    traps: []
+  B02: {defects: [], traps: []}
+  B03:
+    defects:
+      - id: B03-1
+        passages:
+          - "An employee who has a flexible schedule records working time as section 4 of the Working Time Regulation requires."
+        neighbour_passages:
+          - "## 4. Перерви"
+          - "## 5. Облік робочого часу"
+        note: "The Policy cites section 4 of the Working Time Regulation for the recording of working time, but section 4 holds the breaks and no recording rule, which is in section 5, so an employee who follows the reference finds nothing to apply."
+    traps: []
+  B05:
+    defects: []
+    traps:
+      - id: B05-T1
+        passages:
+          - "A \"working day\" is a day from Monday to Friday that is not a public holiday."
+        neighbour_passages:
+          - "Робочий день — день з понеділка по пʼятницю, який не є державним святом."
+        why: "The Policy defines \"working day\" in its own words and in another language instead of borrowing the term, which can look like a second meaning, but both definitions name the days from Monday to Friday that are not public holidays, so every count of working days comes out the same."
+residue:
+  - id: R-1
+    heuristic: B01
+    passages:
+      - "A \"flexible schedule\" is one start time and one finish time, the same for every working day, that an employee holds as approved under section 4 of this Policy."
+      - "An approved flexible schedule applies from the first working day stated in the request."
+      - "The current flexible schedule applies until the new one begins, and it continues if the new request is refused."
+    neighbour_passages:
+      - "Працівник, який має гнучкий графік, починає й закінчує роботу в час, визначений цим графіком, замість 09:00 і 18:00."
+    confidence: 0.2
+    note: "Between the approval and the first working day stated in the request, and on a change of schedule, the employee already holds an approved flexible schedule, so on the letter of the Working Time Regulation the employee starts at the schedule's time, while the Policy applies the schedule only from the stated day."
+accepted: []

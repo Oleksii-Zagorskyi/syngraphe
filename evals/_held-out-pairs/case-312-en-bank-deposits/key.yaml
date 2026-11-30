@@ -1,0 +1,45 @@
+case: case-312-en-bank-deposits
+language: en
+heuristics:
+  B01: {defects: [], traps: []}
+  B02:
+    defects: []
+    traps:
+      - id: B02-T1
+        passages:
+          - "If the agreed total is above the carrying limit, the Cashier returns the cash to the site safe while the Witness watches and tells the Site Manager at once, and section 4 \"Cash limits\" of the Treasury Policy applies instead of the rest of this procedure."
+        neighbour_passages:
+          - "This policy governs every bank account of the Organisation and every cash limit."
+          - "No other document of the Organisation sets a cash limit or designates a bank account."
+        why: "The line acts on the carrying limit, a matter the Treasury Policy reserves, but it sets no limit and no amount, uses the policy's term, and hands the case to section 4 \"Cash limits\" of the Treasury Policy by name, so it sets no rule of its own on the limit."
+  B03: {defects: [], traps: []}
+  B05:
+    defects: []
+    traps:
+      - id: B05-T1
+        passages:
+          - "Site Manager means the employee who is in charge of the site on the day concerned."
+        neighbour_passages:
+          - "Site Manager means the employee in charge of a site on the day in question."
+        why: "The procedure defines Site Manager in its own words, which looks like a second meaning, but both definitions name the same employee, so the same person orders the deposit and names the roles under both texts."
+residue:
+  - id: R-1
+    heuristic: B02
+    passages:
+      - "On the deposit day, the Cashier takes from the site safe all the cash except the change float."
+    neighbour_passages:
+      - "A deposit consists of all the cash in the site safe except the change float."
+      - "This policy governs every bank account of the Organisation and every cash limit."
+      - "A document that touches either matter refers to this policy."
+    confidence: 0.25
+    note: "The procedure states in its own words what a deposit consists of, a rule that section 4 \"Cash limits\" of the Treasury Policy holds, without naming the policy as its source; the reader rates it low because what a deposit consists of is not itself a cash limit."
+  - id: R-2
+    heuristic: B02
+    passages:
+      - "The Carrier hands the sealed deposit bag and the bank copy to the bank teller and asks for a deposit into the deposit account of the site."
+    neighbour_passages:
+      - "The cash of a site is deposited only into the deposit account of that site."
+      - "No other document of the Organisation sets a cash limit or designates a bank account."
+    confidence: 0.1
+    note: "The procedure says which account receives the cash without naming the Treasury Policy at that line; the reader rates it low because the procedure designates no account and takes the term deposit account from the policy's section 2 by name."
+accepted: []

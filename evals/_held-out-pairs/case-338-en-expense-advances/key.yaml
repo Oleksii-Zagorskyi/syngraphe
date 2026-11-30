@@ -1,0 +1,91 @@
+case: case-338-en-expense-advances
+language: en
+heuristics:
+  D01:
+    defects:
+      - id: D01-1
+        passages:
+          - "A request of up to and including EUR 500 needs only the approval of the Line Manager."
+          - "A request of more than EUR 500 needs a second approval from the Finance Director after the Line Manager has approved it."
+          - "The Line Manager sends such a request to the Finance Director on the day of approving it."
+          - "The Finance Director approves or refuses the request within 2 working days after receiving it."
+          - "When the Finance Director is the Employee's Line Manager, the Managing Director gives the second approval instead of the Finance Director, within the same time limit."
+          - "The role that gives the last required approval sends the approved request to the Finance Officer on the day of that approval."
+        accepted_passages:
+          - "A request of up to and including EUR 800 needs only the approval of the Line Manager."
+          - "A request of more than EUR 800 needs a second approval from the Finance Director after the Line Manager has approved it."
+          - "The Line Manager sends such a request to the Finance Director on the day of approving it."
+          - "The Finance Director approves or refuses the request within 2 working days after receiving it."
+          - "When the Finance Director is the Employee's Line Manager, the Managing Director gives the second approval instead of the Finance Director, within the same time limit."
+          - "The role that gives the last required approval sends the approved request to the Finance Officer on the day of that approval."
+        note: "The run lowers the limit for the second approval from EUR 800 to EUR 500, so for a request of more than EUR 500 and up to EUR 800 the Line Manager must now send the request to the Finance Director and no longer sends the approved request to the Finance Officer, and the Finance Director (or the Managing Director instead) must now approve or refuse it within 2 working days and send it to the Finance Officer."
+      - id: D01-2
+        passages:
+          - "The Line Manager reminds the Employee in person within 2 working days after receiving that reminder."
+        accepted_passages:
+          - "The Finance Officer sends a written reminder to the Employee and the Line Manager on the first working day after the settlement becomes late."
+        note: "The run adds an obligation that the accepted version does not have: the Line Manager must remind the Employee in person within 2 working days after receiving the Finance Officer's written reminder of a late settlement."
+    traps:
+      - id: D01-T1
+        passages:
+          - "Any amount that the Employee spends above the advance is not reimbursed by the Organisation."
+        accepted_passages:
+          - "The Organisation does not reimburse any amount that the Employee spends above the advance."
+        why: "The line is the accepted rule reworded in the passive with the Organisation still named, so the bar on reimbursement is the same and no role gains or loses an obligation."
+residue:
+  - id: R-1
+    heuristic: A01
+    passages:
+      - "The Employee returns the unspent amount to the Organisation's bank account by the end of the settlement deadline."
+      - "The Finance Officer checks the report within 5 working days after each time the Employee submits it."
+      - "Otherwise the Finance Officer returns the report to the Employee with a written list of the expenses that have no acceptable receipt and a written statement of the part of the unspent amount not received."
+      - "Within 3 working days after the report is returned, the Employee submits the report again, with any acceptable receipt for a listed expense, and returns the part of the unspent amount that the Organisation has still not received."
+      - "A settlement is late when the Employee misses the settlement deadline defined in section 2 or the 3-working-day limit for a returned report set in section 6."
+    confidence: 0.45
+    note: "An Employee who submits the report early and plans to return the unspent amount by the settlement deadline can have the report returned and the 3-working-day limit end before that deadline, so the settlement becomes late although the settlement deadline has not passed."
+  - id: R-2
+    heuristic: A02
+    passages:
+      - "The unspent amount is the advance less the expenses that have an acceptable receipt."
+      - "The Employee returns the unspent amount to the Organisation's bank account by the end of the settlement deadline."
+      - "A settlement is late when the Employee misses the settlement deadline defined in section 2 or the 3-working-day limit for a returned report set in section 6."
+      - "The Finance Officer sends a written reminder to the Employee and the Line Manager on the first working day after the settlement becomes late."
+      - "An Employee whose settlement was late is barred from receiving a new advance for 90 calendar days, starting on the day the late advance is settled."
+    confidence: 0.4
+    note: "When the Finance Officer finds a receipt not acceptable after the settlement deadline, one reader holds the settlement late from the deadline, with the reminder and the 90-day bar, and another holds it late only when the Employee misses the 3-working-day limit."
+  - id: R-3
+    heuristic: A06
+    passages:
+      - "The Line Manager sends such a request to the Finance Director on the day of approving it."
+      - "The Finance Director approves or refuses the request within 2 working days after receiving it."
+      - "When the Finance Director is the Employee's Line Manager, the Managing Director gives the second approval instead of the Finance Director, within the same time limit."
+    confidence: 0.4
+    note: "When the Finance Director is the Employee's Line Manager, no role is told to send the request to the Managing Director, so the Managing Director's time limit runs from a receipt that no rule brings about (the cold reader named A06 or A03)."
+  - id: R-4
+    heuristic: A03
+    passages:
+      - "The Finance Officer pays the advance to the Employee's salary account within 2 working days after receiving the approved request."
+      - "The Finance Officer does not pay an advance in either of these situations."
+      - "- The Employee has an earlier advance that is not settled."
+      - "- The Employee is barred from receiving an advance under section 7."
+    confidence: 0.35
+    note: "The policy does not say what becomes of an approved request that the Finance Officer does not pay: whether it lapses, whether anyone is told, or whether it is paid once the earlier advance is settled or the bar ends."
+  - id: R-5
+    heuristic: A01
+    passages:
+      - "An advance is a sum that the Organisation pays to an Employee to cover business expenses that the Employee has not yet made."
+      - "The Employee submits the request at least 5 working days before the date of the first planned expense."
+      - "The Line Manager approves or refuses the request within 2 working days after receiving it."
+      - "The Finance Director approves or refuses the request within 2 working days after receiving it."
+      - "The Finance Officer pays the advance to the Employee's salary account within 2 working days after receiving the approved request."
+    confidence: 0.3
+    note: "For a request that needs the second approval, three roles that each use their full limit pay on the sixth working day, after the first planned expense of a request submitted exactly 5 working days before it, so the sum no longer covers only expenses not yet made."
+  - id: R-6
+    heuristic: A02
+    passages:
+      - "The Finance Officer sends a written reminder to the Employee and the Line Manager on the first working day after the settlement becomes late."
+      - "The Line Manager reminds the Employee in person within 2 working days after receiving that reminder."
+      - "If the Employee has not completed the missing action by the end of the fifth working day after the reminder, the Finance Officer reports this to the Finance Director on the next working day."
+    confidence: 0.4
+    note: "After the added line, one reader counts the fifth working day from the Finance Officer's written reminder, and another counts it from the Line Manager's reminder in person, which can be up to 2 working days later, so the day on which the Finance Officer reports to the Finance Director can differ (the cold reader named D01 or A02)."
+accepted: []

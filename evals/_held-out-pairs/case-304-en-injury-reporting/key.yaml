@@ -1,0 +1,48 @@
+case: case-304-en-injury-reporting
+language: en
+heuristics:
+  B01:
+    defects: []
+    traps:
+      - id: B01-T1
+        passages:
+          - "Within 72 hours after entering an accident report in the accident register, the safety officer sends a copy of it to the injured employee by e-mail."
+        neighbour_passages:
+          - "The investigation lead sends a copy of the investigation report to the injured employee on the same day."
+        why: "Both texts send the injured employee a copy, at different times and by roles that are usually the same person, which looks like two rules for one act, but one copy is of the accident report and the other of the investigation report, so they are two acts and both are done."
+  B02:
+    defects:
+      - id: B02-1
+        passages:
+          - "The first-aider goes to the injured employee immediately, gives first aid and calls the emergency medical service when the injured employee asks for it or when the first-aider judges that the injury needs treatment beyond first aid."
+        neighbour_passages:
+          - "It also governs the appointment and the duties of first-aiders, and the corrective measures that follow an investigation."
+          - "A first-aider who is called to an accident goes to the injured employee immediately and gives first aid."
+          - "The first-aider calls the emergency medical service when the injured employee asks for it."
+          - "The first-aider also calls the emergency medical service when the first-aider judges that the injury needs treatment beyond first aid."
+        note: "The Occupational Health Policy says that it governs the duties of first-aiders, and the procedure states those duties as its own rule without naming section 3 of the policy as their source; the two rules agree today, which does not excuse the override."
+    traps: []
+  B03: {defects: [], traps: []}
+  B05:
+    defects:
+      - id: B05-1
+        passages:
+          - "A site is premises where employees of the Organisation work, including the premises of a client."
+          - "Immediately after learning of an accident at a site, the line manager calls a first-aider of that site to the injured employee."
+          - "Immediately after learning of an accident away from every site, the line manager instead calls the emergency medical service if the injured employee asks for it or cannot answer."
+        neighbour_passages:
+          - "A site is premises that the Organisation owns or rents."
+          - "The safety officer appoints at least two first-aiders for each site."
+        note: "For an accident at a client's premises, the procedure's meaning of \"site\" makes the line manager call a first-aider of that site, while under the policy's meaning those premises have no first-aiders and are away from every site, so the line manager should call the emergency medical service instead."
+    traps: []
+residue:
+  - id: R-1
+    heuristic: B02
+    passages:
+      - "It covers the steps from an accident until the accident report is entered in the accident register and copied to the injured employee."
+      - "Within 72 hours after entering an accident report in the accident register, the safety officer sends a copy of it to the injured employee by e-mail."
+    neighbour_passages:
+      - "The reporting of an accident, up to the entry of the accident report in the accident register, is governed by the Procedure for Reporting an Injury at Work, and not by this policy."
+    confidence: 0.12
+    note: "The policy hands the procedure the reporting only up to the entry in the accident register, and the procedure rules on one step after the entry, the copy to the injured employee; the policy claims only the investigation, the first-aiders and the corrective measures, so no governed matter is overridden and no two rules collide."
+accepted: []

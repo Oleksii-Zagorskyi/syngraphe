@@ -1,0 +1,68 @@
+case: case-215-en-visitor-reception
+language: en
+heuristics:
+  B01:
+    defects:
+      - id: B01-1
+        passages:
+          - "Visiting hours run from 09:00 to 17:00, Monday to Friday."
+          - "The receptionist registers a visitor who arrives at or after 09:00 and before 17:00."
+          - "The host ensures that the visitor has left the premises by 17:00, except for a visit approved under this section."
+          - "For an approved visit, the approved start time and end time apply instead of 09:00 and 17:00."
+        neighbour_passages:
+          - "A visitor leaves the premises by 16:00 on the day of the visit."
+        note: "The procedure lets a visit run to 17:00 and the Building Access Policy requires the visitor to leave by 16:00, so for a visitor registered at 15:30 for a meeting to 16:45 the host and the visitor cannot obey both."
+    traps: []
+  B02:
+    defects:
+      - id: B02-1
+        passages:
+          - "The Building Access Policy governs access cards and visitor badges."
+          - "The receptionist then takes back the visitor badge and records the time of return in the badge register."
+        neighbour_passages:
+          - "No other document of the Organisation sets a rule on an access card or a visitor badge."
+          - "The visitor returns the visitor badge to the receptionist at the reception desk when leaving the premises."
+          - "The receptionist records the time of return in the badge register."
+        note: "The Building Access Policy forbids any other document to set a rule on a visitor badge, and the procedure sets the return of the visitor badge and its record in the badge register itself without naming the policy as the source; section 5 of the procedure refers the issue, the wearing and the loss of the visitor badge to the policy, but not its return, and that the two rules agree today does not excuse it."
+    traps: []
+  B03: {defects: [], traps: []}
+  B05:
+    defects: []
+    traps:
+      - id: B05-T1
+        passages:
+          - '"Staff member" means a person who works for the Organisation under an employment contract or a contract for services.'
+        neighbour_passages:
+          - '"Staff member" means a person who works for the Organisation under an employment contract or a service contract.'
+        why: "The procedure defines \"staff member\" in its own words, which looks like a second meaning, but \"contract for services\" and \"service contract\" read in their plain sense as the same kind of contract, neither text gives either phrase another sense, and both definitions also name the employment contract, so the two texts do not show a different set of staff members."
+residue:
+  - id: R-1
+    heuristic: B01
+    passages:
+      - "A host who needs a visit outside visiting hours sends a written request to the Facilities Manager no later than 24 hours before the visit starts."
+    neighbour_passages:
+      - "A visitor badge is valid only on the day of its issue."
+      - "The visitor wears the visitor badge where others can see it for the whole time on the premises."
+      - "The receptionist issues one visitor badge to each visitor."
+    confidence: 0.15
+    note: "The procedure does not keep an approved visit inside one day, so an approved visit that runs past midnight would leave the visitor on the premises with a visitor badge that is no longer valid and no second badge allowed, but the procedure states no such visit."
+  - id: R-2
+    heuristic: B02
+    passages:
+      - "After issuing the visitor badge, the receptionist telephones the host."
+      - "The visitor waits at the reception desk until the host arrives."
+    neighbour_passages:
+      - "The receptionist issues it after registering the visitor and before the visitor leaves the reception desk with the host."
+    confidence: 0.15
+    note: "The two lines together fix the issue of the visitor badge before the host is called, which is narrower than the policy's window, but the obligation is about the telephone call, an escorting matter, and not a rule on the badge."
+  - id: R-3
+    heuristic: B02
+    passages:
+      - '"Staff member" means a person who works for the Organisation under an employment contract or a contract for services.'
+      - 'The terms "visitor", "host", "receptionist" and "premises" have the meanings that section 2 "Terms" of the Building Access Policy gives them.'
+    neighbour_passages:
+      - "This policy also defines who is a visitor."
+      - '"Visitor" means a person who is not a staff member and who enters the premises at the invitation of a host.'
+    confidence: 0.4
+    note: "The policy says that it defines who is a visitor and its definition of a visitor turns on \"staff member\", and the procedure sets its own definition of \"staff member\" without naming the policy as the source, so it can be read as deciding in part who is a visitor, but the policy claims who is a visitor and not the term \"staff member\" by name."
+accepted: []

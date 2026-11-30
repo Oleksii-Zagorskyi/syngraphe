@@ -1,0 +1,68 @@
+case: case-324-en-new-suppliers
+language: en
+heuristics:
+  B01:
+    defects:
+      - id: B01-1
+        passages:
+          - "If a supplier record with either number already exists, the Procurement Officer creates no new record, enters in it the bank details stated on the form, and informs the requester within 1 working day of receiving the complete form."
+        neighbour_passages:
+          - "Nobody enters a change of bank details in a supplier record without the Finance Controller's approval."
+          - "The Procurement Officer does not perform the checks in section 4 and does not approve the change."
+          - "A change of bank details is any replacement, addition or removal of bank details in an active supplier record."
+        also: [B02]
+        note: "When the supplier already has an active supplier record with other bank details, the procedure has the Procurement Officer enter the form's bank details at once, which is a change of bank details that the Anti-Fraud Policy forbids anyone to enter without the checks and the Finance Controller's approval."
+    traps: []
+  B02: {defects: [], traps: []}
+  B03:
+    defects: []
+    traps:
+      - id: B03-T1
+        passages:
+          - "A request for a change of bank details is handled as the Anti-Fraud Policy's section on such requests requires."
+        neighbour_passages:
+          - "## 3. Request for a change of bank details"
+        why: "The reference gives neither a section number nor the exact title, unlike the lines beside it, but the Anti-Fraud Policy holds exactly one section on requests for a change of bank details, so the reference resolves."
+  B05:
+    defects:
+      - id: B05-1
+        passages:
+          - "A supplier record is the entry in the finance system that holds a supplier's legal name, registration number, tax number and bank details."
+          - "Otherwise, the Procurement Officer creates a draft supplier record within 2 working days of receiving the complete form."
+        neighbour_passages:
+          - "A supplier record is the entry in the finance system that holds a supplier's legal name, registration number, tax number, address, contact person and bank details."
+          - "- The Accounts Payable Specialist calls the supplier's contact person on the telephone number that the supplier record held before the request was registered, and asks the contact person to confirm the request and the new bank details."
+        note: "The procedure's supplier record holds no address and no contact person, so the Procurement Officer who creates one enters neither, while the Anti-Fraud Policy's supplier record holds both and its first check on a later change of bank details calls the contact person on the number that the record holds."
+    traps: []
+residue:
+  - id: R-1
+    heuristic: B02
+    passages:
+      - "- The Accounts Payable Specialist confirms that the account holder's name and the account number in the draft supplier record match the bank's letter, and that the account holder's name matches the supplier's legal name."
+    confidence: 0.2
+    note: "The procedure sets its own check on bank details, but on a draft supplier record, which the Anti-Fraud Policy excludes from a change of bank details and leaves to this procedure."
+  - id: R-2
+    heuristic: B01
+    passages:
+      - "The Procurement Officer corrects the returned draft supplier record, obtaining a new attachment from the requester where one is needed, and resubmits it to the Accounts Payable Specialist."
+    confidence: 0.2
+    note: "The correction looks opposed to the Anti-Fraud Policy's rule that nobody enters a change of bank details without the Finance Controller's approval, but the record is a draft and the Policy's definition excludes a supplier record that is not yet active."
+  - id: R-3
+    heuristic: B01
+    passages:
+      - "- The Accounts Payable Specialist confirms that the bank's letter is dated no more than 30 calendar days before the day on which the Procurement Officer received the complete form."
+    confidence: 0.2
+    note: "The 30 calendar days start on a different day than in the Anti-Fraud Policy, but the two rules are for different cases, a new supplier and a change of bank details."
+  - id: R-4
+    heuristic: B01
+    passages:
+      - "The Accounts Payable Specialist makes no payment to a supplier whose supplier record is a draft."
+    confidence: 0.2
+    note: "The payment rule differs from the Anti-Fraud Policy's hold on payments during a request for a change of bank details, but the cases differ and both rules can be obeyed."
+  - id: R-5
+    heuristic: B05
+    passages:
+      - "On approval, the Finance Controller sets the supplier record to active in the finance system."
+    confidence: 0.1
+    note: "The Anti-Fraud Policy makes a supplier record active by approval and the procedure adds a separate act of setting it to active, but both happen on approval, so no reader acts differently."
+accepted: []

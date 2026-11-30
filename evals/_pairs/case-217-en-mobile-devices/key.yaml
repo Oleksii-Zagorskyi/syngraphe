@@ -1,0 +1,52 @@
+case: case-217-en-mobile-devices
+language: en
+heuristics:
+  B01: {defects: [], traps: []}
+  B02:
+    defects: []
+    traps:
+      - id: B02-T1
+        passages:
+          - 'As section 4 "Recording an asset" of the IT Asset Policy provides, every mobile device carries an asset tag from the day it is recorded.'
+        neighbour_passages:
+          - 'The IT Asset Officer attaches an asset tag to the asset on the day it is recorded.'
+          - 'This policy governs the asset register of the Organisation.'
+        why: "The line looks like a rule of the document on a matter the IT Asset Policy governs, but it only restates the neighbour's tagging rule and names section 4 as its source, so it sets no rule of its own on the asset register."
+  B03:
+    defects:
+      - id: B03-1
+        passages:
+          - 'The IT Service Desk notifies the IT Asset Officer of the handover on the Device Change Form, as section 5 "Changes to a record" of the IT Asset Policy requires.'
+        neighbour_passages:
+          - 'The role that hands an asset to an employee, takes an asset back from an employee, receives a report that an asset is a lost asset, or establishes that an asset in stock is a lost asset submits an Asset Change Form to the IT Asset Officer within 1 working day of the event.'
+        note: "The document cites section 5 of the IT Asset Policy for a Device Change Form, but that section requires an Asset Change Form and the neighbour holds no Device Change Form, so the IT Service Desk looks for a form that does not exist."
+    traps: []
+  B05:
+    defects:
+      - id: B05-1
+        passages:
+          - 'Every mobile device is an asset, and a lost asset is a mobile device that has been stolen.'
+          - 'The holder reports a mobile device that has become a lost asset to the IT Service Desk within 2 hours of noticing the loss.'
+        neighbour_passages:
+          - 'Lost asset means an asset that its holder, or the IT Service Desk for an asset in stock, can no longer locate, including a stolen asset.'
+        note: "The document narrows \"lost asset\" to a stolen mobile device while the IT Asset Policy means any asset that its holder can no longer locate, so the document gives the holder no duty to report a mobile device that the holder cannot find and that was not stolen, though under the neighbour that device is a lost asset; the neighbour sets its record to \"lost\" only after a report is received, and the document requires no report of it."
+    traps: []
+residue:
+  - id: R-1
+    heuristic: B01
+    passages:
+      - 'The holder does not hand the mobile device to another person, except to the IT Service Desk.'
+    neighbour_passages:
+      - "A holder presents each asset to the Internal Controller within 5 working days of the Internal Controller's request."
+    confidence: 0.3
+    note: "A holder who obeys the document may refuse to give the mobile device into the Internal Controller's hands for the annual check, which is a contradiction only if \"presents\" means more than \"shows\"."
+  - id: R-2
+    heuristic: B03
+    passages:
+      - 'The IT Service Desk notifies the IT Asset Officer that the mobile device is found as section 5 "Changes to a record" of the IT Asset Policy requires.'
+    neighbour_passages:
+      - 'If a lost asset is found before its record is closed, the role that submitted the form about the loss submits a further Asset Change Form within 1 working day of learning that the asset is found.'
+      - 'If a lost asset is found after its record is closed, the IT Asset Officer records it as a newly received asset under section 4.'
+    confidence: 0.25
+    note: "The document cites section 5 for every found mobile device, but for one found after its record is closed section 5 requires nothing and the matter is in sections 6 and 4; the reference resolves for the usual case."
+accepted: []

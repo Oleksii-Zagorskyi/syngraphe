@@ -1,0 +1,42 @@
+case: case-216-uk-trips-abroad
+language: uk
+heuristics:
+  B01: {defects: [], traps: []}
+  B02:
+    defects:
+      - id: B02-1
+        passages:
+          - "Працівник подає запит на аванс щонайпізніше за 5 робочих днів до дня виїзду, а розмір авансу не перевищує 60 000 гривень."
+        neighbour_passages:
+          - "This Procedure governs advances and their settlement for every business trip, within the country and abroad."
+          - "The employee submits the request no later than 5 working days before the departure day."
+          - "The approved amount does not exceed the expected expenses stated in the approving document, and it does not exceed 60,000 hryvnias for one business trip."
+        note: "Порядок відшкодування витрат регулює аванси для кожного відрядження, а Політика сама встановлює строк подання запиту і граничний розмір авансу замість посилання на Порядок; те, що обидва правила сьогодні збігаються, цього не виправдовує."
+    traps: []
+  B03:
+    defects:
+      - id: B03-1
+        passages:
+          - "Виплачений аванс працівник повертає за правилом про скасоване відрядження, яке містить розділ 5 Порядку відшкодування витрат."
+        neighbour_passages:
+          - "## 5. Reimbursement of expenses paid with own money"
+          - "This section applies to a business trip for which the employee received no advance."
+          - "When a business trip is cancelled after the advance is paid, the employee returns the whole advance within 3 working days after the day on which the employee is notified of the cancellation."
+        note: "Розділ 5 Порядку відшкодування витрат стосується лише відрядження без авансу і не містить правила про скасоване відрядження, тож працівник за цим посиланням не знайде строку повернення авансу (3 робочі дні), який міститься в розділі 4."
+    traps: []
+  B05: {defects: [], traps: []}
+residue:
+  - id: R-1
+    heuristic: B02
+    passages:
+      - "Організація сплачує страховий внесок безпосередньо страховикові, тому працівник не сплачує його і не подає до відшкодування."
+    confidence: 0.3
+    note: "Політика каже, що працівник не подає страховий внесок до відшкодування, хоча відшкодування регулює Порядок відшкодування витрат; проте внесок сплачує Організація, тож це наслідок, а не окреме правило."
+  - id: R-2
+    heuristic: B05
+    passages:
+      - "- Працівник зазначає очікувані витрати відрядження в гривнях."
+      - "Рішення про відрядження містить посаду працівника, місце призначення, мету, день виїзду, останній день відрядження та очікувані витрати."
+      - "Безпосередній керівник погоджує заявку, якщо мета відрядження відповідає завданням підрозділу, а очікувані витрати не перевищують залишку бюджету підрозділу на відрядження."
+    confidence: 0.15
+    note: "«Очікувані витрати» Політика порівнює з бюджетом підрозділу, що може охоплювати й те, що Організація сплачує напряму, тоді як «expense» у Порядку відшкодування витрат — лише те, що сплачує працівник; проте Політика не визначає цього слова як термін."

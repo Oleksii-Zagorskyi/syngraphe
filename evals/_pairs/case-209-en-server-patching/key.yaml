@@ -1,0 +1,79 @@
+case: case-209-en-server-patching
+language: en
+heuristics:
+  B01:
+    defects: []
+    traps:
+      - id: B01-T1
+        passages:
+          - "The System Administrator applies an approved patch batch in the first maintenance window that begins after the approval."
+          - "The System Administrator applies a patch batch approved as an emergency change at the time set under section 6 of the Change Management Procedure instead of in the maintenance window."
+        neighbour_passages:
+          - "If it does, the Head of IT Operations approves or rejects the change and, on approval, sets the time at which it is applied."
+        why: "The weekly maintenance window and the time that the Head of IT Operations sets look like two times for one change, but the document says that an emergency change is applied at the time set under section 6 instead of in the maintenance window, so there is one reading."
+  B02: {defects: [], traps: []}
+  B03:
+    defects:
+      - id: B03-1
+        passages:
+          - "The System Administrator applies no patch to a server in scope before the change is approved under section 5 or, for an emergency change, under section 8 of the Change Management Procedure."
+        neighbour_passages:
+          - "## 8. Review of this Procedure"
+          - "If it does, the Head of IT Operations approves or rejects the change and, on approval, sets the time at which it is applied."
+        note: "The document cites section 8 of the Change Management Procedure for the approval of an emergency change, but section 8 is the yearly review of the Procedure and approves no change (the approval is in section 6), so the System Administrator cannot tell when an emergency change is approved."
+    traps: []
+  B05:
+    defects:
+      - id: B05-1
+        passages:
+          - "- An emergency change is a change that applies a patch which the vendor marks as critical."
+          - "If the Patch Coordinator considers that the change meets the definition of an emergency change, the Patch Coordinator submits the change request under section 6 of the Change Management Procedure."
+          - "For a patch batch that the Patch Coordinator intends to propose as an emergency change, the observation lasts at least 2 hours instead of 48 hours."
+        neighbour_passages:
+          - "- An emergency change is a change that is needed to restore a failed service of a production system, or to remove a security vulnerability that the Information Security Officer has rated critical, and that cannot wait for the next meeting of the Change Advisory Board."
+        also: [B01, B02]
+        note: "For a patch that the vendor marks as critical and the Information Security Officer has not rated, the document's definition makes the change an emergency change, observed for 2 hours and submitted to the Head of IT Operations, while the neighbour's definition makes it a normal change, observed for 48 hours and decided by the Change Advisory Board."
+    traps: []
+residue:
+  - id: R-1
+    heuristic: B01
+    passages:
+      - "After confirming that a patch batch has passed testing, the Patch Coordinator raises a change request for it under section 4 of the Change Management Procedure and is the change requester for that change."
+    neighbour_passages:
+      - "The change requester raises a change request before any work on the change begins."
+    confidence: 0.1
+    note: "Testing comes before the change request, but it is done on the trial group outside every production system, so it is not work on the change, and the neighbour itself expects the evidence of testing in the request."
+  - id: R-2
+    heuristic: B01
+    passages:
+      - "The System Administrator applies an approved patch batch in the first maintenance window that begins after the approval."
+    neighbour_passages:
+      - "- It states the proposed class and the planned time of the change."
+    confidence: 0.05
+    note: "The change requester can state the maintenance window as the planned time, and the neighbour sets no other time for a standard change or a normal change."
+  - id: R-3
+    heuristic: B01
+    passages:
+      - "The Patch Coordinator records the outcome of the change in the change record under section 7 of the Change Management Procedure."
+    neighbour_passages:
+      - "The change requester records the outcome of the change in the change record by the end of the first working day after the day on which the work on the change ended."
+    confidence: 0.0
+    note: "The actor is the same, because the document makes the Patch Coordinator the change requester, and the document sets no other time limit."
+  - id: R-4
+    heuristic: B02
+    passages:
+      - "Every application of a patch batch to servers in scope is a change."
+      - "The Change Management Procedure governs the class, the request, the approval and the record of that change."
+    neighbour_passages:
+      - "- A change is an addition to, a modification of or a removal from the hardware, the software or the configuration of a production system."
+    confidence: 0.1
+    note: "The document applies the neighbour's definition of a change to a patch batch and, in the next line, hands the class, the request, the approval and the record back to the Change Management Procedure."
+  - id: R-5
+    heuristic: A03
+    passages:
+      - "For a patch batch that the Patch Coordinator intends to propose as an emergency change, the observation lasts at least 2 hours instead of 48 hours."
+    neighbour_passages:
+      - "If it does not, the Head of IT Operations returns the change request to the change requester, who may raise it again under section 4 with another proposed class."
+    confidence: 0.5
+    note: "The document does not say whether a patch batch observed for 2 hours and then refused as an emergency change must be observed for the full 48 hours before the Patch Coordinator raises the change request again with another class."
+accepted: []

@@ -1,0 +1,58 @@
+case: case-320-en-shift-swaps
+language: en
+heuristics:
+  B01:
+    defects:
+      - id: B01-1
+        passages:
+          - "An approved swap takes effect at the moment the deciding role records the decision in the rostering system."
+          - "From that moment, each of the two employees is responsible for attending the taken-over shift exactly as for any other shift in the published roster."
+          - "- The request is complete at least 60 hours before the start of the earlier shift."
+          - "The decision is made within 48 hours of the moment the request became complete."
+        neighbour_passages:
+          - "Only the published roster determines which employee works which shift."
+          - "The Roster Coordinator records in the published roster every swap approved under section 5 of the Shift Swap Policy within 24 hours of receiving the decision."
+        note: "Between the recorded decision and the Roster Coordinator's record, which may come up to 24 hours later, the policy has each employee attend the taken-over shift while the Rostering Procedure has the published roster alone, which still shows the old assignment, determine who works it, so an employee whose taken-over shift starts in that time cannot obey both. A request may be complete only 60 hours before the earlier shift and decided 48 hours later, so the taken-over shift can start before the Roster Coordinator's record."
+    traps: []
+  B02: {defects: [], traps: []}
+  B03:
+    defects: []
+    traps:
+      - id: B03-T1
+        passages:
+          - "The Roster Coordinator records an approved swap in the published roster as section 6 of the Rostering Procedure requires."
+        neighbour_passages:
+          - "This section applies to every change to a published roster, except that for a swap only the last sentence of this section applies."
+          - "The Roster Coordinator records in the published roster every swap approved under section 5 of the Shift Swap Policy within 24 hours of receiving the decision."
+        why: "Section 6 is about changes that need the Site Manager's approval and 72 hours' notice, which can look like the wrong section for a swap, but its first sentence sends a swap to its last sentence, which is exactly the record of an approved swap, so the reference resolves."
+  B05:
+    defects:
+      - id: B05-1
+        passages:
+          - "\"Roster period\" means one calendar month."
+          - "- Neither of the two employees has already taken part in 3 approved swaps in the roster period of that roster."
+        neighbour_passages:
+          - "\"Roster period\" means four consecutive weeks that begin on a Monday."
+          - "\"Roster\" means the schedule of all shifts at one service centre for one roster period."
+        note: "The policy defines \"roster period\" as one calendar month while the Rostering Procedure, whose \"roster\" the policy borrows, defines it as four consecutive weeks that begin on a Monday, so the limit of 3 approved swaps is counted over a different span under each meaning and a fourth swap at the turn of a month is refused under one and allowed under the other."
+    traps: []
+residue:
+  - id: R-1
+    heuristic: B01
+    passages:
+      - "- Each of the two employees holds every certification with which the taken-over shift is marked under section 4 of the Rostering Procedure."
+      - "The deciding role approves a request that meets every condition in section 3 of this policy and refuses a request that fails any of them."
+    neighbour_passages:
+      - "The Roster Coordinator assigns a marked shift only to an employee whom the personnel register records as holding the named certification."
+      - "The Roster Coordinator records in the published roster every swap approved under section 5 of the Shift Swap Policy within 24 hours of receiving the decision."
+    confidence: 0.3
+    note: "The policy's condition is that the employee holds the certification and the Rostering Procedure's is that the personnel register records it, so a swap can be approved onto an employee whom the register does not yet record, although a reader can hold that recording a swap is not assigning a shift."
+  - id: R-2
+    heuristic: B02
+    passages:
+      - "An exchange of shifts that the Site Manager or the Operations Director has not approved under section 5 of this policy is not a swap, and no employee works a shift that the published roster assigns to another employee unless a swap of that shift has taken effect under section 6 of this policy."
+      - "Until that moment, and after any refusal or lapse, each of the two employees works the shifts that the published roster assigns to that employee."
+    neighbour_passages:
+      - "Only the published roster determines which employee works which shift."
+    confidence: 0.2
+    note: "The policy states in its own words, without naming the Rostering Procedure, the rule of that procedure's section 5 on which employee works which shift, although the procedure's scope claims how the roster is made, approved, published and changed and not the effect of the published roster."

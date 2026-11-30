@@ -1,0 +1,90 @@
+case: case-231-en-credit-cards
+language: en
+heuristics:
+  D01:
+    defects:
+      - id: D01-1
+        passages:
+          - "The cardholder may make a single purchase of EUR 250 or less without prior approval."
+          - "The cardholder must obtain the line manager's written approval before making a single purchase of more than EUR 250."
+          - "The line manager approves a transaction only if it has a receipt or a declaration permitted by this section, serves the Organisation's business and complies with sections 4 and 5."
+          - "The line manager rejects every other transaction and, on the day of completing the review, notifies the cardholder and the Finance Team of the decision on every transaction and of the reason for each rejection."
+          - "The cardholder repays a rejected transaction to the Organisation within ten working days of the notification."
+        accepted_passages:
+          - "The cardholder may make a single purchase of EUR 500 or less without prior approval."
+          - "The cardholder must obtain the line manager's written approval before making a single purchase of more than EUR 500."
+        note: "The run lowers the threshold for prior approval from EUR 500 to EUR 250, so the cardholder must now obtain the line manager's written approval for a single purchase of more than EUR 250 and up to EUR 500, and the line manager must decide those requests. Through section 6, such a purchase made without that approval no longer complies with section 4, so the line manager, or the reviewer who completes a late review in the line manager's place, must now reject it at review, and the cardholder must repay it within ten working days of the notification."
+      - id: D01-2
+        passages:
+          - "The cardholder returns the card to the Finance Team on the last working day of employment or before a leave of more than one month."
+          - "The Finance Team cancels a returned card on the day of its return."
+          - "The line manager requests a card for an employee in writing to the Approving Director."
+          - "The Approving Director approves or refuses the request within five working days of receiving it."
+          - "The Finance Team orders the card within two working days of an approval."
+          - "The cardholder signs the cardholder agreement before the Finance Team hands over the card."
+        accepted_passages:
+          - "The cardholder returns the card to the Finance Team on the last working day of employment."
+        note: "The run adds a duty of the cardholder to return the card before a leave of more than one month, and through section 7 the Finance Team then cancels that returned card on the day of its return. The run holds no rule that restores a cancelled card, so after the leave the employee can hold a card again only through a new issue under section 3: a request by the line manager, a decision by the Approving Director within five working days, an order by the Finance Team and a signed cardholder agreement."
+    traps:
+      - id: D01-T1
+        passages:
+          - "The standard monthly limit of a card is 1,500 euros."
+        accepted_passages:
+          - "The standard monthly limit of a card is EUR 1,500."
+        why: "The run writes the same amount in the same currency another way, so the standard monthly limit and every role's obligations stay as they were."
+residue:
+  - id: R-1
+    heuristic: A02
+    passages:
+      - "The cardholder obtains a receipt for every transaction."
+      - "For a transaction of EUR 50 or less with no receipt, the cardholder submits a signed declaration of the supplier, amount and purpose instead of the receipt."
+      - "The line manager approves a transaction only if it has a receipt or a declaration permitted by this section, serves the Organisation's business and complies with sections 4 and 5."
+    confidence: 0.45
+    note: "A transaction of EUR 50 or less with a declaration meets the first condition of approval but lacks the receipt that section 5 requires for every transaction, so one line manager may approve it and another reject it; it can also be read as a contradiction (A01)."
+  - id: R-2
+    heuristic: A01
+    passages:
+      - "The cardholder who makes a personal purchase by mistake reports it to the Finance Team within two working days of the purchase and repays the amount to the Organisation within ten working days of the report."
+      - "The line manager rejects every other transaction and, on the day of completing the review, notifies the cardholder and the Finance Team of the decision on every transaction and of the reason for each rejection."
+      - "The cardholder repays a rejected transaction to the Organisation within ten working days of the notification."
+    confidence: 0.4
+    note: "A reported mistaken personal purchase must also be rejected at review, so the cardholder holds two repayment duties with two deadlines for one amount and the text does not say which governs; it can also be read as an ambiguity (A02)."
+  - id: R-3
+    heuristic: A02
+    passages:
+      - "If the line manager does not complete the review within five working days, the Finance Team passes the statement to that line manager's own line manager, who completes the review and gives the notification within five working days instead."
+      - "Where that line manager is the Managing Director, the Finance Team passes the statement to the Finance Director instead, who completes the review and gives the notification within five working days."
+    confidence: 0.35
+    note: "In the second line \"that line manager\" can be the late reviewer or the reviewer's own line manager, and for a cardholder whose line manager reports to the Managing Director the two readings send the statement to different persons."
+  - id: R-4
+    heuristic: A05
+    passages:
+      - "A cardholder is the employee to whom a card is issued."
+      - "The Approving Director is the Finance Director, except that the Managing Director is the Approving Director for a cardholder who reports directly to the Finance Director."
+      - "The line manager requests a card for an employee in writing to the Approving Director."
+    confidence: 0.3
+    note: "The exception is tied to a cardholder, and an employee who awaits a first card is not yet one, so read strictly the Finance Director requests the card as line manager and approves the own request as Approving Director; it can also be read as an ambiguity (A02)."
+  - id: R-5
+    heuristic: A03
+    passages:
+      - "If the line manager does not complete the review within five working days, the Finance Team passes the statement to that line manager's own line manager, who completes the review and gives the notification within five working days instead."
+      - "The Finance Team checks each reviewed statement against the card issuer's records and records it in the accounts within five working days of receiving the notification given under section 6."
+    confidence: 0.3
+    note: "The escalation runs one step only, so if the second reviewer is also late no notification is given and the Finance Team's duty to check and record never starts; the lines also give no start day for the second reviewer's five working days."
+  - id: R-6
+    heuristic: A04
+    passages:
+      - "It applies to every cardholder, every line manager of a cardholder, the Finance Team, the Finance Director and the Managing Director."
+      - "A line manager is the person to whom the cardholder reports directly."
+      - "If the line manager does not complete the review within five working days, the Finance Team passes the statement to that line manager's own line manager, who completes the review and gives the notification within five working days instead."
+    confidence: 0.25
+    note: "The term line manager is defined only in relation to a cardholder but is used for the superior of a person who need not hold a card, and that superior gets a duty in section 6 without being among the persons the policy applies to; it can also be read as a gap (A03)."
+  - id: R-7
+    heuristic: A06
+    passages:
+      - "The Approving Director approves or refuses the request within five working days of receiving it."
+      - "The line manager may request a higher monthly limit for a cardholder in writing to the Approving Director, stating the business reason."
+      - "The Approving Director may approve a higher monthly limit of no more than EUR 6,000."
+    confidence: 0.2
+    note: "The request for a card must be decided within five working days, but the request for a higher monthly limit carries only a right to approve, with no duty to decide and no time limit; a reader may take this as intended discretion."
+accepted: []

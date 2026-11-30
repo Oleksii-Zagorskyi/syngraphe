@@ -1,0 +1,39 @@
+case: case-223-en-meeting-rooms
+language: en
+heuristics:
+  B01:
+    defects: []
+    traps:
+      - id: B01-T1
+        passages:
+          - "The organiser is the employee who makes a booking."
+          - "No more people may be in a meeting room at one time than its capacity, and the organiser keeps to that number during the meeting."
+        neighbour_passages:
+          - "У приміщенні одночасно перебуває не більше осіб, ніж становить його місткість."
+          - "Працівник, який організовує зустріч або іншу подію в приміщенні, забезпечує дотримання місткості під час цієї події."
+        why: "The two texts set the same limit and the same duty to keep to it. This policy gives the duty to the organiser, the employee who makes the booking, and the Facilities Policy gives it to the employee who organises the meeting; the texts do not say that these are always one person, but both can keep to the number at one time, so both rules can be obeyed; it is an override (B02-1), not a contradiction."
+  B02:
+    defects:
+      - id: B02-1
+        passages:
+          - "This policy refers to the Facilities Policy on the use of a room."
+          - "No more people may be in a meeting room at one time than its capacity, and the organiser keeps to that number during the meeting."
+        neighbour_passages:
+          - "Інші документи Організації не встановлюють власних правил щодо користування приміщеннями чи їхньої місткості, а посилаються на цю політику."
+          - "У приміщенні одночасно перебуває не більше осіб, ніж становить його місткість."
+          - "Працівник, який організовує зустріч або іншу подію в приміщенні, забезпечує дотримання місткості під час цієї події."
+        note: "The Facilities Policy reserves every rule on the capacity of a room, and this policy states the limit on the number of people and the organiser's duty to keep to it as its own rules instead of referring to the Facilities Policy; that the two rules agree today does not excuse the override."
+    traps: []
+  B03: {defects: [], traps: []}
+  B05: {defects: [], traps: []}
+residue:
+  - id: R-1
+    heuristic: B02
+    passages:
+      - "The organiser reads the capacity of the meeting room in the room register before making the booking."
+    neighbour_passages:
+      - "Інші документи Організації не встановлюють власних правил щодо користування приміщеннями чи їхньої місткості, а посилаються на цю політику."
+      - "Якщо очікувана кількість учасників перевищує місткість приміщення, цей працівник обирає інше приміщення або зменшує кількість учасників до початку події."
+    confidence: 0.3
+    note: "The line gives the organiser a duty about capacity (to check it before the booking) that the Facilities Policy does not set, though it can be read as a step of the booking procedure, which the Facilities Policy leaves to this policy."
+accepted: []

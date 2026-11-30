@@ -1,0 +1,58 @@
+case: case-314-en-continuity-tests
+language: en
+heuristics:
+  B01: {defects: [], traps: []}
+  B02:
+    defects: []
+    traps:
+      - id: B02-T1
+        passages:
+          - "If the request is declined, the plan owner holds the live exercise without the crisis team, and the observer records the step as not exercised."
+        neighbour_passages:
+          - "It governs every crisis team and its members, including their appointment, activation, authority, duties and participation in exercises."
+          - "The Crisis Coordinator agrees to the request or declines it in writing within 5 working days after receiving it."
+        why: "The line concerns a crisis team's participation in an exercise, which the Crisis Management Policy governs, but it sets nothing for the crisis team or the Crisis Coordinator: it only says how the plan owner and the observer run and record the exercise after a refusal that the Crisis Management Policy decides."
+  B03:
+    defects:
+      - id: B03-1
+        passages:
+          - "Whether a crisis team is then activated is decided under section 5 of the Crisis Management Policy."
+        neighbour_passages:
+          - "## 4. Declaration and activation"
+          - "## 5. Authority and duties during activation"
+        note: "Section 5 of the Crisis Management Policy sets the leader's authority and the members' duties once a crisis team is activated and holds no decision on whether to activate, which is in section 4, so a plan owner who follows the reference finds no rule on the decision."
+    traps: []
+  B05:
+    defects:
+      - id: B05-1
+        passages:
+          - "A crisis team is any group of employees that a plan names to direct its unit's response to a disruption."
+          - "Where a plan includes a step that a crisis team performs, the plan owner asks for the crisis team to take part in the live exercise."
+          - "Instead, the Continuity Manager passes it to the Crisis Coordinator within 5 working days after receiving the report, and it is handled under section 6 of the Crisis Management Policy."
+        neighbour_passages:
+          - "A crisis team is a standing group of employees, appointed under section 3, that directs the Organisation's response to a crisis at one site."
+        note: "Under this policy a unit's own response group that a plan names is a crisis team, so the plan owner asks the Crisis Coordinator to convene it and the Continuity Manager passes its findings to the Crisis Coordinator, while under the Crisis Management Policy it is no crisis team, the Crisis Coordinator has no team to convene, and the plan owner should propose the corrective action."
+    traps: []
+residue:
+  - id: R-1
+    heuristic: B02
+    passages:
+      - "A participant is an employee to whom the plan assigns a step."
+      - "- The plan owner leads the exercise and makes sure that every participant attends."
+      - "- The participants carry out the steps that the plan assigns to them."
+    confidence: 0.15
+    note: "If a member of a crisis team is a participant, the role rules set the attendance and the tasks of members in an exercise, a matter that the Crisis Management Policy governs and puts under the leader, although the scope line reads members out of the term participant."
+  - id: R-2
+    heuristic: B01
+    passages:
+      - "The Continuity Manager reports every corrective action that is past its due date to the Continuity Committee at the committee's next meeting."
+    confidence: 0.1
+    note: "The words every corrective action can be read to include the corrective actions of crisis teams, which the Crisis Management Policy puts under the Chief Executive, although both rules can be obeyed and the Crisis Management Policy sets no rule on reporting late actions."
+  - id: R-3
+    heuristic: A04
+    passages:
+      - "A finding is a step of the plan that the participants could not carry out as the plan describes it."
+      - "The plan owner proposes no corrective action for a finding that concerns a step performed by a crisis team."
+    confidence: 0.3
+    note: "A finding is defined by what the participants could not carry out, yet the policy also speaks of a finding on a step performed by a crisis team, whose members may not be participants."
+accepted: []

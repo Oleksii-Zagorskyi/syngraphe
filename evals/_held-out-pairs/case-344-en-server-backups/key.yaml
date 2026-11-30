@@ -1,0 +1,55 @@
+case: case-344-en-server-backups
+language: en
+heuristics:
+  D01:
+    defects:
+      - id: D01-1
+        passages:
+          - "- The time from the start of the restore to the start of the restored server is 4 hours or less."
+          - "The drill is failed when any of these conditions is not met."
+          - "After a failed drill, the IT Manager instructs the System Administrator in writing on the corrective action within five working days after signing the record."
+          - "The System Administrator carries out the instruction and repeats the drill on the same server within twenty working days after receiving the instruction."
+        accepted_passages:
+          - "- The time from the start of the restore to the start of the restored server is 8 hours or less."
+          - "The drill is failed when any of these conditions is not met."
+          - "After a failed drill, the IT Manager instructs the System Administrator in writing on the corrective action within five working days after signing the record."
+          - "The System Administrator carries out the instruction and repeats the drill on the same server within twenty working days after receiving the instruction."
+        note: "The run lowers the restore time of a passed drill from 8 hours to 4, so for a restore of more than 4 and up to 8 hours the drill is now failed: the IT Manager must instruct a corrective action and the System Administrator must carry it out and repeat the drill."
+      - id: D01-2
+        passages:
+          - "The System Administrator starts each failed job again within two working days after the failure is found."
+        accepted_passages:
+          - "The System Administrator starts each failed job again on the working day on which the failure is found."
+        note: "The run lets the System Administrator start a failed job again within two working days after the failure is found, where the accepted version requires it on the working day on which the failure is found."
+    traps:
+      - id: D01-T1
+        passages:
+          - "Before a new server goes into production, the IT Manager enters it in the Server Register."
+        accepted_passages:
+          - "The IT Manager enters each new server in the Server Register before the server goes into production."
+        why: "The sentence is turned round, but the IT Manager still makes the same entry in the Server Register by the same moment, so no role's obligations change."
+residue:
+  - id: R-1
+    heuristic: A02
+    passages:
+      - "The System Administrator adds the server to the schedule in section 4 within two working days after that notification."
+      - "The System Administrator may change the schedule or a retention period only after the IT Manager approves the change in writing."
+    confidence: 0.45
+    note: "One reader takes adding a server as a change of the schedule that needs the IT Manager's written approval, another adds it on the email notification alone, and the two-working-day limit can pass while the first reader waits."
+  - id: R-2
+    heuristic: A02
+    passages:
+      - "Within twenty working days after that notification, the System Administrator restores the selected server from its most recent full backup into a recovery environment that has no connection to the production network."
+      - "The System Administrator carries out the instruction and repeats the drill on the same server within twenty working days after receiving the instruction."
+      - "The rules of this section 6 apply to the repeated drill."
+    confidence: 0.25
+    note: "The repeated drill has no notification of selection, so a reader can ask whether the first twenty-working-day limit applies to it and whether a new selection email is needed before the repeat."
+  - id: R-3
+    heuristic: A03
+    passages:
+      - "By 10:00 on each working day, the System Administrator checks the report of the backup system for every job that ran since the previous check."
+      - "The System Administrator records the outcome of the repeated job in the Backup Log on the day on which that outcome is known."
+      - "If the repeated job is again a failed job, the System Administrator notifies the IT Manager by email within one hour after finding that failure."
+    confidence: 0.25
+    note: "The check covers every job that ran, so a scheduled job that never started has no check, and no line says when the System Administrator must look at the repeated job, so the one-hour limit has no latest start."
+accepted: []

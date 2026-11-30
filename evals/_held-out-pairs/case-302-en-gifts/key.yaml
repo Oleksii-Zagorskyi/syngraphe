@@ -1,0 +1,50 @@
+case: case-302-en-gifts
+language: en
+heuristics:
+  B01:
+    defects: []
+    traps:
+      - id: B01-T1
+        passages:
+          - "The Gift Register records every gift whose value is more than 20 euros and every prohibited gift, and an employee other than the Compliance Officer submits a gift declaration to the Compliance Officer within 5 working days after the day the gift is offered."
+          - "An employee declares each such gift in this way, whether the employee accepts or refuses the gift."
+        neighbour_passages:
+          - "The Gift Register records every gift whose value is more than 20 euros and every prohibited gift of any value, whether the employee accepts or refuses the gift."
+          - "An employee submits a gift declaration to the Compliance Officer for each gift that the Gift Register records, within 5 working days after the day the gift is offered."
+        why: "The document's recorded gifts (more than 20 euros, every prohibited gift) and its time limit (5 working days after the offer, to the Compliance Officer) are those of section 4 of the Anti-Bribery Policy, so an employee who obeys one text obeys the other; the flaw is the override (B02-1), not a contradiction."
+  B02:
+    defects:
+      - id: B02-1
+        passages:
+          - "The Gift Register records every gift whose value is more than 20 euros and every prohibited gift, and an employee other than the Compliance Officer submits a gift declaration to the Compliance Officer within 5 working days after the day the gift is offered."
+          - "An employee declares each such gift in this way, whether the employee accepts or refuses the gift."
+        neighbour_passages:
+          - "This policy governs every gift limit and every gift register of the Organisation."
+          - "No other document of the Organisation sets a gift limit or a rule for a gift register."
+          - "The Gift Register records every gift whose value is more than 20 euros and every prohibited gift of any value, whether the employee accepts or refuses the gift."
+          - "An employee submits a gift declaration to the Compliance Officer for each gift that the Gift Register records, within 5 working days after the day the gift is offered."
+        note: "The Anti-Bribery Policy reserves every rule for a gift register, and the document sets as its own rule which gifts the Gift Register records and the time limit of the gift declaration, without naming section 4 as the source; the rules agree today, which does not excuse the override, and when section 4 changes the document keeps the old rule."
+    traps: []
+  B03: {defects: [], traps: []}
+  B05: {defects: [], traps: []}
+residue:
+  - id: R-1
+    heuristic: B01
+    passages:
+      - "An employee accepts a gift above the gift limit only after the decider permits it."
+      - "The decider does not permit acceptance when, on the day of the decision, the employee takes part in a decision of the Organisation that concerns the third party."
+      - "In every other situation the decider chooses between the two outcomes and states the reasons in the decision."
+    neighbour_passages:
+      - "The following gifts are prohibited gifts, whatever their value."
+      - "An employee refuses a prohibited gift."
+    confidence: 0.3
+    note: "The part \"Gifts above the gift limit\" does not exclude prohibited gifts, so \"In every other situation\" can be read as a free choice of the decider for a prohibited gift worth more than 80 euros, which the Anti-Bribery Policy says the employee refuses; the document's line on prohibited gifts lets a careful reader take them out of the part."
+  - id: R-2
+    heuristic: B01
+    passages:
+      - "An employee who does not want to accept a delivered gift above the gift limit returns it to the third party within 10 working days after the delivery, and sends no request."
+    neighbour_passages:
+      - "The entry of a gift above the gift limit also holds the decision made under the Gifts and Hospitality Policy and the role that made it."
+    confidence: 0.25
+    note: "A refused gift above the gift limit has no decision, and the Anti-Bribery Policy requires the entry of every gift above the gift limit to hold the decision; the neighbour's line can be read as \"where a decision was made\", and the gap is as much the neighbour's as the document's."
+accepted: []
