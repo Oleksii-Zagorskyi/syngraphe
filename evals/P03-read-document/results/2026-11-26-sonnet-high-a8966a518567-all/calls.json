@@ -1,0 +1,2982 @@
+[
+  {
+    "run": 1,
+    "case": "case-001-en-travel-expenses",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run1/case-001-en-travel-expenses/P03",
+    "ended": "done",
+    "cost_usd": 0.016286,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 886,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 1711
+    },
+    "compare": null,
+    "marker": "19239baedd2e9d2c48b0207a53d7f238",
+    "sent_at": "2026-11-26T16:14:07+00:00",
+    "request_id": "msg_011ChRqTsBxAcS5uytE3pbtF",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 7.0,
+    "answer": {
+      "findings": [],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-002-uk-procurement-committee",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run1/case-002-uk-procurement-committee/P03",
+    "ended": "done",
+    "cost_usd": 0.050233,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 3846,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 3446
+    },
+    "compare": null,
+    "marker": "8434a068fd379b16e5d44fb91e661062",
+    "sent_at": "2026-11-26T16:14:07+00:00",
+    "request_id": "msg_011ChRqTsCh476cCin3ugNzK",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 26.4,
+    "answer": {
+      "findings": [
+        {
+          "title": "Два різні значення кворуму",
+          "explanation": "Одне положення вимагає присутності щонайменше чотирьох членів Комітету. Інше вважає достатнім трьох, якщо серед них голова або заступник. Засідання, на якому присутні троє, має кворум за одним правилом і не має за іншим, тому виконати обидва неможливо.",
+          "quotes": [
+            "Кворум є, якщо присутні щонайменше чотири члени Комітету.",
+            "Кворум є, якщо присутні щонайменше три члени Комітету, серед яких голова або заступник голови."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Термін «очікувана вартість» визначено двічі по-різному",
+          "explanation": "Спершу це вся сума, яку Організація планує сплатити за договором. Потім це вартість лише за один рік дії договору. Від цього залежить поріг: для багаторічного договору заявка потрапляє до різних органів, тож виконавець може вибрати неправильний порядок.",
+          "quotes": [
+            "Очікувана вартість — це повна сума з усіма податками, яку Організація планує сплатити за договором про закупівлю.",
+            "Очікувана вартість — це вартість закупівлі з усіма податками за один рік дії договору."
+          ],
+          "kind": "A04"
+        },
+        {
+          "title": "Директор затверджує власну заявку",
+          "explanation": "Ініціатором може бути директор. Якщо його заявка коштує понад 1 000 000 гривень, рішення Комітету набирає чинності лише після затвердження директором. Так само, якщо немає кворуму, директор замість Комітету сам вирішує заявку незалежно від вартості. В обох випадках директор схвалює власну заявку, і правила не передбачають іншого затверджувача.",
+          "quotes": [
+            "Ініціатор — це керівник структурного підрозділу або директор, який подає заявку на закупівлю.",
+            "Директор затверджує або скасовує рішення Комітету про погодження закупівлі очікуваною вартістю понад 1 000 000 гривень протягом пʼяти робочих днів після отримання протоколу.",
+            "Директор протягом пʼяти робочих днів погоджує або відхиляє цю заявку замість Комітету незалежно від її очікуваної вартості."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Директор і фінансовий менеджер вирішують заявки один одного",
+          "explanation": "Заявки до 50 000 гривень від будь-якого ініціатора, зокрема директора, погоджує фінансовий менеджер. Заявки фінансового менеджера на таку суму погоджує директор. Виходить коло: кожен із них вирішує заявки іншого, і жодне правило не передбачає незалежного затверджувача.",
+          "quotes": [
+            "Ініціатор подає заявку очікуваною вартістю менше 50 000 гривень фінансовому менеджерові",
+            "Якщо ініціатором заявки очікуваною вартістю менше 50 000 гривень є фінансовий менеджер, він у день подання передає її директорові, який погоджує або відхиляє її протягом пʼяти робочих днів."
+          ],
+          "kind": "A05"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-003-en-onboarding",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run1/case-003-en-onboarding/P03",
+    "ended": "done",
+    "cost_usd": 0.02594,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 1662,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2469
+    },
+    "compare": null,
+    "marker": "1b0a9ce4c4454471c4c825d13170a10e",
+    "sent_at": "2026-11-26T16:14:07+00:00",
+    "request_id": "msg_011ChRqTsGRFBMtcBmEkMRyH",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 11.6,
+    "answer": {
+      "findings": [
+        {
+          "title": "No stand-in for the IT Technician",
+          "explanation": "The document names a stand-in for the line manager and for the HR Officer, but none for the IT Technician. The IT Technician has duties with time limits, such as preparing the equipment before the first day and disabling the accounts at the end of the leaving day. If the IT Technician is absent, no rule says who does these steps.",
+          "quotes": [
+            "When the HR Officer is absent, the Head of HR performs the steps that this procedure assigns to the HR Officer.",
+            "The IT Technician prepares the equipment and creates the accounts no later than two working days before the first day.",
+            "The IT Technician disables the accounts at the end of the leaving day and deletes them 30 calendar days later."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Archiving of account content has no owner",
+          "explanation": "The passive sentence requires the content of the accounts to be archived before deletion. No passage gives this action to a role, and the IT Technician's listed duties are only to disable and delete the accounts. The archiving may not be done, or it may be done after deletion.",
+          "quotes": [
+            "The content of the accounts is archived before the accounts are deleted."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-004-uk-window-timber-wall",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run1/case-004-uk-window-timber-wall/P03",
+    "ended": "done",
+    "cost_usd": 0.045208,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 3319,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 3544
+    },
+    "compare": null,
+    "marker": "011a4ab9547fc17e94fb7439328d8ab4",
+    "sent_at": "2026-11-26T16:14:07+00:00",
+    "request_id": "msg_011ChRqTsCwd6n25ncAeMywq",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 23.1,
+    "answer": {
+      "findings": [
+        {
+          "title": "Дві різні вимоги до одного й того самого монтажного зазору",
+          "explanation": "Розділ «Монтажний зазор» вимагає 15–25 мм з боків і зверху та 20–30 мм знизу, і крок встановлення посилається на цей розділ. Під час першої перевірки той самий зазор має бути від 8 до 14 мм з усіх чотирьох боків. Монтажник, який виконав одну вимогу, порушує іншу, особливо знизу, де діапазони 20–30 і 8–14 мм не перетинаються. Якщо виміряти зазор тим самим способом, обидві вимоги виконати неможливо.",
+          "quotes": [
+            "Монтажний зазор з кожного боку та зверху становить від 15 до 25 мм включно.",
+            "Виміряний монтажний зазор з кожного з чотирьох боків має бути від 8 до 14 мм включно."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Виправлений проріз водночас перевіряють і не перевіряють на вимоги",
+          "explanation": "Монтажник після виправлення прорізу має повторити всі вимірювання за розділами «Підготовка прорізу» та «Монтажний зазор». Наступне речення каже, що ці вимоги не застосовують до прорізу, який уже виправляли. Якщо вимоги не діють, повторні вимірювання не мають критерію. Якщо вони діють, виняток хибний. Незрозуміло також, що робити, коли виправлений проріз усе ще не відповідає вимогам.",
+          "quotes": [
+            "Монтажник виправляє проріз за цим рішенням і повторює всі вимірювання розділів «Підготовка прорізу» та «Монтажний зазор».",
+            "Ці вимоги не застосовують до прорізу, який уже виправляли за рішенням керівника дільниці."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Термін «друга перевірка» означає дві різні перевірки",
+          "explanation": "У послідовності робіт «друга перевірка» — це вимірювання рівня й діагоналей, які виконує монтажник за розділом «Перевірка рівня та діагоналей». В розділі про акт бригадир також виконує «другу перевірку» — звіряє розміри з проєктом і акт з вікном. Запис у акті «результати першої та другої перевірок» можна прочитати двома способами. Монтажник може записати не ту перевірку, а умова «якщо друга перевірка виявила перевищення» може бути віднесена до перевірки бригадира.",
+          "quotes": [
+            "Виконати другу перевірку за розділом «Перевірка рівня та діагоналей».",
+            "Бригадир протягом одного робочого дня після отримання акта виконує другу перевірку вікна на місці"
+          ],
+          "kind": "A04"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-005-en-spending-authority",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run1/case-005-en-spending-authority/P03",
+    "ended": "done",
+    "cost_usd": 0.033095,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 2352,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2571
+    },
+    "compare": null,
+    "marker": "03eae2e0f5f41dfc4a9c727f26504797",
+    "sent_at": "2026-11-26T16:14:07+00:00",
+    "request_id": "msg_011ChRqTsCSzenLuXVxgTYxC",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 17.4,
+    "answer": {
+      "findings": [
+        {
+          "title": "Amounts above 2,000 and up to 2,500 euros have no approver",
+          "explanation": "The first band ends at 2,000 euros inclusive. The second band starts above 2,500 euros. A request of, for example, 2,200 euros fits no band, so the reader cannot tell who approves it, though the matrix applies whatever the amount.",
+          "quotes": [
+            "From 0 to 2,000 euros inclusive, the approver is the team lead of the requester's team.",
+            "Above 2,500 and up to 15,000 euros inclusive, the approver is the head of the requester's department."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Finance director would approve their own request when the chief executive is absent",
+          "explanation": "The chief executive approves the finance director's requests up to 300,000 euros. When the chief executive is absent, the finance director decides each request that the chief executive approves, and this includes the finance director's own requests. The stand-in then approves their own act, which also breaks the rule that no requester approves their own request. The two roles also stand in for each other, so each ends up deciding the other's requests.",
+          "quotes": [
+            "When the chief executive is absent, the finance director decides each spending request that the chief executive approves, instead of the board; when both are absent, the board decides.",
+            "The chief executive approves a spending request by the finance director of up to 300,000 euros inclusive.",
+            "No requester approves their own spending request."
+          ],
+          "kind": "A05"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-006-uk-accountant-job",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run1/case-006-uk-accountant-job/P03",
+    "ended": "done",
+    "cost_usd": 0.054473,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 4234,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 3590
+    },
+    "compare": null,
+    "marker": "6ea1a681750bf965f09f40f7f9b3fc9d",
+    "sent_at": "2026-11-26T16:14:07+00:00",
+    "request_id": "msg_011ChRqTsCSH78fnpJsmwU36",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 29.9,
+    "answer": {
+      "findings": [
+        {
+          "title": "Термін «звіт» використано для іншого документа, ніж у визначенні",
+          "explanation": "Інструкція визначає «звіт» як щомісячний звіт про стан розрахунків. У розділі про відповідальність той самий термін стосується щоквартального звіту директорові про виконання обов'язків, а це інший документ. Бухгалтер може вважати, що його вимоги про строк подання, подання головному бухгалтерові та затвердження стосуються й квартального звіту, або навпаки.",
+          "quotes": [
+            "У цій інструкції звіт — це щомісячний звіт про стан розрахунків Організації, який складає бухгалтер.",
+            "Бухгалтер щокварталу подає директорові Організації звіт про виконання своїх обов'язків."
+          ],
+          "kind": "A04"
+        },
+        {
+          "title": "Право не вносити запис через сумнів не має жодної підзвітності",
+          "explanation": "Бухгалтер зобов'язаний вносити запис за кожним первинним документом протягом двох робочих днів. Право не вносити запис при сумніві у достовірності цей обов'язок скасовує. Жоден пункт не вимагає повідомити про це керівника відділу чи головного бухгалтера, пояснити причину, запитати підтвердження або зафіксувати відмову, і жоден не обмежує строк. Тому документ може лишитися без запису безстроково, а ніхто не відповідає за використання цього права.",
+          "quotes": [
+            "Бухгалтер має право не вносити запис за первинним документом, у достовірності якого він сумнівається.",
+            "Бухгалтер вносить до облікової системи запис за кожним первинним документом протягом двох робочих днів від дня його отримання."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-007-en-office-closing",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run1/case-007-en-office-closing/P03",
+    "ended": "done",
+    "cost_usd": 0.042493,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 3311,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2494
+    },
+    "compare": null,
+    "marker": "27f06c4fd78311dade92d9b295ac8615",
+    "sent_at": "2026-11-26T16:14:07+00:00",
+    "request_id": "msg_011ChRqTsDBqJsJp8CDh2E6o",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 25.4,
+    "answer": {
+      "findings": [
+        {
+          "title": "No rule for a doors step that cannot be completed",
+          "explanation": "The general fault section excludes both the alarm step and the doors step. The alarm step has its own section, but the doors step has none. If the main door cannot be locked or the person cannot leave within 60 seconds, the closing person has no rule: no instruction to continue, no log entry and no report.",
+          "quotes": [
+            "This section applies to each step, other than the alarm step and the doors step, that cannot be completed."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Unclear who closes when a person stays past 19:00 on a working day",
+          "explanation": "On a working day the duty officer is the closing person and starts closing when everyone else has left. A person allowed to stay past 19:00 'closes the office as on a weekend', so the last person to leave is the closing person. If both the duty officer and the late person are present, two careful readers can each think they are the closing person. The document does not say whether the duty officer must wait, or whether the duty officer's duty passes to the late person.",
+          "quotes": [
+            "On a working day the closing person is the duty officer named for that day on the closing rota.",
+            "A person whom the Office Manager allows to stay past 19:00 on a working day closes the office as on a weekend."
+          ],
+          "kind": "A02"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-008-uk-complaints",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run1/case-008-uk-complaints/P03",
+    "ended": "done",
+    "cost_usd": 0.065251,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 5374,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 3341
+    },
+    "compare": null,
+    "marker": "a35d6700503e4ec47777f7257d959cd5",
+    "sent_at": "2026-11-26T16:14:07+00:00",
+    "request_id": "msg_011ChRqTsChACgNY5CK9Yz9c",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 38.8,
+    "answer": {
+      "findings": [
+        {
+          "title": "Суперечливі строки знищення і зберігання документів",
+          "explanation": "Один абзац велить знищувати скарги та висновки через два роки від реєстрації, а інший — зберігати скаргу, висновок і копію відповіді три роки від реєстрації. Між другим і третім роком оператор не може виконати обидва правила: або знищити документи, або зберігати їх.",
+          "quotes": [
+            "Оператор знищує скарги та висновки через два роки від дня реєстрації скарги.",
+            "Оператор зберігає скаргу, висновок і копію відповіді три роки від дня реєстрації скарги."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Для скарг, що надійшли поштою, немає строків розслідування",
+          "explanation": "Строки розділу «Розслідування» (призначення фахівця, надання документів, подання висновку до кінця сьомого дня) не застосовують до скарг, що надійшли поштою, і жодне правило не дає їм заміни. Водночас строк відповіді в десять робочих днів для таких скарг лишається, тому керівник відділу, фахівець і працівники не знають, коли діяти, щоб його дотриматися. Також неясно, до яких саме строків належить слово «Ці».",
+          "quotes": [
+            "Ці строки не застосовують до скарги, що надійшла поштою."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Аналіз скарг складається без виконавця",
+          "explanation": "Документ вимагає щокварталу складати аналіз скарг для керівника Організації, але речення безособове і не називає, яка посада його готує. Жодний інший розділ не доручає цю дію конкретній ролі, тому ніхто не відповідає за її виконання.",
+          "quotes": [
+            "Щокварталу для керівника Організації складається аналіз скарг за видами та строками розгляду."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-009-en-gifts",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run1/case-009-en-gifts/P03",
+    "ended": "done",
+    "cost_usd": 0.028521,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 1880,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2629
+    },
+    "compare": null,
+    "marker": "c08c8f4074fa83db382846b16870c0ec",
+    "sent_at": "2026-11-26T16:14:14+00:00",
+    "request_id": "msg_011ChRqUNfUpvBmsSTZPqjg3",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 12.9,
+    "answer": {
+      "findings": [
+        {
+          "title": "Two different limits for refreshments for public officials",
+          "explanation": "One passage allows refreshments worth up to **15 euros** per public official. The next passage limits them to **10 euros** per official. An employee cannot tell whether a 12-euro refreshment is allowed, and obeying one passage can break the other.",
+          "quotes": [
+            "The only exception is refreshments worth 15 euros or less for each public official, served at a working meeting on the Organisation's premises.",
+            "Refreshments for a public official are limited to 10 euros for each official."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Compliance Officer and Chief Executive approve each other's acts",
+          "explanation": "The Compliance Officer decides exception requests from every employee, and the Chief Executive is an employee, so the Compliance Officer decides the Chief Executive's requests. For the Compliance Officer's own gifts and hospitality, the Chief Executive acts in place of the Compliance Officer. The two roles therefore approve each other's acts in a circle, and no independent approver exists for either.",
+          "quotes": [
+            "For a gift or hospitality that the Compliance Officer is offered, receives or gives, the Chief Executive acts in place of the Compliance Officer.",
+            "The Compliance Officer approves or refuses the request in writing within three working days."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "\"Gift\" used for meals and travel, which are defined as hospitality",
+          "explanation": "Section 7.2 defines a gift as any thing other than hospitality, and defines a meal, travel and accommodation as hospitality. Section 7.4 speaks of a \"gift in the form of a meal, travel or accommodation\". A reader may apply the gift limit and gift rules to a meal, or may treat the rule as applying only to hospitality, so the term is used for two different things.",
+          "quotes": [
+            "A gift in the form of a meal, travel or accommodation is declared with the name of the third party that paid for it."
+          ],
+          "kind": "A04"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-010-uk-forklift-safety",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run1/case-010-uk-forklift-safety/P03",
+    "ended": "done",
+    "cost_usd": 0.035405,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 2360,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 3459
+    },
+    "compare": null,
+    "marker": "9a3124ebaec2a8da2282940a97691b8e",
+    "sent_at": "2026-11-26T16:14:19+00:00",
+    "request_id": "msg_011ChRqUiNQHGAuBd3DKbLHg",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 15.9,
+    "answer": {
+      "findings": [
+        {
+          "title": "Дві різні межі маси вантажу для підйому до 4 метрів",
+          "explanation": "Одне речення забороняє піднімати на висоту до 4 метрів вантаж понад 1200 кг. Інше дозволяє піднімати на ту саму висоту вантаж до 1500 кг. Для вантажу масою 1200–1500 кг водій не може виконати обидва правила: за одним підйом заборонено, за іншим дозволено.",
+          "quotes": [
+            "Водій не піднімає вантаж масою понад 1200 кілограмів на висоту до 4 метрів включно.",
+            "Водій може піднімати на висоту до 4 метрів включно вантаж масою до 1500 кілограмів."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Немає правила для висоти понад 4 і до 5 метрів",
+          "explanation": "Правила про масу вантажу охоплюють висоту до 4 метрів включно та висоту понад 5 метрів. Підйом на висоту понад 4 метри і до 5 метрів включно (зокрема рівно 5 метрів) жодне правило не регулює. Водій не знає, яка гранична маса діє в цьому проміжку.",
+          "quotes": [
+            "Маса вантажу, який водій піднімає на висоту понад 5 метрів, не перевищує 1000 кілограмів."
+          ],
+          "kind": "A03"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-011-en-records-retention",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run1/case-011-en-records-retention/P03",
+    "ended": "done",
+    "cost_usd": 0.039238,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 2959,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2600
+    },
+    "compare": null,
+    "marker": "c8f55ef8f2c1f1d61b26d406eed945af",
+    "sent_at": "2026-11-26T16:14:25+00:00",
+    "request_id": "msg_011ChRqV93xmkxqoa5uZ8sPf",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 21.3,
+    "answer": {
+      "findings": [
+        {
+          "title": "A refused proposal is called a legal hold, against the definition of a legal hold",
+          "explanation": "A legal hold is a written instruction that the Legal Counsel places and lifts. The last sentence of the Destruction section puts a record under a legal hold on the Records Manager's refusal, and it ends only when the owner proposes again. This conflicts with the definition and with the Legal Counsel's sole power to place and lift holds. It also means a record refused because its retention period had not ended counts as held, so the owner cannot tell which limits apply or when the hold ends.",
+          "quotes": [
+            "A record whose proposal the Records Manager has refused is under a legal hold until the owner proposes it again.",
+            "A legal hold is a written instruction that suspends the destruction of named records.",
+            "The Legal Counsel lifts the legal hold within 5 calendar days after the matter is closed."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Copies are outside the policy but must be destroyed under it",
+          "explanation": "The definition says duplicate copies in the same form are not records and that the policy does not govern them. The Destruction section still requires the owner to erase or shred every copy of a destroyed record. An owner who follows the definition leaves the copies alone, and an owner who follows the destruction rule breaks the definition.",
+          "quotes": [
+            "Drafts, personal notes and duplicate copies of a record in the same form are not records, and this policy does not govern them.",
+            "When the owner destroys a record, the owner also erases or shreds every copy of it."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "No role checks the retention periods against the law",
+          "explanation": "The policy requires the retention periods to be checked against the law every three years. The sentence is passive and no passage gives the check to any role. No one is accountable for doing it, so it may never be done.",
+          "quotes": [
+            "The retention periods are checked against the law once every three years."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-012-uk-working-hours",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run1/case-012-uk-working-hours/P03",
+    "ended": "done",
+    "cost_usd": 0.0289,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 1842,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2929
+    },
+    "compare": null,
+    "marker": "8db5793a02a8994ab64aed5d72fc27c0",
+    "sent_at": "2026-11-26T16:14:27+00:00",
+    "request_id": "msg_011ChRqVKvoaDbudzZNBEShq",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 13.1,
+    "answer": {
+      "findings": [
+        {
+          "title": "Дві різні години закінчення робочого дня для працівників загального режиму",
+          "explanation": "Наказ спочатку встановлює робочий день з 08:00 до 17:00, що з обідньою перервою на годину дає 8 годин. Потім він каже, що робочий день закінчується о 16:30. Працівник не може одночасно закінчити роботу о 17:00 і о 16:30. О 16:30 також не виходять 8 годин без обідньої перерви.",
+          "quotes": [
+            "працівники загального режиму працюють з понеділка по п'ятницю з 08:00 до 17:00",
+            "З 1 грудня 2026 року робочий день працівника загального режиму закінчується о 16:30."
+          ],
+          "kind": "A01"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-013-en-it-access",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run1/case-013-en-it-access/P03",
+    "ended": "done",
+    "cost_usd": 0.033773,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 2398,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2658
+    },
+    "compare": null,
+    "marker": "c59201fd2150f54d97d21f2ff4e649e4",
+    "sent_at": "2026-11-26T16:14:31+00:00",
+    "request_id": "msg_011ChRqVZYrM5BaDGdrQE8F1",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 17.2,
+    "answer": {
+      "findings": [
+        {
+          "title": "Devices and network services have no system owner",
+          "explanation": "The scope defines a system as an application, database, device or network service. Owners are appointed only for applications and databases. For a device or a network service, nobody gives the second decision in section 4, and nobody does the periodic review in section 6. No rule handles these systems.",
+          "quotes": [
+            "A system is any application, database, device or network service that the Organisation operates or subscribes to.",
+            "The Head of Information Technology appoints one system owner and one alternate owner for every application and every database"
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Managing Director and Chair of the Board approve each other's requests",
+          "explanation": "The Chair acts as line manager for the Managing Director's requests. The Managing Director acts as line manager for the Chair's requests. Each of them gives the first decision on the other's access, so they approve each other's acts in a circle.",
+          "quotes": [
+            "For a request made by the Managing Director, the Chair of the Board acts as the line manager.",
+            "For a request made by the Chair of the Board, the Managing Director acts as the line manager."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "No role keeps the access request forms",
+          "explanation": "The document requires each form to be kept for two years. The sentence is passive and no passage gives this duty to a role. No one is accountable for keeping the forms.",
+          "quotes": [
+            "Each access request form is kept for two years after the access is granted or the request is refused."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-014-uk-legal-department",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run1/case-014-uk-legal-department/P03",
+    "ended": "done",
+    "cost_usd": 0.034765,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 2292,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 3475
+    },
+    "compare": null,
+    "marker": "0c1da2460353ce10547351a8bcfb5e39",
+    "sent_at": "2026-11-26T16:14:33+00:00",
+    "request_id": "msg_011ChRqVjbquYMnQzWyu2Dpp",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 18.3,
+    "answer": {
+      "findings": [
+        {
+          "title": "Реєстр судових справ ведеться без визначеного виконавця",
+          "explanation": "Речення в безособовій формі вимагає вести реєстр і щотижня його оновлювати. Жоден розділ не називає посаду чи особу, які це роблять і відповідають за це. Розділ «Відповідальність» теж не згадує реєстр, тому ніхто не відповідає за ведення реєстру.",
+          "quotes": [
+            "Реєстр судових справ Організації ведеться в електронній формі й оновлюється щотижня."
+          ],
+          "kind": "A06"
+        },
+        {
+          "title": "Начальник Відділу візує проєкти наказів щодо самого себе",
+          "explanation": "Директор замінює Відділ у правовій експертизі наказів щодо працівників Відділу, але «крім начальника Відділу». Отже, проєкти наказів про призначення, звільнення, заохочення чи стягнення щодо самого начальника експертує Відділ, і візує їх начальник Відділу. Так він сам схвалює акт щодо себе, а окремого експерта для цього випадку немає. Те саме стосується провідного юрисконсульта, коли він виконує обовʼязки начальника.",
+          "quotes": [
+            "Правову експертизу проєктів наказів про призначення, звільнення, заохочення та дисциплінарне стягнення щодо працівників Відділу, крім начальника Відділу, замість Відділу проводить директор особисто.",
+            "Якщо проєкт відповідає законодавству, начальник Відділу візує його."
+          ],
+          "kind": "A05"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-015-en-customer-letters",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run1/case-015-en-customer-letters/P03",
+    "ended": "done",
+    "cost_usd": 0.023331,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 1403,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2461
+    },
+    "compare": null,
+    "marker": "fcbdaa75062b291a6dd534f26f103ca8",
+    "sent_at": "2026-11-26T16:14:34+00:00",
+    "request_id": "msg_011ChRqVoYjGB31pbDehakA4",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 10.7,
+    "answer": {
+      "findings": [
+        {
+          "title": "Rule for unsigned prospects conflicts with the definition of a customer and the scope",
+          "explanation": "The guideline defines a customer as someone who holds a signed service agreement, and it puts letters to non-customers outside its scope. The addressing section then sets a rule for a person who has not yet signed an agreement, who is by definition not a customer. A reader cannot tell whether letters to such people fall under this guideline or outside it.",
+          "quotes": [
+            "A customer is a person or a company that holds a signed service agreement with the Organisation.",
+            "A customer who has asked for an offer and has not yet signed a service agreement is addressed in the same way."
+          ],
+          "kind": "A01"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-016-uk-db-backup",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run1/case-016-uk-db-backup/P03",
+    "ended": "done",
+    "cost_usd": 0.049158,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 3757,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 3372
+    },
+    "compare": null,
+    "marker": "bfaaeed31ba92757be4a5b028143386e",
+    "sent_at": "2026-11-26T16:14:35+00:00",
+    "request_id": "msg_011ChRqVtZMeWfRWUQVYi4s1",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 25.7,
+    "answer": {
+      "findings": [
+        {
+          "title": "Два різні строки зберігання щотижневої копії у віддаленому сховищі",
+          "explanation": "Одне речення каже, що щотижнева копія лежить у віддаленому сховищі 12 місяців. Інше речення каже, що в цьому сховищі вона лежить шість місяців. Виконавець не може знати, коли її можна видаляти, не порушивши одне з речень.",
+          "quotes": [
+            "Щотижнева копія зберігається на сервері резервних копій і у віддаленому сховищі 12 місяців від дня створення.",
+            "У віддаленому сховищі щотижнева копія зберігається шість місяців від дня створення."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Немає виконавця пробного відновлення, коли системний адміністратор заміщує адміністратора баз даних",
+          "explanation": "Пробне відновлення за розділом 7 має виконати системний адміністратор у перші десять днів місяця. Якщо він заміщує відсутнього адміністратора баз даних, розділ 2 забороняє йому це робити. Заміна передбачена лише для відсутності системного адміністратора, а він у цьому випадку не відсутній. Тому жодна роль не відповідає за відновлення, і його строк може минути без виконавця.",
+          "quotes": [
+            "Системний адміністратор, який виконує обов’язки відсутнього адміністратора баз даних, не виконує пробного відновлення.",
+            "Системний адміністратор протягом перших десяти календарних днів кожного місяця відновлює базу даних з останньої щотижневої копії, яка пройшла перевірку."
+          ],
+          "kind": "A03"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-017-en-annual-leave",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run1/case-017-en-annual-leave/P03",
+    "ended": "done",
+    "cost_usd": 0.032873,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 2345,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2510
+    },
+    "compare": null,
+    "marker": "8db222988de1680a9de09bc872921408",
+    "sent_at": "2026-11-26T16:14:37+00:00",
+    "request_id": "msg_011ChRqW4WPzosVMQwiFcAA5",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 15.9,
+    "answer": {
+      "findings": [
+        {
+          "title": "Two different notice periods for requests of more than five leave days",
+          "explanation": "One rule requires a request for more than five leave days to be submitted at least 30 working days ahead. Another rule says a request submitted at least 20 working days ahead is in time. A request submitted 25 working days ahead is both late and in time, so the approver must refuse it and must also approve it.",
+          "quotes": [
+            "A request for more than five leave days is submitted at least 30 working days before the first day of leave.",
+            "A request for more than five leave days that is submitted at least 20 working days before the first day of leave is in time."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "No time limit for a request of exactly five leave days",
+          "explanation": "The time limits cover requests for fewer than five leave days and for more than five leave days. A request for exactly five leave days falls under neither rule. The approver cannot tell which limit applies, or whether any limit applies, when deciding whether to refuse it as late.",
+          "quotes": [
+            "A request for fewer than five leave days is submitted at least 10 working days before the first day of leave.",
+            "A request for more than five leave days is submitted at least 30 working days before the first day of leave."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "The Head of People can decide their own leave request",
+          "explanation": "The line manager decides each request, and the Head of People decides instead when the line manager is absent. If the Head of People submits a request while their own line manager is absent, the Head of People becomes the approver of their own request. No other stand-in is named for this case.",
+          "quotes": [
+            "When the line manager is absent, the Head of People decides the request instead.",
+            "The line manager of the employee decides each request."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Rounding rule is unclear: \"up\" or \"to the nearest\"",
+          "explanation": "The rule says the result is rounded up and also that it is rounded to the nearest half day. For a result of 12.6 days, rounding up gives 13, while rounding to the nearest half day gives 12.5. Two careful readers can record different entitlements.",
+          "quotes": [
+            "Only the final result is rounded up, to the nearest half day."
+          ],
+          "kind": "A02"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-018-uk-document-numbering",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run1/case-018-uk-document-numbering/P03",
+    "ended": "done",
+    "cost_usd": 0.038918,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 2737,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 3356
+    },
+    "compare": null,
+    "marker": "c147cdf5e8df1c4dfd30505569b8e4ee",
+    "sent_at": "2026-11-26T16:14:40+00:00",
+    "request_id": "msg_011ChRqWJ7SpwCXCwcS6LKrR",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 19.1,
+    "answer": {
+      "findings": [
+        {
+          "title": "Визначення «підписаного» документа суперечить вимозі про останній потрібний підпис",
+          "explanation": "Стандарт каже, що виконавець передає документ реєстраторові після останнього потрібного підпису, тобто підписів може бути кілька. Водночас документ вважається підписаним, коли його підписав виконавець, а виконавець — це лише той, хто подав документ на підпис. Реєстратор, який виконує одне правило, порушує інше: або номерує після підпису виконавця, або чекає на всі потрібні підписи.",
+          "quotes": [
+            "Документ вважається підписаним, коли його підписав виконавець.",
+            "Виконавець передає документ реєстраторові після останнього потрібного підпису, не пізніше наступного робочого дня."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Для актів немає коду виду, хоча вони входять у сферу застосування",
+          "explanation": "Акти названо внутрішніми документами, на які поширюється стандарт. Перелік кодів виду не містить коду для акта. Крім того, документи інших видів не нумерують, тож реєстратор не може сформувати повний номер акта і не знає, що з ним робити.",
+          "quotes": [
+            "Внутрішніми документами в цьому стандарті є накази, розпорядження, положення, інструкції, протоколи, службові записки та акти, які створено й підписано в Організації.",
+            "Службова записка має код «СЗ»."
+          ],
+          "kind": "A03"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-019-en-vehicles",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run1/case-019-en-vehicles/P03",
+    "ended": "done",
+    "cost_usd": 0.037988,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 2791,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2772
+    },
+    "compare": null,
+    "marker": "d3d9b92a0a9c3f707fc841e62ef1b67b",
+    "sent_at": "2026-11-26T16:14:45+00:00",
+    "request_id": "msg_011ChRqWbSzNP2N5K8n6C8qD",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 18.5,
+    "answer": {
+      "findings": [
+        {
+          "title": "Private trips are both forbidden and allowed",
+          "explanation": "Section 5 says private use is not permitted and that the Fleet Manager refuses every private request. The next sentence says the Fleet Manager may approve a private trip at a weekend. A reader who follows the first rule must refuse a weekend private request, and a reader who follows the second may approve it. Each breaks the other rule.",
+          "quotes": [
+            "Private use of a vehicle is not permitted, and the Fleet Manager refuses every request made for a private purpose.",
+            "The Fleet Manager may approve a private trip at a weekend, and the driver then pays for its fuel personally."
+          ],
+          "kind": "A01"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-020-uk-stocktake",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run1/case-020-uk-stocktake/P03",
+    "ended": "done",
+    "cost_usd": 0.041198,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 2957,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 3388
+    },
+    "compare": null,
+    "marker": "11d62cf1b4db2d16f61695aff30c2a0e",
+    "sent_at": "2026-11-26T16:14:46+00:00",
+    "request_id": "msg_011ChRqWiFGDRbp3Lmgqoz73",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 22.2,
+    "answer": {
+      "findings": [
+        {
+          "title": "Голова комісії затверджує власний звіт і сам вирішує щодо розбіжностей",
+          "explanation": "Коли директор відсутній, звіт затверджує голова комісії. Але саме він проводив перерахунки, склав перелік розбіжностей і сам склав звіт. Виходить, що він затверджує власну роботу і сам вирішує, чи списати нестачу, чи покласти її на комірника, а незалежної перевірки немає.",
+          "quotes": [
+            "Якщо директор відсутній, звіт затверджує і рішення щодо кожної розбіжності ухвалює голова комісії."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Не визначено, хто зберігає відомості підрахунку членів комісії",
+          "explanation": "Вимога зберігати відомості три роки сформульована безособово. Жоден розділ не доручає це якійсь ролі: головному бухгалтеру доручено зберігати лише затверджений звіт. Тому ніхто не відповідає за збереження відомостей.",
+          "quotes": [
+            "Відомості підрахунку членів комісії зберігаються три роки."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "case-021-en-lab-spill",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run1/case-021-en-lab-spill/P03",
+    "ended": "done",
+    "cost_usd": 0.024823,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 1487,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2722
+    },
+    "compare": null,
+    "marker": "74ed7726d7031deee296cf5074728171",
+    "sent_at": "2026-11-26T16:14:46+00:00",
+    "request_id": "msg_011ChRqWie5fNUK2mN5Eh9ki",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 10.3,
+    "answer": {
+      "findings": [
+        {
+          "title": "Two different size limits for a small liquid spill",
+          "explanation": "The definition of a small spill sets the limit for a liquid at 500 millilitres. A later sentence says that a spill of up to one litre of one low-hazard liquid is also small. A spill of 700 millilitres is large under the first rule and small under the second. This changes who may clean it, what equipment is worn, and whether the Spill Response Team is called.",
+          "quotes": [
+            "Its quantity is 500 millilitres or less for a liquid, or 500 grams or less for a solid.",
+            "A spill of one litre or less of one low-hazard liquid, with no person injured or contaminated by it, is a small spill."
+          ],
+          "kind": "A01"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-001-en-travel-expenses",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run2/case-001-en-travel-expenses/P03",
+    "ended": "done",
+    "cost_usd": 0.014509,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 1119,
+      "cache_read_input_tokens": 1711,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "19239baedd2e9d2c48b0207a53d7f238",
+    "sent_at": "2026-11-26T16:15:08+00:00",
+    "request_id": "msg_011ChRqYMQCoNwPeeH8ijpDh",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 8.7,
+    "answer": {
+      "findings": [
+        {
+          "title": "The director can decide on their own urgent trip",
+          "explanation": "The chair approves each trip of the director instead of the director. But the director decides on any urgent trip that is asked for late, and this rule has no exception for the director's own trips. A director who asks late for an urgent trip can approve their own trip. A reader cannot tell if the chair or the director decides.",
+          "quotes": [
+            "The chair of the board approves each trip of the director, instead of the director.",
+            "The director decides on an urgent trip that is asked for later."
+          ],
+          "kind": "A05"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-002-uk-procurement-committee",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run2/case-002-uk-procurement-committee/P03",
+    "ended": "done",
+    "cost_usd": 0.052953,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 4945,
+      "cache_read_input_tokens": 3446,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "8434a068fd379b16e5d44fb91e661062",
+    "sent_at": "2026-11-26T16:15:08+00:00",
+    "request_id": "msg_011ChRqYMTfUXB5YBRkRvygR",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 33.8,
+    "answer": {
+      "findings": [
+        {
+          "title": "Дві різні вимоги до кворуму",
+          "explanation": "Одне положення вимагає присутності щонайменше чотирьох членів. Інше вимагає трьох членів, серед яких має бути голова або заступник. Якщо присутні три члени, серед них голова, кворум за одним правилом є, а за іншим його немає. Читач не може визначити, чи правомочне засідання.",
+          "quotes": [
+            "Кворум є, якщо присутні щонайменше чотири члени Комітету.",
+            "Кворум є, якщо присутні щонайменше три члени Комітету, серед яких голова або заступник голови."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Термін «очікувана вартість» визначено двічі по-різному",
+          "explanation": "Спочатку це повна сума, яку Організація сплатить за договором. Пізніше це вартість лише за один рік дії договору. Для багаторічного договору виходять дві різні суми, тож заявка потрапляє в різні пороги (50 000 і 1 000 000) і до різних органів ухвалення рішення.",
+          "quotes": [
+            "Очікувана вартість — це повна сума з усіма податками, яку Організація планує сплатити за договором про закупівлю.",
+            "Очікувана вартість — це вартість закупівлі з усіма податками за один рік дії договору."
+          ],
+          "kind": "A04"
+        },
+        {
+          "title": "Директор погоджує власну заявку",
+          "explanation": "Ініціатором може бути директор. Якщо його заявка перевищує 1 000 000 гривень, рішення Комітету набирає чинності лише після затвердження директором, тобто ним самим. Те саме при відсутності кворуму: директор замість Комітету погоджує або відхиляє заявку, і ніхто не перевіряє його рішення щодо власної заявки.",
+          "quotes": [
+            "Ініціатор — це керівник структурного підрозділу або директор, який подає заявку на закупівлю.",
+            "а його рішення про погодження набирає чинності лише після затвердження директором",
+            "Директор протягом пʼяти робочих днів погоджує або відхиляє цю заявку замість Комітету незалежно від її очікуваної вартості."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Директор і фінансовий менеджер погоджують заявки одне одного",
+          "explanation": "Заявки до 50 000 гривень від будь-якого ініціатора, зокрема від директора, погоджує фінансовий менеджер. Заявки до 50 000 гривень від фінансового менеджера погоджує директор. Виходить коло: кожен вирішує питання іншого, і незалежної перевірки немає.",
+          "quotes": [
+            "Ініціатор подає заявку очікуваною вартістю менше 50 000 гривень фінансовому менеджерові",
+            "Якщо ініціатором заявки очікуваною вартістю менше 50 000 гривень є фінансовий менеджер, він у день подання передає її директорові"
+          ],
+          "kind": "A05"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-003-en-onboarding",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run2/case-003-en-onboarding/P03",
+    "ended": "done",
+    "cost_usd": 0.017585,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 1419,
+      "cache_read_input_tokens": 2469,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "1b0a9ce4c4454471c4c825d13170a10e",
+    "sent_at": "2026-11-26T16:15:08+00:00",
+    "request_id": "msg_011ChRqYMNxWFgVpMrzxaVkb",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 10.4,
+    "answer": {
+      "findings": [
+        {
+          "title": "The IT Technician has no stand-in",
+          "explanation": "The document names a stand-in for the line manager and for the HR Officer, but none for the IT Technician. The IT Technician has duties with time limits, such as preparing the equipment two working days before the first day and disabling the accounts at the end of the leaving day. If the IT Technician is absent, no rule says who does these steps.",
+          "quotes": [
+            "When the HR Officer is absent, the Head of HR performs the steps that this procedure assigns to the HR Officer.",
+            "The IT Technician prepares the equipment and creates the accounts no later than two working days before the first day.",
+            "The IT Technician disables the accounts at the end of the leaving day and deletes them 30 calendar days later."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "No role archives the account content",
+          "explanation": "The sentence is in the passive voice and requires the content of the accounts to be archived before deletion. No passage gives this action to a role. The IT Technician deletes the accounts, but nothing says who archives them, so the archive may not be made before the deletion.",
+          "quotes": [
+            "The content of the accounts is archived before the accounts are deleted."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-004-uk-window-timber-wall",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run2/case-004-uk-window-timber-wall/P03",
+    "ended": "done",
+    "cost_usd": 0.029532,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 2602,
+      "cache_read_input_tokens": 3544,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "011a4ab9547fc17e94fb7439328d8ab4",
+    "sent_at": "2026-11-26T16:15:08+00:00",
+    "request_id": "msg_011ChRqYMME8TKjA6DVqeNte",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 18.3,
+    "answer": {
+      "findings": [
+        {
+          "title": "Два різні допустимі діапазони монтажного зазору",
+          "explanation": "Розділ про монтажний зазор вимагає 15–25 мм з боків і зверху та 20–30 мм знизу. Під час першої перевірки той самий зазор з усіх чотирьох боків має бути 8–14 мм. Коробка, поставлена за першою вимогою, не може пройти другу, а значення 20–30 мм знизу взагалі не збігається з 8–14 мм. Виконати обидві вимоги неможливо.",
+          "quotes": [
+            "Монтажний зазор з кожного боку та зверху становить від 15 до 25 мм включно.",
+            "Монтажний зазор знизу становить від 20 до 30 мм включно.",
+            "Виміряний монтажний зазор з кожного з чотирьох боків має бути від 8 до 14 мм включно."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Повторні вимірювання прорізу суперечать виключенню виправленого прорізу",
+          "explanation": "Монтажник після виправлення прорізу повинен повторити всі вимірювання розділів «Підготовка прорізу» та «Монтажний зазор». Але ці вимоги не застосовують до прорізу, який уже виправляли. Тому незрозуміло, чи треба виконувати вимоги та вимірювання для виправленого прорізу. Також не сказано, що робити, якщо виправлений проріз усе ще не відповідає допускам.",
+          "quotes": [
+            "Монтажник виправляє проріз за цим рішенням і повторює всі вимірювання розділів «Підготовка прорізу» та «Монтажний зазор».",
+            "Ці вимоги не застосовують до прорізу, який уже виправляли за рішенням керівника дільниці."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Термін «друга перевірка» має два значення",
+          "explanation": "У розділі про перевірку рівня «друга перевірка» — це вимірювання монтажника після зрізання піни, результати якого він записує в акті. У розділі про акт «друга перевірка» — це перевірка бригадира на місці після отримання акта. Читач може сплутати, чия це перевірка і що саме вона охоплює.",
+          "quotes": [
+            "Виконати другу перевірку за розділом «Перевірка рівня та діагоналей».",
+            "Монтажник записує в акті результати першої та другої перевірок.",
+            "Бригадир протягом одного робочого дня після отримання акта виконує другу перевірку вікна на місці"
+          ],
+          "kind": "A04"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-005-en-spending-authority",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run2/case-005-en-spending-authority/P03",
+    "ended": "done",
+    "cost_usd": 0.029655,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 2625,
+      "cache_read_input_tokens": 2571,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "03eae2e0f5f41dfc4a9c727f26504797",
+    "sent_at": "2026-11-26T16:15:08+00:00",
+    "request_id": "msg_011ChRqYMQSm9rHo8HynGs62",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 19.0,
+    "answer": {
+      "findings": [
+        {
+          "title": "No approver for amounts between 2,000 and 2,500 euros",
+          "explanation": "The first band ends at 2,000 euros inclusive. The second band starts above 2,500 euros. A request for 2,200 euros, for example, is in no band, and no rule says who approves it. Section 4 depends on the bands, so it cannot help either.",
+          "quotes": [
+            "From 0 to 2,000 euros inclusive, the approver is the team lead of the requester's team.",
+            "Above 2,500 and up to 15,000 euros inclusive, the approver is the head of the requester's department."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Finance director can approve their own request when the chief executive is absent",
+          "explanation": "Section 5 makes the chief executive the approver of the finance director's requests up to 300,000 euros. Section 8 says that when the chief executive is absent, the finance director decides each request that the chief executive approves. A finance director's request for up to 300,000 euros then goes back to the finance director, who approves their own request. This also breaks the rule that no requester approves their own request.",
+          "quotes": [
+            "The chief executive approves a spending request by the finance director of up to 300,000 euros inclusive.",
+            "When the chief executive is absent, the finance director decides each spending request that the chief executive approves, instead of the board; when both are absent, the board decides."
+          ],
+          "kind": "A05"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-006-uk-accountant-job",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run2/case-006-uk-accountant-job/P03",
+    "ended": "done",
+    "cost_usd": 0.052667,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 4915,
+      "cache_read_input_tokens": 3590,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "6ea1a681750bf965f09f40f7f9b3fc9d",
+    "sent_at": "2026-11-26T16:15:08+00:00",
+    "request_id": "msg_011ChRqYMQweqJZirdJUpb4q",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 34.2,
+    "answer": {
+      "findings": [
+        {
+          "title": "Термін «звіт» вжито для двох різних документів",
+          "explanation": "Інструкція визначає «звіт» як щомісячний звіт про стан розрахунків, який подають головному бухгалтеру. У розділі про відповідальність «звіт» означає щоквартальний звіт директорові про виконання обов'язків. Виконавець може сплутати їх: подати не той документ, не тому адресатові і не в той строк.",
+          "quotes": [
+            "У цій інструкції звіт — це щомісячний звіт про стан розрахунків Організації, який складає бухгалтер.",
+            "Бухгалтер щокварталу подає директорові Організації звіт про виконання своїх обов'язків."
+          ],
+          "kind": "A04"
+        },
+        {
+          "title": "Право не вносити запис не має обов'язку повідомити чи пояснити",
+          "explanation": "Бухгалтер може не вносити запис, якщо сумнівається в достовірності документа. Це відступає від вимоги внести запис за два робочі дні. Жодне положення не вимагає від нього повідомити когось, записати причину чи завершити таку відмову. Для сумніву в достовірності немає ні запиту, ні повідомлення головному бухгалтеру, ні строку. Тому документ може лишатися невнесеним без нагляду.",
+          "quotes": [
+            "Бухгалтер має право не вносити запис за первинним документом, у достовірності якого він сумнівається."
+          ],
+          "kind": "A06"
+        },
+        {
+          "title": "Зберігання затверджених звітів не закріплено за жодною роллю",
+          "explanation": "Речення в безособовій формі вимагає зберігати затверджені звіти в архіві три роки. Інструкція не вказує, хто поміщає звіти в архів і відповідає за їх збереження. Бухгалтер, головний бухгалтер і директор можуть вважати, що це робить інший.",
+          "quotes": [
+            "Затверджені звіти зберігаються в електронному архіві фінансового відділу три роки."
+          ],
+          "kind": "A06"
+        },
+        {
+          "title": "Немає заміщення головного бухгалтера, який має строкові обов'язки",
+          "explanation": "Для бухгалтера передбачено заміщення на час відсутності. Головний бухгалтер має строкові обов'язки: затвердити або повернути звіт за три робочі дні, вирішити пропозицію за десять днів, передати питання директорові за один день. Якщо він відсутній, жодне правило не каже, хто це виконує, тож звіти й питання зависають.",
+          "quotes": [
+            "На час відсутності бухгалтера його обов'язки виконує працівник фінансового відділу, якого головний бухгалтер визначає письмовим розпорядженням не пізніше першого дня відсутності.",
+            "Головний бухгалтер протягом трьох робочих днів від дня подання затверджує звіт або повертає його бухгалтерові з письмовими зауваженнями."
+          ],
+          "kind": "A03"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-007-en-office-closing",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run2/case-007-en-office-closing/P03",
+    "ended": "done",
+    "cost_usd": 0.038587,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 3519,
+      "cache_read_input_tokens": 2494,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "27f06c4fd78311dade92d9b295ac8615",
+    "sent_at": "2026-11-26T16:15:08+00:00",
+    "request_id": "msg_011ChRqYMQw5rXzuFNDR7s5m",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 24.7,
+    "answer": {
+      "findings": [
+        {
+          "title": "The closing log is locked away before the closing person writes in it",
+          "explanation": "The steps must be done in the order written. The Keys step puts the key in the key safe and scrambles the code dial. The Closing log step comes next, but the log is kept in that same key safe. A reader who obeys the order cannot open the safe to write and sign the entry. A reader who writes the entry first breaks the order.",
+          "quotes": [
+            "puts the office key in the key safe beside the main door and scrambles the code dial",
+            "which is kept in the key safe",
+            "The closing person carries out the steps below in the order written."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "No rule for a doors step that cannot be completed",
+          "explanation": "The section on steps that cannot be completed leaves out the alarm step and the doors step. The alarm step has its own section. The doors step has none. If a lock fails, or the main door cannot be shut or locked, the closing person does not know whether to continue, who to tell, or what to write in the log.",
+          "quotes": [
+            "This section applies to each step, other than the alarm step and the doors step, that cannot be completed."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Unclear who closes when a person is allowed to stay past 19:00 on a working day",
+          "explanation": "On a working day the duty officer is the closing person. Another person may be allowed to stay past 19:00, and that person \"closes the office as on a weekend\". The document does not say which rule applies when the duty officer has left at 19:00 and the permitted person is still there. One reader would have the duty officer wait and close. Another would have the last person close.",
+          "quotes": [
+            "On a working day the closing person is the duty officer named for that day on the closing rota.",
+            "A person whom the Office Manager allows to stay past 19:00 on a working day closes the office as on a weekend."
+          ],
+          "kind": "A02"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-008-uk-complaints",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run2/case-008-uk-complaints/P03",
+    "ended": "done",
+    "cost_usd": 0.051772,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 4828,
+      "cache_read_input_tokens": 3341,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "a35d6700503e4ec47777f7257d959cd5",
+    "sent_at": "2026-11-26T16:15:08+00:00",
+    "request_id": "msg_011ChRqYMQhBYTzhew4aWTg3",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 35.0,
+    "answer": {
+      "findings": [
+        {
+          "title": "Суперечливі строки знищення та зберігання скарг",
+          "explanation": "Один пункт вимагає знищити скарги та висновки через два роки від дня реєстрації. Інший вимагає зберігати скаргу, висновок і копію відповіді три роки від того самого дня. Між двома і трьома роками оператор не може одночасно знищити документи й зберігати їх.",
+          "quotes": [
+            "Оператор знищує скарги та висновки через два роки від дня реєстрації скарги.",
+            "Оператор зберігає скаргу, висновок і копію відповіді три роки від дня реєстрації скарги."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Аналіз скарг не має виконавця",
+          "explanation": "Речення в безособовій формі вимагає щокварталу складати аналіз скарг для керівника Організації. Жоден пункт документа не визначає, яка роль його складає й подає. Тому ніхто не відповідає за виконання цієї вимоги.",
+          "quotes": [
+            "Щокварталу для керівника Організації складається аналіз скарг за видами та строками розгляду."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-009-en-gifts",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run2/case-009-en-gifts/P03",
+    "ended": "done",
+    "cost_usd": 0.020101,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 1669,
+      "cache_read_input_tokens": 2629,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "c08c8f4074fa83db382846b16870c0ec",
+    "sent_at": "2026-11-26T16:15:17+00:00",
+    "request_id": "msg_011ChRqYzLTUXXhavgddcDh5",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 11.8,
+    "answer": {
+      "findings": [
+        {
+          "title": "Two different refreshment limits for public officials",
+          "explanation": "Section 7.7 first allows refreshments worth 15 euros or less per public official. It then limits them to 10 euros per official. An employee who serves refreshments worth 12 euros obeys one sentence and breaks the other.",
+          "quotes": [
+            "The only exception is refreshments worth 15 euros or less for each public official, served at a working meeting on the Organisation's premises.",
+            "Refreshments for a public official are limited to 10 euros for each official."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "The Chief Executive and the Compliance Officer approve each other's acts",
+          "explanation": "The Chief Executive acts in place of the Compliance Officer for the Compliance Officer's own gifts and hospitality. The Compliance Officer approves exceptions and sets values for every employee, and Section 7.1 says the Chief Executive is an employee. So the Chief Executive's requests go to the Compliance Officer, and the Compliance Officer's requests go to the Chief Executive. No independent person decides either case.",
+          "quotes": [
+            "For a gift or hospitality that the Compliance Officer is offered, receives or gives, the Chief Executive acts in place of the Compliance Officer.",
+            "The Compliance Officer approves or refuses the request in writing within three working days."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "\"Gift\" is used for meals, travel and accommodation, which are hospitality",
+          "explanation": "Section 7.2 defines a meal, travel and accommodation as hospitality, and a gift as any other thing. Section 7.4 calls a meal, travel or accommodation a \"gift\". A reader cannot tell whether the gift limit of 50 euros or the hospitality limit of 120 euros applies to such an item.",
+          "quotes": [
+            "A gift in the form of a meal, travel or accommodation is declared with the name of the third party that paid for it."
+          ],
+          "kind": "A04"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-010-uk-forklift-safety",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run2/case-010-uk-forklift-safety/P03",
+    "ended": "done",
+    "cost_usd": 0.024724,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 2122,
+      "cache_read_input_tokens": 3459,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "9a3124ebaec2a8da2282940a97691b8e",
+    "sent_at": "2026-11-26T16:15:19+00:00",
+    "request_id": "msg_011ChRqZ7gxpKwFUq5krfT6k",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 14.1,
+    "answer": {
+      "findings": [
+        {
+          "title": "Два різні ліміти маси вантажу для висоти до 4 метрів",
+          "explanation": "Одне речення забороняє піднімати на висоту до 4 м вантаж понад 1200 кг. Інше дозволяє на ту саму висоту вантаж до 1500 кг. Водій із вантажем 1300 кг не може виконати обидва правила: за одним підіймати не можна, за другим можна.",
+          "quotes": [
+            "Водій не піднімає вантаж масою понад 1200 кілограмів на висоту до 4 метрів включно.",
+            "Водій може піднімати на висоту до 4 метрів включно вантаж масою до 1500 кілограмів."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Немає правила для висоти підйому від 4 до 5 метрів",
+          "explanation": "Ліміти маси задано для висоти до 4 метрів включно та для висоти понад 5 метрів. Висоту понад 4 і до 5 метрів включно жодне правило не охоплює. Водій не знає, яку масу вантажу можна піднімати на таку висоту.",
+          "quotes": [
+            "Маса вантажу, який водій піднімає на висоту понад 5 метрів, не перевищує 1000 кілограмів.",
+            "Водій може піднімати на висоту до 4 метрів включно вантаж масою до 1500 кілограмів."
+          ],
+          "kind": "A03"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-011-en-records-retention",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run2/case-011-en-records-retention/P03",
+    "ended": "done",
+    "cost_usd": 0.041028,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 3762,
+      "cache_read_input_tokens": 2600,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "c8f55ef8f2c1f1d61b26d406eed945af",
+    "sent_at": "2026-11-26T16:15:27+00:00",
+    "request_id": "msg_011ChRqZhJJVBom2yGQANPKp",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 26.4,
+    "answer": {
+      "findings": [
+        {
+          "title": "Policy requires destroying copies that it says it does not govern",
+          "explanation": "The definition says duplicate copies in the same form are not records and that the policy does not govern them. The destruction section orders the owner to erase or shred every copy of a destroyed record. A reader cannot both leave copies outside the policy and be required to destroy them.",
+          "quotes": [
+            "Drafts, personal notes and duplicate copies of a record in the same form are not records, and this policy does not govern them.",
+            "When the owner destroys a record, the owner also erases or shreds every copy of it."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "A refusal is treated as a legal hold, against the definition of a legal hold",
+          "explanation": "A legal hold is defined as a written instruction that the Legal Counsel places and lifts. The destruction section makes a refused record \"under a legal hold\" with no instruction and no Legal Counsel. This also creates a loop: the Records Manager must refuse any record under a legal hold, so a re-proposed record may be refused again, and it is unclear when this hold ends.",
+          "quotes": [
+            "A legal hold is a written instruction that suspends the destruction of named records.",
+            "A record whose proposal the Records Manager has refused is under a legal hold until the owner proposes it again."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "No destruction method for microfilm records",
+          "explanation": "The scope and the definition of a record include records on microfilm. The destruction rules only say how to destroy paper records (shred) and electronic records (erase). No rule says how the owner destroys a microfilm record, or a record held on microfilm together with another form.",
+          "quotes": [
+            "It applies to every record of the Organisation, on paper, on microfilm or in electronic form, and to every employee who holds one.",
+            "Within 15 calendar days after approval, the owner shreds a paper record and erases an electronic record so that it cannot be restored."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "No role is assigned to check retention periods against the law",
+          "explanation": "The policy requires the retention periods to be checked against the law every three years. The sentence names no role, and no other passage gives this check to anyone. Nobody is accountable for doing it.",
+          "quotes": [
+            "The retention periods are checked against the law once every three years."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-012-uk-working-hours",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run2/case-012-uk-working-hours/P03",
+    "ended": "done",
+    "cost_usd": 0.023971,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 2052,
+      "cache_read_input_tokens": 2929,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "8db5793a02a8994ab64aed5d72fc27c0",
+    "sent_at": "2026-11-26T16:15:27+00:00",
+    "request_id": "msg_011ChRqZkeiVZVkGqZ9tENWV",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 14.1,
+    "answer": {
+      "findings": [
+        {
+          "title": "Два різні часи закінчення робочого дня для працівників загального режиму",
+          "explanation": "Один пункт встановлює робочий день з 08:00 до 17:00, інший каже, що він закінчується о 16:30. Працівник не може виконати обидва пункти. Правило про 8 годин без обідньої перерви збігається лише з варіантом 17:00, тож незрозуміло, який час чинний.",
+          "quotes": [
+            "працюють з понеділка по п'ятницю з 08:00 до 17:00",
+            "робочий день працівника загального режиму закінчується о 16:30"
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Наказ встановлює обідню перерву змінним працівникам, хоча не змінює їхнього режиму",
+          "explanation": "Наказ заявляє, що не змінює режиму роботи змінних працівників. Водночас він визначає для змінних працівників виробничої лінії обідню перерву з 13:00 до 14:00. Якщо виконувати перше, перерву не можна вважати встановленою цим наказом, а якщо друге, то режим змінних працівників змінено.",
+          "quotes": [
+            "Цей наказ не змінює режиму роботи змінних працівників.",
+            "Змінні працівники виробничої лінії мають обідню перерву з 13:00 до 14:00."
+          ],
+          "kind": "A01"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-013-en-it-access",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run2/case-013-en-it-access/P03",
+    "ended": "done",
+    "cost_usd": 0.025854,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 2244,
+      "cache_read_input_tokens": 2658,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "c59201fd2150f54d97d21f2ff4e649e4",
+    "sent_at": "2026-11-26T16:15:29+00:00",
+    "request_id": "msg_011ChRqZru1S69fTATv994X8",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 16.9,
+    "answer": {
+      "findings": [
+        {
+          "title": "The Managing Director and the Chair of the Board approve each other's requests",
+          "explanation": "The Chair of the Board is the line manager for the Managing Director's requests, and the Managing Director is the line manager for the Chair's requests. Each therefore gives the first approval on the other's access, and no one outside this pair decides. The two roles approve each other's acts in a circle.",
+          "quotes": [
+            "For a request made by the Managing Director, the Chair of the Board acts as the line manager.",
+            "For a request made by the Chair of the Board, the Managing Director acts as the line manager."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "No role keeps the access request forms",
+          "explanation": "The document requires the forms to be kept for two years, but the sentence is in the passive voice and names no role. No other passage gives this duty to the Service Desk or to anyone else. The reader cannot tell who must keep the forms.",
+          "quotes": [
+            "Each access request form is kept for two years after the access is granted or the request is refused."
+          ],
+          "kind": "A06"
+        },
+        {
+          "title": "Devices and network services have no system owner",
+          "explanation": "The scope defines a system as any application, database, device or network service. Owners are appointed only for applications and databases. For a request or review involving a device or a network service, no system owner or alternate owner exists, so the second decision (section 4) and the periodic review (section 6) cannot be carried out.",
+          "quotes": [
+            "appoints one system owner and one alternate owner for every application and every database",
+            "A system is any application, database, device or network service that the Organisation operates or subscribes to."
+          ],
+          "kind": "A03"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-014-uk-legal-department",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run2/case-014-uk-legal-department/P03",
+    "ended": "done",
+    "cost_usd": 0.032716,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 2921,
+      "cache_read_input_tokens": 3475,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "0c1da2460353ce10547351a8bcfb5e39",
+    "sent_at": "2026-11-26T16:15:33+00:00",
+    "request_id": "msg_011ChRqa9tSy69G6ebc1kojc",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 21.6,
+    "answer": {
+      "findings": [
+        {
+          "title": "Начальник Відділу візує накази щодо самого себе",
+          "explanation": "Накази про призначення, звільнення, заохочення та стягнення щодо начальника Відділу прямо виключено з експертизи директора. Тому їх перевіряє Відділ, а візує їх начальник Відділу. Виходить, що начальник сам візує наказ про себе, і Положення не передбачає іншого перевіряльника для цього випадку.",
+          "quotes": [
+            "Правову експертизу проєктів наказів про призначення, звільнення, заохочення та дисциплінарне стягнення щодо працівників Відділу, крім начальника Відділу, замість Відділу проводить директор особисто.",
+            "Якщо проєкт відповідає законодавству, начальник Відділу візує його."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Ведення реєстру судових справ не закріплено за жодною роллю",
+          "explanation": "Положення вимагає вести реєстр і щотижня його оновлювати. Речення безособове, і ніде в документі не сказано, хто саме це робить: начальник, юрисконсульт чи хтось інший. Тому виконавця і відповідального за оновлення немає.",
+          "quotes": [
+            "Реєстр судових справ Організації ведеться в електронній формі й оновлюється щотижня."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-015-en-customer-letters",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run2/case-015-en-customer-letters/P03",
+    "ended": "done",
+    "cost_usd": 0.017384,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 1399,
+      "cache_read_input_tokens": 2461,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "fcbdaa75062b291a6dd534f26f103ca8",
+    "sent_at": "2026-11-26T16:15:33+00:00",
+    "request_id": "msg_011ChRqaB3Qkqd5CZDzYqArj",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 10.8,
+    "answer": {
+      "findings": [
+        {
+          "title": "Prospective customers are addressed under the guideline although they are not customers",
+          "explanation": "The guideline defines a customer as someone who holds a signed service agreement, and it excludes letters to anyone who is not a customer. The addressing section then sets a rule for a person who has not signed an agreement. The rule applies to letters that the scope says are outside the guideline, so the two passages contradict each other.",
+          "quotes": [
+            "A customer is a person or a company that holds a signed service agreement with the Organisation.",
+            "Letters to anyone who is not a customer are outside this guideline.",
+            "A customer who has asked for an offer and has not yet signed a service agreement is addressed in the same way."
+          ],
+          "kind": "A01"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-016-uk-db-backup",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run2/case-016-uk-db-backup/P03",
+    "ended": "done",
+    "cost_usd": 0.038255,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 3476,
+      "cache_read_input_tokens": 3372,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "bfaaeed31ba92757be4a5b028143386e",
+    "sent_at": "2026-11-26T16:15:41+00:00",
+    "request_id": "msg_011ChRqanqhdfdV3WSjfHE8m",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 23.9,
+    "answer": {
+      "findings": [
+        {
+          "title": "Дві різні тривалості зберігання щотижневої копії у віддаленому сховищі",
+          "explanation": "Одне речення каже, що щотижнева копія зберігається у віддаленому сховищі 12 місяців. Інше каже, що там вона зберігається шість місяців. Виконавець не може знати, коли копію у віддаленому сховищі можна вважати такою, що пройшла строк зберігання.",
+          "quotes": [
+            "Щотижнева копія зберігається на сервері резервних копій і у віддаленому сховищі 12 місяців від дня створення.",
+            "У віддаленому сховищі щотижнева копія зберігається шість місяців від дня створення."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Ніхто не видаляє копії з віддаленого сховища після строку зберігання",
+          "explanation": "Інструкція називає два місця зберігання щотижневої копії: сервер резервних копій і віддалене сховище. Правило про видалення після строку стосується лише сервера резервних копій. Для видалення з віддаленого сховища немає ні виконавця, ні строку.",
+          "quotes": [
+            "Адміністратор баз даних видаляє резервну копію з сервера резервних копій наступного робочого дня після закінчення строку її зберігання."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Незрозуміло, хто виконує пробне відновлення, коли системний адміністратор замінює адміністратора баз даних",
+          "explanation": "Розділ 7 покладає пробне відновлення на системного адміністратора. Розділ 2 каже, що він, виконуючи обов’язки відсутнього адміністратора баз даних, пробного відновлення не виконує. Якщо адміністратор баз даних відсутній у перші десять днів місяця, один читач проведе відновлення як власний обов’язок, а інший вважатиме, що його не можна проводити. Інструкція не каже, хто тоді його виконує.",
+          "quotes": [
+            "Системний адміністратор, який виконує обов’язки відсутнього адміністратора баз даних, не виконує пробного відновлення.",
+            "Системний адміністратор протягом перших десяти календарних днів кожного місяця відновлює базу даних з останньої щотижневої копії, яка пройшла перевірку."
+          ],
+          "kind": "A02"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-017-en-annual-leave",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run2/case-017-en-annual-leave/P03",
+    "ended": "done",
+    "cost_usd": 0.030779,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 2738,
+      "cache_read_input_tokens": 2510,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "8db222988de1680a9de09bc872921408",
+    "sent_at": "2026-11-26T16:15:42+00:00",
+    "request_id": "msg_011ChRqaqmKfZY1FiKbym411",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 18.7,
+    "answer": {
+      "findings": [
+        {
+          "title": "Two different deadlines for requests of more than five leave days",
+          "explanation": "One rule requires a request for more than five leave days to be submitted at least 30 working days ahead. Another rule says a request submitted at least 20 working days ahead is in time. A request made 25 working days ahead is late under the first rule and in time under the second. The approver must refuse late requests, so the outcome depends on which rule is read.",
+          "quotes": [
+            "A request for more than five leave days is submitted at least 30 working days before the first day of leave.",
+            "A request for more than five leave days that is submitted at least 20 working days before the first day of leave is in time."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "No time limit for a request of exactly five leave days",
+          "explanation": "The time limits cover requests for fewer than five leave days and for more than five leave days. A request for exactly five leave days falls under neither rule. The approver must refuse a request submitted later than 'the time limit that applies to it', and none applies here.",
+          "quotes": [
+            "A request for fewer than five leave days is submitted at least 10 working days before the first day of leave.",
+            "A request for more than five leave days is submitted at least 30 working days before the first day of leave."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Rounding rule can be read as rounding up or rounding to nearest",
+          "explanation": "The text says the result is 'rounded up, to the nearest half day'. One reader rounds up to the next half day, so 12.1 becomes 12.5. Another rounds to the nearest half day, so 12.1 becomes 12.0. The two readers record different entitlements.",
+          "quotes": [
+            "Only the final result is rounded up, to the nearest half day."
+          ],
+          "kind": "A02"
+        },
+        {
+          "title": "Head of People can decide their own leave request as stand-in",
+          "explanation": "The line manager decides each request, and the Head of People decides in place of an absent line manager. If the Head of People is an employee whose line manager is absent, the Head of People decides their own request. The document names no other approver for this case, so the approver approves their own act.",
+          "quotes": [
+            "The line manager of the employee decides each request.",
+            "When the line manager is absent, the Head of People decides the request instead."
+          ],
+          "kind": "A05"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-018-uk-document-numbering",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run2/case-018-uk-document-numbering/P03",
+    "ended": "done",
+    "cost_usd": 0.032594,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 2910,
+      "cache_read_input_tokens": 3356,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "c147cdf5e8df1c4dfd30505569b8e4ee",
+    "sent_at": "2026-11-26T16:15:43+00:00",
+    "request_id": "msg_011ChRqat4EYLhE69T6arLBb",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 20.8,
+    "answer": {
+      "findings": [
+        {
+          "title": "Акти належать до сфери застосування, але для них немає коду виду",
+          "explanation": "Розділ 1 називає акти внутрішніми документами, які підлягають нумерації та реєстрації. Розділ 2 визначає коди лише для наказів, розпоряджень, положень, інструкцій, протоколів і службових записок. Для акта реєстратор не може скласти номер, а документ інших видів за стандартом не нумерують, тож правило суперечить собі.",
+          "quotes": [
+            "Внутрішніми документами в цьому стандарті є накази, розпорядження, положення, інструкції, протоколи, службові записки та акти, які створено й підписано в Організації.",
+            "Код виду визначають так:"
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Визначення підписаного документа суперечить решті розділу 3",
+          "explanation": "Розділ 3 каже, що документ вважається підписаним, коли його підписав виконавець. Але виконавець лише подає документ на підпис, а реєстратору його передають після «останнього потрібного підпису» інших осіб. Реєстр також вимагає посади всіх, хто підписав. За визначенням реєстратор мав би присвоїти номер, щойно виконавець підписав, ще до підписів керівників.",
+          "quotes": [
+            "Документ вважається підписаним, коли його підписав виконавець.",
+            "Виконавець передає документ реєстраторові після останнього потрібного підпису, не пізніше наступного робочого дня."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Незрозуміло, чий реєстр і чия послідовність номерів діють, коли індекс беруть з іншого підрозділу",
+          "explanation": "Номер присвоює реєстратор підрозділу виконавця, а порядкові номери ведуть окремо для кожного підрозділу. Якщо документ підписали керівники кількох підрозділів, індекс беруть з підрозділу того, хто підписав першим. Не сказано, з чиєї послідовності брати порядковий номер і до чийого реєстру вносити запис: підрозділу виконавця чи підрозділу з індексом у номері. Двоє реєстраторів можуть діяти по-різному й видати однакові або пропущені номери.",
+          "quotes": [
+            "Якщо документ підписали керівники кількох підрозділів, у номері ставлять індекс підрозділу, керівник якого підписав документ першим.",
+            "Номер присвоює реєстратор підрозділу, у якому працює виконавець.",
+            "Порядкові номери ведуть окремо для кожного підрозділу і кожного виду документів у межах одного календарного року."
+          ],
+          "kind": "A02"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-019-en-vehicles",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run2/case-019-en-vehicles/P03",
+    "ended": "done",
+    "cost_usd": 0.023465,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 2004,
+      "cache_read_input_tokens": 2772,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "d3d9b92a0a9c3f707fc841e62ef1b67b",
+    "sent_at": "2026-11-26T16:15:43+00:00",
+    "request_id": "msg_011ChRqavoBq6aqeec1wZ38s",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 12.8,
+    "answer": {
+      "findings": [
+        {
+          "title": "Private trips are both forbidden and allowed",
+          "explanation": "Section 5 says private use is not permitted and that the Fleet Manager refuses every private request. The last sentence of the same section lets the Fleet Manager approve a private weekend trip. A reader who refuses every private request breaks the permission, and a reader who approves a weekend trip breaks the ban.",
+          "quotes": [
+            "Private use of a vehicle is not permitted, and the Fleet Manager refuses every request made for a private purpose.",
+            "The Fleet Manager may approve a private trip at a weekend, and the driver then pays for its fuel personally."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "No role is assigned to keep the defect record",
+          "explanation": "The document requires a record of each reported defect to be kept with the vehicle's documents. The sentence is passive, and no passage says who makes or keeps the record. The driver reports the defect and the Fleet Manager decides on use, but neither is told to write or keep the record, so nobody is accountable for it.",
+          "quotes": [
+            "A record of each reported defect is kept with the vehicle's documents until the defect is repaired."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-020-uk-stocktake",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run2/case-020-uk-stocktake/P03",
+    "ended": "done",
+    "cost_usd": 0.037427,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 3393,
+      "cache_read_input_tokens": 3388,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "11d62cf1b4db2d16f61695aff30c2a0e",
+    "sent_at": "2026-11-26T16:15:44+00:00",
+    "request_id": "msg_011ChRqayMiPsHb1cJGjbMS3",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 25.0,
+    "answer": {
+      "findings": [
+        {
+          "title": "Голова комісії затверджує власний звіт і рішення щодо розбіжностей",
+          "explanation": "Голова комісії сам складає звіт, веде підрахунок і вносить розбіжності до переліку. Коли директор відсутній, він же затверджує цей звіт і сам ухвалює рішення щодо кожної розбіжності (прийняти надлишок, списати чи відшкодувати нестачу). Так він схвалює власні дії, а незалежного затвердження немає.",
+          "quotes": [
+            "Якщо директор відсутній, звіт затверджує і рішення щодо кожної розбіжності ухвалює голова комісії."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Зберігання відомостей підрахунку не закріплене за жодною роллю",
+          "explanation": "Документ вимагає зберігати відомості підрахунку членів комісії три роки, але речення безособове. Не сказано, хто саме їх зберігає: члени комісії, голова, бухгалтерія чи комірник. Для затвердженого звіту виконавця названо (головний бухгалтер), для відомостей — ні.",
+          "quotes": [
+            "Відомості підрахунку членів комісії зберігаються три роки."
+          ],
+          "kind": "A06"
+        },
+        {
+          "title": "Немає правил для товарів у торговому залі на час підрахунку",
+          "explanation": "Порядок поширюється на товари і на складі, і в торговому залі. Заборона приймати й видавати товар та окрема зона для нових надходжень стосуються лише комірника та складу. Жодна роль не відповідає за припинення руху товарів у торговому залі, тому продаж під час підрахунку може змінювати кількість, а правил для цього випадку немає.",
+          "quotes": [
+            "Порядок поширюється на всі товари Організації — на складі та в торговому залі.",
+            "Комірник не приймає на облік і не видає товарів після останнього робочого дня листопада до отримання повідомлення голови комісії про завершення підрахунку."
+          ],
+          "kind": "A03"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "case-021-en-lab-spill",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run2/case-021-en-lab-spill/P03",
+    "ended": "done",
+    "cost_usd": 0.01899,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 1557,
+      "cache_read_input_tokens": 2722,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "74ed7726d7031deee296cf5074728171",
+    "sent_at": "2026-11-26T16:15:46+00:00",
+    "request_id": "msg_011ChRqb7DzGcwRUZHvwm6Sv",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 11.1,
+    "answer": {
+      "findings": [
+        {
+          "title": "Two different size limits for a small liquid spill",
+          "explanation": "The definition of a small spill sets a limit of 500 millilitres for a liquid. A later sentence says that one litre or less of one low-hazard liquid is also a small spill. A liquid spill of 700 millilitres is large under the first rule and small under the second. The reader cannot tell who cleans it, which equipment applies or which steps to follow.",
+          "quotes": [
+            "Its quantity is 500 millilitres or less for a liquid, or 500 grams or less for a solid.",
+            "A spill of one litre or less of one low-hazard liquid, with no person injured or contaminated by it, is a small spill."
+          ],
+          "kind": "A01"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-001-en-travel-expenses",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run3/case-001-en-travel-expenses/P03",
+    "ended": "done",
+    "cost_usd": 0.016089,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 1277,
+      "cache_read_input_tokens": 1711,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "19239baedd2e9d2c48b0207a53d7f238",
+    "sent_at": "2026-11-26T16:16:09+00:00",
+    "request_id": "msg_011ChRqcpePuDqPCatF9x5ta",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 11.0,
+    "answer": {
+      "findings": [],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-002-uk-procurement-committee",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run3/case-002-uk-procurement-committee/P03",
+    "ended": "done",
+    "cost_usd": 0.040433,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 3693,
+      "cache_read_input_tokens": 3446,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "8434a068fd379b16e5d44fb91e661062",
+    "sent_at": "2026-11-26T16:16:09+00:00",
+    "request_id": "msg_011ChRqcpXhpRiAnSajUWqaZ",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 25.1,
+    "answer": {
+      "findings": [
+        {
+          "title": "Два різні кворуми в Положенні",
+          "explanation": "Розділ про склад вимагає присутності щонайменше чотирьох членів. Розділ про засідання вважає достатніми трьох членів, серед яких голова або заступник голови. Для засідання, на якому присутні три члени, обидві вимоги не можуть бути правдивими одночасно, тому незрозуміло, чи є кворум.",
+          "quotes": [
+            "Кворум є, якщо присутні щонайменше чотири члени Комітету.",
+            "Кворум є, якщо присутні щонайменше три члени Комітету, серед яких голова або заступник голови."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Термін «очікувана вартість» визначено двічі по-різному",
+          "explanation": "Спочатку це повна сума за договором про закупівлю. Потім це вартість за один рік дії договору. Для багаторічного договору суми різні, тож заявка може опинитися по різні боки порогів 50 000 і 1 000 000 гривень, а отже в різних процедурах погодження.",
+          "quotes": [
+            "Очікувана вартість — це повна сума з усіма податками, яку Організація планує сплатити за договором про закупівлю.",
+            "Очікувана вартість — це вартість закупівлі з усіма податками за один рік дії договору."
+          ],
+          "kind": "A04"
+        },
+        {
+          "title": "Директор і фінансовий менеджер погоджують заявки один одного",
+          "explanation": "Заявку директора до 50 000 гривень подають фінансовому менеджерові, який її погоджує. Заявку фінансового менеджера до 50 000 гривень погоджує директор. Виходить коло: кожен з них вирішує долю заявок іншого.",
+          "quotes": [
+            "Ініціатор подає заявку очікуваною вартістю менше 50 000 гривень фінансовому менеджерові, а заявку очікуваною вартістю 50 000 гривень або більше — секретареві.",
+            "Якщо ініціатором заявки очікуваною вартістю менше 50 000 гривень є фінансовий менеджер, він у день подання передає її директорові, який погоджує або відхиляє її протягом пʼяти робочих днів."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Директор сам затверджує власну заявку",
+          "explanation": "Директор може бути ініціатором. Якщо його заявка понад 1 000 000 гривень, рішення Комітету набирає чинності лише після затвердження директором, тобто ним самим. Так само, якщо кворуму немає, директор замість Комітету сам вирішує свою заявку незалежно від вартості. Положення не передбачає іншої особи для таких випадків.",
+          "quotes": [
+            "а його рішення про погодження набирає чинності лише після затвердження директором",
+            "Директор протягом пʼяти робочих днів погоджує або відхиляє цю заявку замість Комітету незалежно від її очікуваної вартості."
+          ],
+          "kind": "A05"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-003-en-onboarding",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run3/case-003-en-onboarding/P03",
+    "ended": "done",
+    "cost_usd": 0.020475,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 1708,
+      "cache_read_input_tokens": 2469,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "1b0a9ce4c4454471c4c825d13170a10e",
+    "sent_at": "2026-11-26T16:16:09+00:00",
+    "request_id": "msg_011ChRqcpYCPpT9iGNibCYHr",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 12.2,
+    "answer": {
+      "findings": [
+        {
+          "title": "The IT Technician has no stand-in, but has duties with time limits",
+          "explanation": "The document names a stand-in for the line manager and for the HR Officer, but none for the IT Technician. The IT Technician must prepare the equipment and accounts before the first day and disable the accounts at the end of the leaving day. If the IT Technician is absent, no rule says who does these steps on time.",
+          "quotes": [
+            "When the HR Officer is absent, the Head of HR performs the steps that this procedure assigns to the HR Officer.",
+            "The IT Technician prepares the equipment and creates the accounts no later than two working days before the first day.",
+            "The IT Technician disables the accounts at the end of the leaving day and deletes them 30 calendar days later."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "No role is assigned to archive the account content",
+          "explanation": "The sentence is in the passive voice and names no role. The archiving must happen before the IT Technician deletes the accounts, but no passage says who archives, so it may not be done.",
+          "quotes": [
+            "The content of the accounts is archived before the accounts are deleted."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-004-uk-window-timber-wall",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run3/case-004-uk-window-timber-wall/P03",
+    "ended": "done",
+    "cost_usd": 0.030032,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 2652,
+      "cache_read_input_tokens": 3544,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "011a4ab9547fc17e94fb7439328d8ab4",
+    "sent_at": "2026-11-26T16:16:09+00:00",
+    "request_id": "msg_011ChRqcpaByTicMCyY593Qj",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 19.4,
+    "answer": {
+      "findings": [
+        {
+          "title": "Дві різні вимоги до величини монтажного зазору",
+          "explanation": "Розділ про монтажний зазор вимагає 15–25 мм з боків і зверху та 20–30 мм знизу. Перша перевірка вимагає для тих самих чотирьох боків 8–14 мм. Ці діапазони не перетинаються, тому монтажник не може виконати обидві вимоги одночасно. Крок «поставити коробку так, щоб зазор відповідав розділу» суперечить першій перевірці.",
+          "quotes": [
+            "Монтажний зазор з кожного боку та зверху становить від 15 до 25 мм включно.",
+            "Монтажний зазор знизу становить від 20 до 30 мм включно.",
+            "Виміряний монтажний зазор з кожного з чотирьох боків має бути від 8 до 14 мм включно."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Виправлений проріз одночасно перевіряють повторно і звільняють від вимог",
+          "explanation": "Монтажник після виправлення прорізу має повторити всі вимірювання розділів «Підготовка прорізу» та «Монтажний зазор». Останнє речення розділу каже, що ці вимоги не застосовують до прорізу, який уже виправляли. Якщо повторно виміряти виправлений проріз, його не вимагається привести у відповідність, а якщо вимог немає, вимірювання безглузді. Виконати обидва речення неможливо.",
+          "quotes": [
+            "Монтажник виправляє проріз за цим рішенням і повторює всі вимірювання розділів «Підготовка прорізу» та «Монтажний зазор».",
+            "Ці вимоги не застосовують до прорізу, який уже виправляли за рішенням керівника дільниці."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Термін «друга перевірка» означає дві різні перевірки",
+          "explanation": "У розділі про перевірку рівня та діагоналей «друга перевірка» — це вимірювання коробки монтажником після зрізання піни. В акті монтажу «другу перевірку» виконує бригадир: звіряє розміри з проєктом і акт з вікном. В акті монтажник записує результати «другої перевірки», і незрозуміло, чи це його вимірювання, чи перевірка бригадира. Читач може сприйняти не те значення.",
+          "quotes": [
+            "Виконати другу перевірку за розділом «Перевірка рівня та діагоналей».",
+            "Бригадир протягом одного робочого дня після отримання акта виконує другу перевірку вікна на місці: звіряє розміри вікна з проєктом, а акт — з тим, що побачив."
+          ],
+          "kind": "A04"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-005-en-spending-authority",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run3/case-005-en-spending-authority/P03",
+    "ended": "done",
+    "cost_usd": 0.024885,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 2148,
+      "cache_read_input_tokens": 2571,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "03eae2e0f5f41dfc4a9c727f26504797",
+    "sent_at": "2026-11-26T16:16:09+00:00",
+    "request_id": "msg_011ChRqcpXxNyUmGHnEzrVBM",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 15.9,
+    "answer": {
+      "findings": [
+        {
+          "title": "Amounts between 2,000 and 2,500 euros have no approver",
+          "explanation": "The first band stops at 2,000 euros inclusive and the second band starts above 2,500 euros. A request for an amount such as 2,200 euros is in scope but no rule names an approver for it. The reader cannot tell who decides it.",
+          "quotes": [
+            "From 0 to 2,000 euros inclusive, the approver is the team lead of the requester's team.",
+            "Above 2,500 and up to 15,000 euros inclusive, the approver is the head of the requester's department."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Finance director decides their own request when the chief executive is absent",
+          "explanation": "Section 5 makes the chief executive the approver of the finance director's requests up to 300,000 euros. Section 8 says that when the chief executive is absent, the finance director decides each request that the chief executive approves. So the finance director's own request goes to the finance director, who approves their own act. Nothing in section 8 excludes this case.",
+          "quotes": [
+            "The chief executive approves a spending request by the finance director of up to 300,000 euros inclusive.",
+            "When the chief executive is absent, the finance director decides each spending request that the chief executive approves, instead of the board; when both are absent, the board decides."
+          ],
+          "kind": "A05"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-006-uk-accountant-job",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run3/case-006-uk-accountant-job/P03",
+    "ended": "done",
+    "cost_usd": 0.045707,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 4219,
+      "cache_read_input_tokens": 3590,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "6ea1a681750bf965f09f40f7f9b3fc9d",
+    "sent_at": "2026-11-26T16:16:09+00:00",
+    "request_id": "msg_011ChRqcpZSXNRa4oChZ4vXg",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 29.9,
+    "answer": {
+      "findings": [
+        {
+          "title": "Слово «звіт» вжито для двох різних документів",
+          "explanation": "Інструкція визначає «звіт» як щомісячний звіт про стан розрахунків. Далі в розділі про відповідальність «звіт» означає щоквартальний звіт директорові про виконання обов'язків. Читач може сплутати їх: подати місячний звіт замість квартального або застосувати до квартального звіту строки й порядок затвердження місячного.",
+          "quotes": [
+            "У цій інструкції звіт — це щомісячний звіт про стан розрахунків Організації, який складає бухгалтер.",
+            "Бухгалтер щокварталу подає директорові Організації звіт про виконання своїх обов'язків."
+          ],
+          "kind": "A04"
+        },
+        {
+          "title": "Право не вносити запис не має обов'язку повідомити чи пояснити",
+          "explanation": "Бухгалтер має вносити запис за кожним документом протягом двох робочих днів. Право не вносити запис через сумнів у достовірності скасовує цей обов'язок. Жодне положення не вимагає від бухгалтера повідомити про сумнів, пояснити його, зафіксувати чи завершити це зволікання, тому ніхто не відповідає за використання цього права.",
+          "quotes": [
+            "Бухгалтер має право не вносити запис за первинним документом, у достовірності якого він сумнівається."
+          ],
+          "kind": "A06"
+        },
+        {
+          "title": "Зберігання затверджених звітів не закріплено за жодною роллю",
+          "explanation": "Речення в безособовій формі вимагає зберігати затверджені звіти три роки. Інструкція не вказує, яка роль вносить звіти до архіву й стежить за строком зберігання. Названо лише відділ, а не посаду.",
+          "quotes": [
+            "Затверджені звіти зберігаються в електронному архіві фінансового відділу три роки."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-007-en-office-closing",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run3/case-007-en-office-closing/P03",
+    "ended": "done",
+    "cost_usd": 0.036047,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 3265,
+      "cache_read_input_tokens": 2494,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "27f06c4fd78311dade92d9b295ac8615",
+    "sent_at": "2026-11-26T16:16:09+00:00",
+    "request_id": "msg_011ChRqcpZgfHhtgsoZV8odM",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 23.4,
+    "answer": {
+      "findings": [
+        {
+          "title": "No rule for a doors step that cannot be completed",
+          "explanation": "The general fault section excludes the alarm step and the doors step. The alarm section covers only the alarm step. If a main door lock does not work or the door cannot be closed, no rule tells the closing person what to do, how to record it or whom to tell.",
+          "quotes": [
+            "This section applies to each step, other than the alarm step and the doors step, that cannot be completed.",
+            "Doors: the closing person switches off the entrance hall light, leaves through the main door within 60 seconds of setting the alarm and locks both its locks."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Unclear who closes when someone is allowed to stay past 19:00 on a working day",
+          "explanation": "On a working day the closing person is the duty officer. A person allowed to stay past 19:00 'closes the office as on a weekend'. If the duty officer is present and another person stays, one reader will say the duty officer closes. Another will say the person who stays and leaves last is the closing person. The document does not say which rule applies.",
+          "quotes": [
+            "On a working day the closing person is the duty officer named for that day on the closing rota.",
+            "A person whom the Office Manager allows to stay past 19:00 on a working day closes the office as on a weekend."
+          ],
+          "kind": "A02"
+        },
+        {
+          "title": "Closing log is kept in the key safe, whose code is scrambled before the log is written",
+          "explanation": "The steps must be done in the order written. The keys step locks the key safe by scrambling the code dial. The closing log step comes after it and requires writing in a log that is kept in that key safe. The closing person cannot do the later step without undoing the earlier one, and the document does not say how.",
+          "quotes": [
+            "Keys: the closing person puts the office key in the key safe beside the main door and scrambles the code dial.",
+            "Closing log: the closing person writes the date, the time of closing and their own role in the closing log, which is kept in the key safe, and signs the entry."
+          ],
+          "kind": "A01"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-008-uk-complaints",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run3/case-008-uk-complaints/P03",
+    "ended": "done",
+    "cost_usd": 0.051992,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 4850,
+      "cache_read_input_tokens": 3341,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "a35d6700503e4ec47777f7257d959cd5",
+    "sent_at": "2026-11-26T16:16:09+00:00",
+    "request_id": "msg_011ChRqcpYhzeeJk5LX9jEuP",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 34.6,
+    "answer": {
+      "findings": [
+        {
+          "title": "Суперечливі строки знищення та зберігання скарг",
+          "explanation": "Один абзац велить знищувати скарги та висновки через два роки від реєстрації, а інший — зберігати скаргу, висновок і копію відповіді три роки. У проміжку між другим і третім роком оператор не може виконати обидва правила: або знищити документи, або зберігати їх.",
+          "quotes": [
+            "Оператор знищує скарги та висновки через два роки від дня реєстрації скарги.",
+            "Оператор зберігає скаргу, висновок і копію відповіді три роки від дня реєстрації скарги."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Аналіз скарг складається без відповідальної особи",
+          "explanation": "Речення в пасивному стані вимагає щоквартального аналізу скарг для керівника Організації, але не каже, яка посада його складає. Жодна інша частина документа не покладає цю дію на роль, тому ніхто не відповідає за аналіз.",
+          "quotes": [
+            "Щокварталу для керівника Організації складається аналіз скарг за видами та строками розгляду."
+          ],
+          "kind": "A06"
+        },
+        {
+          "title": "Незрозуміла дія винятку для скарг, що надійшли поштою",
+          "explanation": "Речення «Ці строки» стоїть в кінці розділу «Розслідування», тож незрозуміло, які саме строки воно скасовує: лише строки розслідування чи й строки розділу «Відповідь». Для листа немає ні строків для фахівця, ні вказівки, як за цих умов дотримати десятий робочий день, який діє для всіх скарг. Двоє уважних читачів дадуть різні дії.",
+          "quotes": [
+            "Ці строки не застосовують до скарги, що надійшла поштою."
+          ],
+          "kind": "A02"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-009-en-gifts",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run3/case-009-en-gifts/P03",
+    "ended": "done",
+    "cost_usd": 0.021031,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 1762,
+      "cache_read_input_tokens": 2629,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "c08c8f4074fa83db382846b16870c0ec",
+    "sent_at": "2026-11-26T16:16:20+00:00",
+    "request_id": "msg_011ChRqddavGuxC3tJnQacmF",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 12.7,
+    "answer": {
+      "findings": [
+        {
+          "title": "Two different limits for refreshments for public officials",
+          "explanation": "Section 7.7 first allows refreshments worth 15 euros or less for each public official. It then limits the same refreshments to 10 euros for each official. A host who serves refreshments worth 12 euros obeys one sentence and breaks the other.",
+          "quotes": [
+            "The only exception is refreshments worth 15 euros or less for each public official, served at a working meeting on the Organisation's premises.",
+            "Refreshments for a public official are limited to 10 euros for each official."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "A meal, travel or accommodation is called a gift, but the definitions make it hospitality",
+          "explanation": "Section 7.2 defines a meal, travel and accommodation as hospitality, and a gift as any other thing of value. Section 7.4 speaks of a \"gift\" in the form of a meal, travel or accommodation. A reader cannot tell whether the third-party name is required for hospitality, which is the case the definitions describe, or whether such an item is a gift with the gift limit.",
+          "quotes": [
+            "A gift in the form of a meal, travel or accommodation is declared with the name of the third party that paid for it.",
+            "Hospitality is a meal, a drink, entertainment, travel or accommodation that the recipient does not pay for."
+          ],
+          "kind": "A04"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-010-uk-forklift-safety",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run3/case-010-uk-forklift-safety/P03",
+    "ended": "done",
+    "cost_usd": 0.027674,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 2417,
+      "cache_read_input_tokens": 3459,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "9a3124ebaec2a8da2282940a97691b8e",
+    "sent_at": "2026-11-26T16:16:21+00:00",
+    "request_id": "msg_011ChRqdiiVLU1kRh3soz9is",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 16.4,
+    "answer": {
+      "findings": [
+        {
+          "title": "Дві різні межі маси для підйому на висоту до 4 метрів",
+          "explanation": "Одне речення забороняє піднімати вантаж понад 1200 кг на висоту до 4 м включно. Інше дозволяє піднімати на ту саму висоту вантаж до 1500 кг. Для вантажу масою від 1200 до 1500 кг водій не може виконати обидва правила: підняти його дозволено і заборонено.",
+          "quotes": [
+            "Водій не піднімає вантаж масою понад 1200 кілограмів на висоту до 4 метрів включно.",
+            "Водій може піднімати на висоту до 4 метрів включно вантаж масою до 1500 кілограмів."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Немає правила для підйому на висоту понад 4 і до 5 метрів",
+          "explanation": "Правила маси охоплюють висоту до 4 метрів включно та висоту понад 5 метрів. Інтервал понад 4 і до 5 метрів (включно з 5) жодне правило не покриває. Водій не знає, яка гранична маса діє для підйому на таку висоту.",
+          "quotes": [
+            "Маса вантажу, який водій піднімає на висоту понад 5 метрів, не перевищує 1000 кілограмів."
+          ],
+          "kind": "A03"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-011-en-records-retention",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run3/case-011-en-records-retention/P03",
+    "ended": "done",
+    "cost_usd": 0.035108,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 3170,
+      "cache_read_input_tokens": 2600,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "c8f55ef8f2c1f1d61b26d406eed945af",
+    "sent_at": "2026-11-26T16:16:25+00:00",
+    "request_id": "msg_011ChRqdzS3dvzmgkyMf2fxf",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 22.4,
+    "answer": {
+      "findings": [
+        {
+          "title": "Microfilm records have no destruction rule",
+          "explanation": "The policy covers records on microfilm, but the destruction rule only says how to shred paper and erase electronic records. An owner of a microfilm record has no instruction on how to destroy it. The method is also a required entry in the Destruction Log.",
+          "quotes": [
+            "It applies to every record of the Organisation, on paper, on microfilm or in electronic form, and to every employee who holds one.",
+            "Within 15 calendar days after approval, the owner shreds a paper record and erases an electronic record so that it cannot be restored."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Review of retention periods has no owner",
+          "explanation": "The passive sentence requires that retention periods are checked against the law every three years. No role is named to do this check or to record or act on the result.",
+          "quotes": [
+            "The retention periods are checked against the law once every three years."
+          ],
+          "kind": "A06"
+        },
+        {
+          "title": "Refused record is called a legal hold, which contradicts the definition of a legal hold",
+          "explanation": "A legal hold is defined as a written instruction placed and lifted by the Legal Counsel. The Destruction section says a refused record is automatically under a legal hold until the owner proposes it again, with no instruction from the Legal Counsel. A refusal can be based only on the retention period, yet it then creates a hold. The Legal Counsel does not place or lift such a hold, so the rules on lifting and notifying do not fit it.",
+          "quotes": [
+            "A legal hold is a written instruction that suspends the destruction of named records.",
+            "A record whose proposal the Records Manager has refused is under a legal hold until the owner proposes it again."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Duplicate copies are outside the policy but must be destroyed",
+          "explanation": "The definition says duplicate copies are not records and the policy does not govern them. The destruction rule nevertheless requires the owner to erase or shred every copy of a destroyed record. A reader cannot tell whether copies are governed by the policy and must be destroyed, or are outside it.",
+          "quotes": [
+            "Drafts, personal notes and duplicate copies of a record in the same form are not records, and this policy does not govern them.",
+            "When the owner destroys a record, the owner also erases or shreds every copy of it."
+          ],
+          "kind": "A01"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-012-uk-working-hours",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run3/case-012-uk-working-hours/P03",
+    "ended": "done",
+    "cost_usd": 0.025151,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 2170,
+      "cache_read_input_tokens": 2929,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "8db5793a02a8994ab64aed5d72fc27c0",
+    "sent_at": "2026-11-26T16:16:28+00:00",
+    "request_id": "msg_011ChRqeFdM27aB79rKdXtRt",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 14.3,
+    "answer": {
+      "findings": [
+        {
+          "title": "Суперечливий час закінчення роботи працівників загального режиму: 17:00 і 16:30",
+          "explanation": "Один розділ встановлює робочий день з 08:00 до 17:00, а інший каже, що він закінчується о 16:30. Обидва твердження не можуть бути правдивими. Вимога про 8 годин без обідньої перерви збігається лише з 17:00, тож працівник не може визначити, коли закінчувати роботу.",
+          "quotes": [
+            "працюють з понеділка по п'ятницю з 08:00 до 17:00",
+            "З 1 грудня 2026 року робочий день працівника загального режиму закінчується о 16:30.",
+            "Тривалість робочого дня працівника загального режиму без обідньої перерви становить 8 годин."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Наказ встановлює обідню перерву змінним працівникам, хоча не змінює їхнього режиму",
+          "explanation": "Розділ про виняток каже, що наказ не змінює режиму роботи змінних працівників. Водночас розділ про обідню перерву встановлює для змінних працівників виробничої лінії перерву з 13:00 до 14:00. Невідомо, чи ця перерва нова, чи чинний графік змін зберігається без змін.",
+          "quotes": [
+            "Змінні працівники виробничої лінії мають обідню перерву з 13:00 до 14:00.",
+            "Цей наказ не змінює режиму роботи змінних працівників."
+          ],
+          "kind": "A01"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-013-en-it-access",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run3/case-013-en-it-access/P03",
+    "ended": "done",
+    "cost_usd": 0.023464,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 2005,
+      "cache_read_input_tokens": 2658,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "c59201fd2150f54d97d21f2ff4e649e4",
+    "sent_at": "2026-11-26T16:16:32+00:00",
+    "request_id": "msg_011ChRqeYmUkWGhewH993azb",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 15.2,
+    "answer": {
+      "findings": [
+        {
+          "title": "Devices and network services have no system owner",
+          "explanation": "The scope covers every system, and a system includes devices and network services. Owners and alternate owners are appointed only for applications and databases. For a device or network service, nobody gives the second decision on a request, and nobody reviews access twice a year. Nobody receives the review lists either.",
+          "quotes": [
+            "A system is any application, database, device or network service that the Organisation operates or subscribes to.",
+            "appoints one system owner and one alternate owner for every application and every database"
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Managing Director and Chair of the Board approve each other's requests",
+          "explanation": "The Chair acts as line manager for the Managing Director's requests. The Managing Director acts as line manager for the Chair's requests. The two decide on each other's requests in a circle, and no independent person gives the first decision.",
+          "quotes": [
+            "For a request made by the Managing Director, the Chair of the Board acts as the line manager.",
+            "For a request made by the Chair of the Board, the Managing Director acts as the line manager."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "No role is responsible for keeping the request forms",
+          "explanation": "The document requires the forms to be kept for two years. The sentence is passive and no passage gives the task to a role. Nobody is accountable for storing the forms or for keeping them for the full period.",
+          "quotes": [
+            "Each access request form is kept for two years after the access is granted or the request is refused."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-014-uk-legal-department",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run3/case-014-uk-legal-department/P03",
+    "ended": "done",
+    "cost_usd": 0.026526,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 2302,
+      "cache_read_input_tokens": 3475,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "0c1da2460353ce10547351a8bcfb5e39",
+    "sent_at": "2026-11-26T16:16:33+00:00",
+    "request_id": "msg_011ChRqeZhXwBaiekXsqUbDf",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 17.5,
+    "answer": {
+      "findings": [
+        {
+          "title": "Начальник Відділу візує накази щодо самого себе",
+          "explanation": "Експертизу наказів про призначення, звільнення, заохочення й дисциплінарне стягнення щодо працівників Відділу бере на себе директор, але **начальника Відділу з цього винятку вилучено**. Тому наказ про самого начальника, наприклад про його стягнення, проходить загальний порядок, і візу ставить сам начальник Відділу. Він сам схвалює акт щодо себе, а Положення не називає, хто його замінює в такому випадку.",
+          "quotes": [
+            "Правову експертизу проєктів наказів про призначення, звільнення, заохочення та дисциплінарне стягнення щодо працівників Відділу, крім начальника Відділу, замість Відділу проводить директор особисто.",
+            "Якщо проєкт відповідає законодавству, начальник Відділу візує його."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Ведення реєстру судових справ не доручено жодній посаді",
+          "explanation": "Положення вимагає вести реєстр в електронній формі й оновлювати його щотижня, але речення безособове. Жоден інший розділ не каже, хто саме веде реєстр і хто його оновлює. Тому ніхто не відповідає за цю дію.",
+          "quotes": [
+            "Реєстр судових справ Організації ведеться в електронній формі й оновлюється щотижня."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-015-en-customer-letters",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run3/case-015-en-customer-letters/P03",
+    "ended": "done",
+    "cost_usd": 0.021574,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 1818,
+      "cache_read_input_tokens": 2461,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "fcbdaa75062b291a6dd534f26f103ca8",
+    "sent_at": "2026-11-26T16:16:34+00:00",
+    "request_id": "msg_011ChRqefoPkRViCCZYmnpsK",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 14.5,
+    "answer": {
+      "findings": [
+        {
+          "title": "The term \"customer\" is applied to someone who has no signed agreement",
+          "explanation": "The document defines a customer as a holder of a signed service agreement, and it puts letters to non-customers outside its scope. The addressing section then tells the author how to address a person who has asked for an offer and has not signed. A reader cannot tell whether such a person is a customer under this guideline, or whether the letter is out of scope and the other rules (check, signature, time limits) do not apply.",
+          "quotes": [
+            "A customer is a person or a company that holds a signed service agreement with the Organisation.",
+            "A customer who has asked for an offer and has not yet signed a service agreement is addressed in the same way."
+          ],
+          "kind": "A04"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-016-uk-db-backup",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run3/case-016-uk-db-backup/P03",
+    "ended": "done",
+    "cost_usd": 0.041875,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 3838,
+      "cache_read_input_tokens": 3372,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "bfaaeed31ba92757be4a5b028143386e",
+    "sent_at": "2026-11-26T16:16:38+00:00",
+    "request_id": "msg_011ChRqevvEgE36RLLC9RSgF",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 25.2,
+    "answer": {
+      "findings": [
+        {
+          "title": "Два різні строки зберігання щотижневої копії у віддаленому сховищі",
+          "explanation": "В одному місці щотижнева копія зберігається у віддаленому сховищі 12 місяців, в іншому — шість місяців. Обидва твердження не можуть бути правдивими. Виконавець не знає, коли копію у віддаленому сховищі можна видаляти.",
+          "quotes": [
+            "Щотижнева копія зберігається на сервері резервних копій і у віддаленому сховищі 12 місяців від дня створення.",
+            "У віддаленому сховищі щотижнева копія зберігається шість місяців від дня створення."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Ніхто не видаляє копії з віддаленого сховища після закінчення строку",
+          "explanation": "Щотижнева копія зберігається у двох місцях, але правило про видалення названо лише для сервера резервних копій. Для віддаленого сховища ніяка роль не має обов'язку видаляти копію після закінчення строку зберігання.",
+          "quotes": [
+            "Адміністратор баз даних видаляє резервну копію з сервера резервних копій наступного робочого дня після закінчення строку її зберігання."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Пробне відновлення не має виконавця, коли системний адміністратор заміщає адміністратора баз даних",
+          "explanation": "Пробне відновлення покладено на системного адміністратора. Але коли він заміщає відсутнього адміністратора баз даних, він пробного відновлення не виконує. Інструкція не називає, хто виконує щомісячне відновлення в цей час, а заміна на підставі наказу директора передбачена лише для відсутності системного адміністратора.",
+          "quotes": [
+            "Системний адміністратор, який виконує обов’язки відсутнього адміністратора баз даних, не виконує пробного відновлення.",
+            "Системний адміністратор протягом перших десяти календарних днів кожного місяця відновлює базу даних з останньої щотижневої копії, яка пройшла перевірку."
+          ],
+          "kind": "A03"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-017-en-annual-leave",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run3/case-017-en-annual-leave/P03",
+    "ended": "done",
+    "cost_usd": 0.026659,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 2326,
+      "cache_read_input_tokens": 2510,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "8db222988de1680a9de09bc872921408",
+    "sent_at": "2026-11-26T16:16:39+00:00",
+    "request_id": "msg_011ChRqf2LvEB21NjHVekH71",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 15.4,
+    "answer": {
+      "findings": [
+        {
+          "title": "Two different notice periods for requests of more than five leave days",
+          "explanation": "One rule requires at least 30 working days before the first day of leave. Another says a request submitted at least 20 working days before is in time. A request made 25 working days ahead is late under the first rule and in time under the second, so the approver cannot both refuse and approve it.",
+          "quotes": [
+            "A request for more than five leave days is submitted at least 30 working days before the first day of leave.",
+            "A request for more than five leave days that is submitted at least 20 working days before the first day of leave is in time."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "No notice rule for a request of exactly five leave days",
+          "explanation": "The notice rules cover fewer than five and more than five leave days. A request for exactly five leave days has no time limit. The approver cannot tell whether it is late, and so cannot tell whether to refuse it.",
+          "quotes": [
+            "A request for fewer than five leave days is submitted at least 10 working days before the first day of leave.",
+            "A request for more than five leave days is submitted at least 30 working days before the first day of leave."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Deemed approval conflicts with the duty to refuse late or excessive requests",
+          "explanation": "The approver must refuse a request that is late or exceeds the remaining entitlement. But a request with no decision after five working days counts as approved. A late or excessive request that is not decided is therefore approved, which the refusal rule forbids. The document does not say which rule wins.",
+          "quotes": [
+            "The approver refuses a request that is submitted later than the time limit that applies to it, or in which the leave days of a leave year exceed the remaining entitlement for that leave year, and states the reason in the leave register.",
+            "A request with no recorded decision after five working days counts as approved."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Head of People can decide their own leave request",
+          "explanation": "The Head of People decides requests in place of an absent line manager. If the Head of People's own line manager is absent, the Head of People decides their own request. The Head of People then approves their own act.",
+          "quotes": [
+            "When the line manager is absent, the Head of People decides the request instead."
+          ],
+          "kind": "A05"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-018-uk-document-numbering",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run3/case-018-uk-document-numbering/P03",
+    "ended": "done",
+    "cost_usd": 0.046804,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 4331,
+      "cache_read_input_tokens": 3356,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "c147cdf5e8df1c4dfd30505569b8e4ee",
+    "sent_at": "2026-11-26T16:16:43+00:00",
+    "request_id": "msg_011ChRqfJaUt3M8ed8e2udit",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 31.4,
+    "answer": {
+      "findings": [
+        {
+          "title": "Акти належать до сфери застосування, але для них немає коду виду",
+          "explanation": "Акти названо внутрішніми документами, які нумерують і реєструють за стандартом. Перелік кодів виду містить Н, Р, П, І, ПР і СЗ, а для акта коду немає. Реєстратор не може скласти номер акта за структурою з чотирьох частин. Рядок про інші види документів його теж не вирішує, бо акти до інших видів не належать.",
+          "quotes": [
+            "Внутрішніми документами в цьому стандарті є накази, розпорядження, положення, інструкції, протоколи, службові записки та акти, які створено й підписано в Організації.",
+            "Службова записка має код «СЗ»."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Визначення «підписаного» документа суперечить вимозі останнього потрібного підпису і визначенню виконавця",
+          "explanation": "Виконавець за визначенням лише подає документ на підпис, а не підписує його. Проте документ «вважається підписаним», коли його підписав виконавець. Це суперечить правилу, що документ передають реєстраторові після останнього потрібного підпису (підписувати можуть інші особи, зокрема кілька керівників). За одним реченням реєстратор може присвоїти номер документові без підписів керівників, за іншим — не може.",
+          "quotes": [
+            "Документ вважається підписаним, коли його підписав виконавець.",
+            "Виконавцем є працівник, який подав документ на підпис.",
+            "Виконавець передає документ реєстраторові після останнього потрібного підпису, не пізніше наступного робочого дня."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Незрозуміло, чий підрозділ визначає лічильник порядкових номерів, коли документ підписали керівники кількох підрозділів",
+          "explanation": "Номер присвоює реєстратор підрозділу виконавця і записує його в реєстр цього підрозділу. Індекс у номері, якщо документ підписали керівники кількох підрозділів, може бути індексом іншого підрозділу — того, чий керівник підписав першим. Порядкові номери ведуть «окремо для кожного підрозділу». Стандарт не каже, чи брати наступний номер із ряду підрозділу виконавця, чи з ряду підрозділу з індексу. У другому випадку ряд веде не той реєстратор, який присвоює номер, а в першому номер може збігтися з номером того підрозділу, чий індекс стоїть у ньому.",
+          "quotes": [
+            "Якщо документ підписали керівники кількох підрозділів, у номері ставлять індекс підрозділу, керівник якого підписав документ першим.",
+            "Порядкові номери ведуть окремо для кожного підрозділу і кожного виду документів у межах одного календарного року.",
+            "Номер присвоює реєстратор підрозділу, у якому працює виконавець."
+          ],
+          "kind": "A02"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-019-en-vehicles",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run3/case-019-en-vehicles/P03",
+    "ended": "done",
+    "cost_usd": 0.035485,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 3206,
+      "cache_read_input_tokens": 2772,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "d3d9b92a0a9c3f707fc841e62ef1b67b",
+    "sent_at": "2026-11-26T16:16:44+00:00",
+    "request_id": "msg_011ChRqfNFymUWX3RW79N6CC",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 20.6,
+    "answer": {
+      "findings": [
+        {
+          "title": "Private trips are both banned and allowed",
+          "explanation": "Section 5 says private use is not permitted and that the Fleet Manager refuses **every** private request. The next sentence lets the Fleet Manager approve a private weekend trip. A reader cannot obey both: for a private weekend request, one passage requires refusal and the other permits approval.",
+          "quotes": [
+            "Private use of a vehicle is not permitted, and the Fleet Manager refuses every request made for a private purpose.",
+            "The Fleet Manager may approve a private trip at a weekend, and the driver then pays for its fuel personally."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Operations Director can approve their own booking when standing in",
+          "explanation": "The Fleet Manager approves each booking request. When the Fleet Manager is absent, the Operations Director does the Fleet Manager's duties. If the Operations Director requests a vehicle during that absence, they approve their own request. The special rule for the Fleet Manager's own use does not cover this case.",
+          "quotes": [
+            "When the Fleet Manager is absent, the Operations Director performs the Fleet Manager's duties.",
+            "The Fleet Manager approves or refuses each request before the requested start time."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "No role keeps the record of reported defects",
+          "explanation": "The policy requires a record of each reported defect to be kept with the vehicle's documents until repair. The sentence is passive and names no role. The Fleet Manager's listed records are only the booking register, the list of authorised employees and the mileage log, so nobody is made responsible for this record.",
+          "quotes": [
+            "A record of each reported defect is kept with the vehicle's documents until the defect is repaired."
+          ],
+          "kind": "A06"
+        },
+        {
+          "title": "No stand-in for the Finance Officer's time-limited duty",
+          "explanation": "The Finance Officer must reimburse within ten working days. The policy gives stand-ins to the Fleet Manager and, for accident reports, to the driver, but none to the Finance Officer. If the Finance Officer is absent, no rule says who reimburses or how the deadline is kept.",
+          "quotes": [
+            "who reimburses only the amounts supported by a receipt, within ten working days of receiving it"
+          ],
+          "kind": "A03"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-020-uk-stocktake",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run3/case-020-uk-stocktake/P03",
+    "ended": "done",
+    "cost_usd": 0.033267,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 2977,
+      "cache_read_input_tokens": 3388,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "11d62cf1b4db2d16f61695aff30c2a0e",
+    "sent_at": "2026-11-26T16:16:47+00:00",
+    "request_id": "msg_011ChRqfe1mx7Shq7CtmxVoB",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 21.4,
+    "answer": {
+      "findings": [
+        {
+          "title": "Голова комісії сам затверджує звіт і рішення щодо розбіжностей",
+          "explanation": "Коли директор відсутній, голова комісії затверджує звіт, який сам склав і підписав. Він також ухвалює рішення щодо розбіжностей, які сам виявив і перерахував. Так голова схвалює власні дії, і незалежного затвердження немає. Це стосується і рішення про відшкодування нестачі коштом комірника.",
+          "quotes": [
+            "Якщо директор відсутній, звіт затверджує і рішення щодо кожної розбіжності ухвалює голова комісії.",
+            "Звіт підписують голова та обидва члени комісії."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Зберігання відомостей підрахунку не закріплене за роллю",
+          "explanation": "Документ вимагає зберігати відомості підрахунку три роки, але речення безособове. Жодна роль не названа відповідальною. Для затвердженого звіту виконавця названо (головний бухгалтер), а для відомостей ні. Тому читач не знає, хто їх зберігає.",
+          "quotes": [
+            "Відомості підрахунку членів комісії зберігаються три роки."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "case-021-en-lab-spill",
+    "call": "evals/P03-read-document/results/2026-11-26-sonnet-high-a8966a518567-all/calls/run3/case-021-en-lab-spill/P03",
+    "ended": "done",
+    "cost_usd": 0.01829,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 1487,
+      "cache_read_input_tokens": 2722,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "74ed7726d7031deee296cf5074728171",
+    "sent_at": "2026-11-26T16:16:48+00:00",
+    "request_id": "msg_011ChRqffCDYVxEBxPmLNtri",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 10.3,
+    "answer": {
+      "findings": [
+        {
+          "title": "Two different size limits for a small liquid spill",
+          "explanation": "The definition of a small spill sets the liquid limit at 500 millilitres. A later sentence says a low-hazard liquid spill of up to one litre is also a small spill. A spill of 700 millilitres is large under the first rule and small under the second. The reader then does not know whether the Spill Response Team or a trained worker must clean it.",
+          "quotes": [
+            "Its quantity is 500 millilitres or less for a liquid, or 500 grams or less for a solid.",
+            "A spill of one litre or less of one low-hazard liquid, with no person injured or contaminated by it, is a small spill."
+          ],
+          "kind": "A01"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  }
+]

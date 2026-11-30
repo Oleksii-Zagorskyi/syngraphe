@@ -1,0 +1,200 @@
+{
+  "prompt": "prompts/P03-read-document/prompt-05.md",
+  "prompt_version": "a8966a518567d6d5cb78b7a9605659a9d141260247deb6f1370346e4810ba240",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "date": "2026-11-26",
+  "cases": [
+    "case-001-en-travel-expenses",
+    "case-002-uk-procurement-committee",
+    "case-003-en-onboarding",
+    "case-004-uk-window-timber-wall",
+    "case-005-en-spending-authority",
+    "case-006-uk-accountant-job",
+    "case-007-en-office-closing",
+    "case-008-uk-complaints",
+    "case-009-en-gifts",
+    "case-010-uk-forklift-safety",
+    "case-011-en-records-retention",
+    "case-012-uk-working-hours",
+    "case-013-en-it-access",
+    "case-014-uk-legal-department",
+    "case-015-en-customer-letters",
+    "case-016-uk-db-backup",
+    "case-017-en-annual-leave",
+    "case-018-uk-document-numbering",
+    "case-019-en-vehicles",
+    "case-020-uk-stocktake",
+    "case-021-en-lab-spill"
+  ],
+  "set": "development",
+  "scored_as": "one report per case (ADR-0026)",
+  "key_commit": "0bdd771 2026-11-26",
+  "runs": [
+    {
+      "run": 1,
+      "planted": 59,
+      "planted_by_kind": {
+        "A01": 11,
+        "A02": 9,
+        "A03": 11,
+        "A04": 8,
+        "A05": 11,
+        "A06": 9
+      },
+      "found_by_kind": {
+        "A01": 11,
+        "A02": 4,
+        "A03": 7,
+        "A04": 7,
+        "A05": 8,
+        "A06": 7
+      },
+      "counts": {
+        "findings": 45,
+        "withheld": 0,
+        "suggestion": 0,
+        "items": 45,
+        "match": 44,
+        "kind_ok": 41,
+        "misattributed": 3,
+        "duplicate": 0,
+        "accepted": 0,
+        "trap": 0,
+        "residue": 0,
+        "nothing": 1
+      },
+      "recall": 0.746,
+      "recall_by_kind": {
+        "A01": 1.0,
+        "A02": 0.44,
+        "A03": 0.64,
+        "A04": 0.88,
+        "A05": 0.73,
+        "A06": 0.78
+      },
+      "precision_low": 0.978,
+      "precision_high": 1.0,
+      "ruled": {
+        "real": 0,
+        "wrong": 0,
+        "unruled": 1
+      },
+      "labelled_right": 0.932,
+      "wrong_low": 0,
+      "wrong_high": 1,
+      "budget": 4.2,
+      "cost_usd": 0.7819
+    },
+    {
+      "run": 2,
+      "planted": 59,
+      "planted_by_kind": {
+        "A01": 11,
+        "A02": 9,
+        "A03": 11,
+        "A04": 8,
+        "A05": 11,
+        "A06": 9
+      },
+      "found_by_kind": {
+        "A01": 11,
+        "A02": 6,
+        "A03": 11,
+        "A04": 7,
+        "A05": 8,
+        "A06": 9
+      },
+      "counts": {
+        "findings": 54,
+        "withheld": 0,
+        "suggestion": 0,
+        "items": 54,
+        "match": 52,
+        "kind_ok": 49,
+        "misattributed": 3,
+        "duplicate": 1,
+        "accepted": 0,
+        "trap": 0,
+        "residue": 0,
+        "nothing": 1
+      },
+      "recall": 0.881,
+      "recall_by_kind": {
+        "A01": 1.0,
+        "A02": 0.67,
+        "A03": 1.0,
+        "A04": 0.88,
+        "A05": 0.73,
+        "A06": 1.0
+      },
+      "precision_low": 0.981,
+      "precision_high": 1.0,
+      "ruled": {
+        "real": 0,
+        "wrong": 0,
+        "unruled": 1
+      },
+      "labelled_right": 0.942,
+      "wrong_low": 0,
+      "wrong_high": 1,
+      "budget": 4.2,
+      "cost_usd": 0.6545
+    },
+    {
+      "run": 3,
+      "planted": 59,
+      "planted_by_kind": {
+        "A01": 11,
+        "A02": 9,
+        "A03": 11,
+        "A04": 8,
+        "A05": 11,
+        "A06": 9
+      },
+      "found_by_kind": {
+        "A01": 11,
+        "A02": 6,
+        "A03": 10,
+        "A04": 7,
+        "A05": 8,
+        "A06": 9
+      },
+      "counts": {
+        "findings": 53,
+        "withheld": 0,
+        "suggestion": 0,
+        "items": 53,
+        "match": 51,
+        "kind_ok": 48,
+        "misattributed": 3,
+        "duplicate": 1,
+        "accepted": 0,
+        "trap": 0,
+        "residue": 1,
+        "nothing": 0
+      },
+      "recall": 0.864,
+      "recall_by_kind": {
+        "A01": 1.0,
+        "A02": 0.67,
+        "A03": 0.91,
+        "A04": 0.88,
+        "A05": 0.73,
+        "A06": 1.0
+      },
+      "precision_low": 0.981,
+      "precision_high": 1.0,
+      "ruled": {
+        "real": 0,
+        "wrong": 0,
+        "unruled": 1
+      },
+      "labelled_right": 0.941,
+      "wrong_low": 0,
+      "wrong_high": 1,
+      "budget": 4.2,
+      "cost_usd": 0.6486
+    }
+  ]
+}
