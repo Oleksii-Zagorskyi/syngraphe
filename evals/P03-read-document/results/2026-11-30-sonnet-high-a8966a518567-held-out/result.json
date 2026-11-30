@@ -30,7 +30,7 @@
   ],
   "set": "held-out",
   "scored_as": "one report per case (ADR-0026)",
-  "key_commit": "96f2933 2026-11-26",
+  "key_commit": "dbf828d 2026-11-30",
   "runs": [
     {
       "run": 1,
@@ -115,9 +115,9 @@
         "kind_ok": 54,
         "misattributed": 1,
         "duplicate": 2,
-        "accepted": 0,
+        "accepted": 1,
         "trap": 0,
-        "residue": 4,
+        "residue": 3,
         "nothing": 1
       },
       "recall": 0.873,
@@ -132,7 +132,7 @@
       "precision_low": 0.918,
       "precision_high": 0.918,
       "ruled": {
-        "real": 1,
+        "real": 0,
         "wrong": 4,
         "unruled": 0
       },

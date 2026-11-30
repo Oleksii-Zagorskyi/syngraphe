@@ -29,7 +29,7 @@
   ],
   "set": "development",
   "scored_as": "one report per case (ADR-0026)",
-  "key_commit": "0bdd771 2026-11-26",
+  "key_commit": "dbf828d 2026-11-30",
   "runs": [
     {
       "run": 1,
@@ -59,10 +59,10 @@
         "kind_ok": 41,
         "misattributed": 3,
         "duplicate": 0,
-        "accepted": 0,
+        "accepted": 1,
         "trap": 0,
         "residue": 0,
-        "nothing": 1
+        "nothing": 0
       },
       "recall": 0.746,
       "recall_by_kind": {
@@ -76,7 +76,7 @@
       "precision_low": 1.0,
       "precision_high": 1.0,
       "ruled": {
-        "real": 1,
+        "real": 0,
         "wrong": 0,
         "unruled": 0
       },
@@ -114,10 +114,10 @@
         "kind_ok": 49,
         "misattributed": 3,
         "duplicate": 1,
-        "accepted": 0,
+        "accepted": 1,
         "trap": 0,
         "residue": 0,
-        "nothing": 1
+        "nothing": 0
       },
       "recall": 0.881,
       "recall_by_kind": {
@@ -131,7 +131,7 @@
       "precision_low": 1.0,
       "precision_high": 1.0,
       "ruled": {
-        "real": 1,
+        "real": 0,
         "wrong": 0,
         "unruled": 0
       },

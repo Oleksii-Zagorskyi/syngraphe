@@ -29,7 +29,7 @@
   ],
   "set": "development",
   "scored_as": "one report per case (ADR-0026)",
-  "key_commit": "0bdd771 2026-11-26",
+  "key_commit": "dbf828d 2026-11-30",
   "runs": [
     {
       "run": 1,

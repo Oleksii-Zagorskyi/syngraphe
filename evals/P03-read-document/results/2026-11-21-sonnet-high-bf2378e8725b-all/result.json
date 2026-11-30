@@ -29,7 +29,7 @@
   ],
   "set": "development",
   "scored_as": "one report per case (ADR-0026)",
-  "key_commit": "a3291e0 2026-11-21 with uncommitted changes",
+  "key_commit": "dbf828d 2026-11-30",
   "runs": [
     {
       "run": 1,
@@ -59,6 +59,7 @@
         "kind_ok": 41,
         "misattributed": 5,
         "duplicate": 1,
+        "accepted": 0,
         "trap": 0,
         "residue": 1,
         "nothing": 2
@@ -113,6 +114,7 @@
         "kind_ok": 41,
         "misattributed": 5,
         "duplicate": 1,
+        "accepted": 0,
         "trap": 1,
         "residue": 0,
         "nothing": 0
@@ -167,6 +169,7 @@
         "kind_ok": 44,
         "misattributed": 3,
         "duplicate": 1,
+        "accepted": 0,
         "trap": 0,
         "residue": 0,
         "nothing": 1

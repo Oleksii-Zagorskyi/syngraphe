@@ -1,12 +1,12 @@
 # prompts/P03-read-document/prompt-02.md — 2026-11-21
 
-Prompt version `3d075ce8ff7d15d166201e6c71f378b5345c47ce37b2b36f76024ad5124e6c0e` · claude-sonnet-5-5 at effort `high` · 3 cases × 3 runs · the development set, scored as one report per case, against the key at commit a3291e0 2026-11-21 with uncommitted changes
+Prompt version `3d075ce8ff7d15d166201e6c71f378b5345c47ce37b2b36f76024ad5124e6c0e` · claude-sonnet-5-5 at effort `high` · 3 cases × 3 runs · the development set, scored as one report per case, against the key at commit dbf828d 2026-11-30
 
-| Run | Recall | Precision | Wrong / budget | Trap | Withheld | Unruled | Labelled right | Cost |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 0.778 (7/9) | 1.0–1.0 | 0–0 / 0.6 | 0 | 0 | 0 | 0.857 | $0.1016 |
-| 2 | 0.889 (8/9) | 0.667–1.0 | 0–4 / 0.6 | 0 | 0 | 4 | 0.875 | $0.0936 |
-| 3 | 0.778 (7/9) | 0.875–1.0 | 0–1 / 0.6 | 0 | 0 | 1 | 0.857 | $0.0763 |
+| Run | Recall | Precision | Wrong / budget | Accepted | Trap | Withheld | Unruled | Labelled right | Cost |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 0.778 (7/9) | 1.0–1.0 | 0–0 / 0.6 | 0 | 0 | 0 | 0 | 0.857 | $0.1016 |
+| 2 | 0.889 (8/9) | 0.667–1.0 | 0–4 / 0.6 | 0 | 0 | 0 | 4 | 0.875 | $0.0936 |
+| 3 | 0.778 (7/9) | 0.875–1.0 | 0–1 / 0.6 | 0 | 0 | 0 | 1 | 0.857 | $0.0763 |
 
 Recall by heuristic, reported beside the total and not a gate:
 

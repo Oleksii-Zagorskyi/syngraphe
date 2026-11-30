@@ -30,7 +30,7 @@
   ],
   "set": "held-out",
   "scored_as": "one report per case (ADR-0026)",
-  "key_commit": "67f899a 2026-11-21 with uncommitted changes",
+  "key_commit": "dbf828d 2026-11-30",
   "runs": [
     {
       "run": 1,
