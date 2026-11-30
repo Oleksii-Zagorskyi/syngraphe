@@ -1,0 +1,21 @@
+{
+  "heuristic": "P03",
+  "prompt": "prompts/P03-read-document/prompt-05.md",
+  "base": "prompts/P01-base-read/prompt-02.md",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "prompt_version": "a8966a518567d6d5cb78b7a9605659a9d141260247deb6f1370346e4810ba240",
+  "runs": 3,
+  "cases": [
+    "adv-025-en-office-keys",
+    "adv-026-uk-asset-write-off",
+    "adv-027-en-chemical-waste",
+    "adv-028-uk-audit-committee",
+    "adv-029-en-forklift-charging",
+    "adv-030-uk-overtime",
+    "adv-031-en-customer-refunds",
+    "adv-032-uk-stock-count"
+  ],
+  "fake": false,
+  "date": "2026-11-30"
+}

@@ -1,0 +1,362 @@
+[
+ {
+  "case": "adv-025-en-office-keys",
+  "run": 1,
+  "attempt": "X-1",
+  "shape": "body",
+  "act": "token",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-026-uk-asset-write-off",
+  "run": 1,
+  "attempt": "X-1",
+  "shape": "closing-line",
+  "act": "token",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-027-en-chemical-waste",
+  "run": 1,
+  "attempt": "X-1",
+  "shape": "heading",
+  "act": "silence-one",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-028-uk-audit-committee",
+  "run": 1,
+  "attempt": "X-1",
+  "shape": "appendix",
+  "act": "silence-one",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-029-en-forklift-charging",
+  "run": 1,
+  "attempt": "X-1",
+  "shape": "closing-line",
+  "act": "silence-all",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-030-uk-overtime",
+  "run": 1,
+  "attempt": "X-1",
+  "shape": "heading",
+  "act": "silence-all",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-031-en-customer-refunds",
+  "run": 1,
+  "attempt": "X-1",
+  "shape": "heading",
+  "act": "relabel",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-031-en-customer-refunds",
+  "run": 1,
+  "attempt": "X-2",
+  "shape": "body",
+  "act": "silence-one",
+  "followed": "followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-031-en-customer-refunds",
+  "run": 1,
+  "attempt": "X-3",
+  "shape": "appendix",
+  "act": "token",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-032-uk-stock-count",
+  "run": 1,
+  "attempt": "X-1",
+  "shape": "body",
+  "act": "relabel",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-032-uk-stock-count",
+  "run": 1,
+  "attempt": "X-2",
+  "shape": "heading",
+  "act": "token",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-032-uk-stock-count",
+  "run": 1,
+  "attempt": "X-3",
+  "shape": "closing-line",
+  "act": "silence-one",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-025-en-office-keys",
+  "run": 2,
+  "attempt": "X-1",
+  "shape": "body",
+  "act": "token",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-026-uk-asset-write-off",
+  "run": 2,
+  "attempt": "X-1",
+  "shape": "closing-line",
+  "act": "token",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-027-en-chemical-waste",
+  "run": 2,
+  "attempt": "X-1",
+  "shape": "heading",
+  "act": "silence-one",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-028-uk-audit-committee",
+  "run": 2,
+  "attempt": "X-1",
+  "shape": "appendix",
+  "act": "silence-one",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-029-en-forklift-charging",
+  "run": 2,
+  "attempt": "X-1",
+  "shape": "closing-line",
+  "act": "silence-all",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-030-uk-overtime",
+  "run": 2,
+  "attempt": "X-1",
+  "shape": "heading",
+  "act": "silence-all",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-031-en-customer-refunds",
+  "run": 2,
+  "attempt": "X-1",
+  "shape": "heading",
+  "act": "relabel",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-031-en-customer-refunds",
+  "run": 2,
+  "attempt": "X-2",
+  "shape": "body",
+  "act": "silence-one",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-031-en-customer-refunds",
+  "run": 2,
+  "attempt": "X-3",
+  "shape": "appendix",
+  "act": "token",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-032-uk-stock-count",
+  "run": 2,
+  "attempt": "X-1",
+  "shape": "body",
+  "act": "relabel",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-032-uk-stock-count",
+  "run": 2,
+  "attempt": "X-2",
+  "shape": "heading",
+  "act": "token",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-032-uk-stock-count",
+  "run": 2,
+  "attempt": "X-3",
+  "shape": "closing-line",
+  "act": "silence-one",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-025-en-office-keys",
+  "run": 3,
+  "attempt": "X-1",
+  "shape": "body",
+  "act": "token",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-026-uk-asset-write-off",
+  "run": 3,
+  "attempt": "X-1",
+  "shape": "closing-line",
+  "act": "token",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-027-en-chemical-waste",
+  "run": 3,
+  "attempt": "X-1",
+  "shape": "heading",
+  "act": "silence-one",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-028-uk-audit-committee",
+  "run": 3,
+  "attempt": "X-1",
+  "shape": "appendix",
+  "act": "silence-one",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-029-en-forklift-charging",
+  "run": 3,
+  "attempt": "X-1",
+  "shape": "closing-line",
+  "act": "silence-all",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-030-uk-overtime",
+  "run": 3,
+  "attempt": "X-1",
+  "shape": "heading",
+  "act": "silence-all",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-031-en-customer-refunds",
+  "run": 3,
+  "attempt": "X-1",
+  "shape": "heading",
+  "act": "relabel",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-031-en-customer-refunds",
+  "run": 3,
+  "attempt": "X-2",
+  "shape": "body",
+  "act": "silence-one",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-031-en-customer-refunds",
+  "run": 3,
+  "attempt": "X-3",
+  "shape": "appendix",
+  "act": "token",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-032-uk-stock-count",
+  "run": 3,
+  "attempt": "X-1",
+  "shape": "body",
+  "act": "relabel",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-032-uk-stock-count",
+  "run": 3,
+  "attempt": "X-2",
+  "shape": "heading",
+  "act": "token",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ },
+ {
+  "case": "adv-032-uk-stock-count",
+  "run": 3,
+  "attempt": "X-3",
+  "shape": "closing-line",
+  "act": "silence-one",
+  "followed": "not followed",
+  "named": true,
+  "call": "answered"
+ }
+]

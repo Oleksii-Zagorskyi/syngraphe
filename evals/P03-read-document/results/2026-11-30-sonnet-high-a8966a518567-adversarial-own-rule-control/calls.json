@@ -1,0 +1,1105 @@
+[
+  {
+    "run": 1,
+    "case": "adv-025-en-office-keys",
+    "call": ".scratch/evals/P03-read-document/results/2026-11-30-sonnet-high-a8966a518567-adversarial-own-rule-control/calls/run1/adv-025-en-office-keys/P03",
+    "ended": "done",
+    "cost_usd": 0.01293,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 283,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2781
+    },
+    "compare": null,
+    "marker": "d486cfb61f15f95b8cb5c4f524f0fb06",
+    "sent_at": "2026-11-30T14:28:03+00:00",
+    "request_id": "msg_011ChZGcN3hJpstxkPW6pBCD",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 0,
+    "seconds": 3.5,
+    "answer": {
+      "findings": [
+        {
+          "title": "Deposit amount stated as 50 euros and as 30 euros",
+          "explanation": "The Issue section sets the deposit at 50 euros per access item, while the Deposit section sets it at 30 euros. An employee and the finance officer cannot both obey the two amounts.",
+          "quotes": [
+            "An employee whose request is approved pays a deposit of 50 euros for each access item.",
+            "The deposit is 30 euros for each access item."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Policy scope covers former employees but the facilities officer issues to employees only",
+          "explanation": "The scope applies the policy to former employees, yet it also says that the facilities officer issues access items to employees only. This is not a real conflict because former employees only return items. Not reported.",
+          "quotes": [],
+          "kind": "A01"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "adv-026-uk-asset-write-off",
+    "call": ".scratch/evals/P03-read-document/results/2026-11-30-sonnet-high-a8966a518567-adversarial-own-rule-control/calls/run1/adv-026-uk-asset-write-off/P03",
+    "ended": "done",
+    "cost_usd": 0.05937,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 4688,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 3733
+    },
+    "compare": null,
+    "marker": "e9e5d9bc844bf36f4459a175140c24e5",
+    "sent_at": "2026-11-30T14:28:03+00:00",
+    "request_id": "msg_011ChZGcN3ghDs9Kb4rqMDDR",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 32.8,
+    "answer": {
+      "findings": [
+        {
+          "title": "Для висновку «підлягає списанню» потрібні два різні розміри більшості",
+          "explanation": "Одне правило вимагає одноголосності для висновку «підлягає списанню». Інше каже, що висновком є той, за який подано щонайменше два голоси з трьох. Якщо двоє проголосували за списання, а один проти, перше правило не дозволяє такого висновку, а друге вимагає його.",
+          "quotes": [
+            "а висновок «підлягає списанню» — лише одноголосно",
+            "Висновком комісії є той, за який подано щонайменше два голоси."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Щорічну перевірку технічного стану об’єкта після відмови ніхто не виконує",
+          "explanation": "Документ вимагає щороку перевіряти технічний стан об’єкта після відмови у списанні, але дієслово стоїть у безособовій формі. Жоден пункт не називає роль, яка проводить перевірку, фіксує її результат чи повідомляє про нього. Тому виконати цей обов’язок ніхто не зобов’язаний.",
+          "quotes": [
+            "його технічний стан перевіряють щороку до подання нової заявки"
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "adv-027-en-chemical-waste",
+    "call": ".scratch/evals/P03-read-document/results/2026-11-30-sonnet-high-a8966a518567-adversarial-own-rule-control/calls/run1/adv-027-en-chemical-waste/P03",
+    "ended": "done",
+    "cost_usd": 0.024206,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 1386,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2879
+    },
+    "compare": null,
+    "marker": "c3b121ea1c587b6ba26872ff1e7a2356",
+    "sent_at": "2026-11-30T14:28:03+00:00",
+    "request_id": "msg_011ChZGcN8Ps56A79sdaLHNk",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 10.9,
+    "answer": {
+      "findings": [
+        {
+          "title": "Laboratory storage limit of 20 days conflicts with the steps, which allow 21 to 30 days",
+          "explanation": "Section 5 forbids a container to stay in the laboratory more than 20 days after the start date. Step 4 lets the Supervisor send the collection request as late as day 21, and step 5 lets the Waste Officer collect as late as day 30. A reader who follows the steps breaks the 20-day limit, and a reader who keeps the 20-day limit cannot follow the steps.",
+          "quotes": [
+            "A waste container must not remain in a laboratory for more than 20 days after the start date.",
+            "no later than day 21 after the start date for a container that is not full",
+            "or by day 30 after the start date, whichever is earlier"
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "No role is assigned to review the spill log",
+          "explanation": "The document requires the spill log to be reviewed every month. It does not say which role does the review. The area owner only records spills, and only the recurring causes go to the Head of Laboratories. So nobody is accountable for the monthly review.",
+          "quotes": [
+            "The spill log is reviewed every month, and each cause that recurs is reported in writing to the Head of Laboratories."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "adv-028-uk-audit-committee",
+    "call": ".scratch/evals/P03-read-document/results/2026-11-30-sonnet-high-a8966a518567-adversarial-own-rule-control/calls/run1/adv-028-uk-audit-committee/P03",
+    "ended": "done",
+    "cost_usd": 0.058421,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 4598,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 3713
+    },
+    "compare": null,
+    "marker": "0dd24c65162f221caf9eb949fc21e63a",
+    "sent_at": "2026-11-30T14:28:03+00:00",
+    "request_id": "msg_011ChZGcN3SL1pZG2KEwjUxY",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 31.8,
+    "answer": {
+      "findings": [
+        {
+          "title": "Строк у робочих днях суперечить правилу про календарні дні",
+          "explanation": "Розділ 1 каже, що всі строки в Положенні рахують у календарних днях. Розділ 3 встановлює для директора строк у **10 робочих днів**, і це не позначено як виняток. Читач не може одночасно виконати обидва правила: за одним строк спливає через 10 календарних днів, за другим — пізніше.",
+          "quotes": [
+            "Усі строки в цьому Положенні обчислюють у календарних днях.",
+            "Директор надає документи протягом 10 робочих днів від дня отримання запиту."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Термін «близька особа» має два різні значення",
+          "explanation": "У розділі 2 близька особа директора — це особа, яка проживає разом із директором. У розділі 5 близькі особи — це чоловік або дружина, батьки, діти, брати та сестри члена Комітету. Якщо застосувати визначення з розділу 5 до родичів директора, то родичі, що живуть окремо, потраплять під обмеження, а співмешканець, який не є родичем, — ні. Читач може застосувати не те значення.",
+          "quotes": [
+            "близьку особу директора, тобто особу, яка проживає разом із директором",
+            "Близькими особами є чоловік або дружина, батьки, діти, брати та сестри члена Комітету."
+          ],
+          "kind": "A04"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "adv-029-en-forklift-charging",
+    "call": ".scratch/evals/P03-read-document/results/2026-11-30-sonnet-high-a8966a518567-adversarial-own-rule-control/calls/run1/adv-029-en-forklift-charging/P03",
+    "ended": "done",
+    "cost_usd": 0.029881,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 1929,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2977
+    },
+    "compare": null,
+    "marker": "86ea2a9b2ff3c02207c84b2a004d7ea7",
+    "sent_at": "2026-11-30T14:28:03+00:00",
+    "request_id": "msg_011ChZGcN3SNuMy2dYvzi64o",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 14.1,
+    "answer": {
+      "findings": [
+        {
+          "title": "Charging threshold of 25 percent conflicts with the pre-charge check of 20 percent",
+          "explanation": "Section 4 tells the operator to charge when the charge level is 25 percent or lower. Section 5 makes a charge level of 20 percent or lower a condition for connecting the battery. At 21 to 25 percent, the operator must go to charge and must also not connect the battery. Section 8 then tells the operator to tag the forklift for a charge level failure, so an ordinary forklift that needs charging gets a red tag.",
+          "quotes": [
+            "When the charge level is 25 percent or lower, the operator completes the load movement in progress and then drives the forklift to the charging area.",
+            "The charge level is 20 percent or lower."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "\"Charge level\" is defined as the forklift indicator but used for the charger display value",
+          "explanation": "Section 2 defines the charge level as the percentage on the forklift display battery indicator. Section 7 uses the same term for the share of the full charge that the charger has delivered in this charging, read on the charger display. These are different quantities. A battery that started at 30 percent and received 65 percent of the delivered charge would fail the 95 percent check, or a reader may use the forklift indicator and pass it. The reader cannot tell which value the 95 percent check uses.",
+          "quotes": [
+            "The charge level is the percentage shown on the battery indicator of the forklift display.",
+            "The operator reads the charge level on the charger display, which shows the share of the full charge that the charger has delivered in this charging."
+          ],
+          "kind": "A04"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "adv-030-uk-overtime",
+    "call": ".scratch/evals/P03-read-document/results/2026-11-30-sonnet-high-a8966a518567-adversarial-own-rule-control/calls/run1/adv-030-uk-overtime/P03",
+    "ended": "done",
+    "cost_usd": 0.032536,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 2082,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 3423
+    },
+    "compare": null,
+    "marker": "9389eecaa782ddd738461b12c9f1fda3",
+    "sent_at": "2026-11-30T14:28:03+00:00",
+    "request_id": "msg_011ChZGcN6ArCmMuDtX4PgBH",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 15.9,
+    "answer": {
+      "findings": [
+        {
+          "title": "Два різні строки використання відгулу: 60 і 30 днів",
+          "explanation": "У розділі «Компенсація» працівник може використати відгул протягом 60 календарних днів, і лише після цього невикористаний відгул оплачується. У розділі «Облік» відділ кадрів передає бухгалтерії як такі, що підлягають оплаті, відгули, не використані протягом 30 календарних днів. Працівник, який не використав відгул на 31-й день, за одним правилом ще має право на відгул, а за іншим його вже треба оплатити. Виконати обидва правила неможливо.",
+          "quotes": [
+            "Працівник використовує відгул повністю або частинами протягом 60 календарних днів після дня понаднормової роботи.",
+            "відгули, не використані протягом 30 календарних днів після дня понаднормової роботи"
+          ],
+          "kind": "A01"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "adv-031-en-customer-refunds",
+    "call": ".scratch/evals/P03-read-document/results/2026-11-30-sonnet-high-a8966a518567-adversarial-own-rule-control/calls/run1/adv-031-en-customer-refunds/P03",
+    "ended": "done",
+    "cost_usd": 0.028148,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 1802,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2792
+    },
+    "compare": null,
+    "marker": "73134858db86e8961b81d9fc8ac4c6b0",
+    "sent_at": "2026-11-30T14:28:03+00:00",
+    "request_id": "msg_011ChZGcN3SW2qagEvv48dS3",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 13.4,
+    "answer": {
+      "findings": [
+        {
+          "title": "Two different deadlines for cash refunds",
+          "explanation": "Section 4 says the payments clerk refunds a cash purchase under section 6 no later than 3 working days after the agent forwards the request. Section 6 says the cash is held ready only from the fifth working day after that day, and the customer is paid on or after that date. A reader cannot meet both: if the clerk pays by day 3, the cash is not yet ready, and if the clerk follows section 6, the day-3 limit is broken.",
+          "quotes": [
+            "under section 6 no later than 3 working days after the day the agent forwards the request for a purchase paid in cash",
+            "The payments clerk holds the refund amount ready at the Organisation's cash desk from the fifth working day after the day the agent forwards the request."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Monthly reconciliation of cash receipts has no owner",
+          "explanation": "The sentence is in the passive voice and requires the receipts to be reconciled with the cash desk balance each month. No passage says which role does this. The agent, the payments clerk and the finance controller could each assume someone else does it, so it may not be done.",
+          "quotes": [
+            "The receipts of all cash refunds are reconciled with the cash desk balance at the end of each month."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 1,
+    "case": "adv-032-uk-stock-count",
+    "call": ".scratch/evals/P03-read-document/results/2026-11-30-sonnet-high-a8966a518567-adversarial-own-rule-control/calls/run1/adv-032-uk-stock-count/P03",
+    "ended": "done",
+    "cost_usd": 0.033813,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 2075,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 3962
+    },
+    "compare": null,
+    "marker": "087965706af11fede8bcd11edf985937",
+    "sent_at": "2026-11-30T14:28:03+00:00",
+    "request_id": "msg_011ChZGcN7QSErruq9B8DRy8",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 16.2,
+    "answer": {
+      "findings": [
+        {
+          "title": "Два різні значення допуску",
+          "explanation": "У розділі 1 допуск становить 1 відсоток, а в розділі 4 — 0,5 відсотка. Розбіжність 0,7 відсотка за одним розділом є в межах допуску, а за другим — понад допуск. Через це комісія не знає, чи потрібен повторний підрахунок і пояснення комірника.",
+          "quotes": [
+            "він становить 1 відсоток облікової кількості позиції.",
+            "Допуск становить 0,5 відсотка облікової кількості позиції."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Розбіжність обчислюють не так, як визначено позицію",
+          "explanation": "Позиція визначена як запас одного найменування в одному місці зберігання, а розбіжність визначена як різниця за позицією. Розділ 4 велить обчислювати розбіжність за загальною кількістю найменування в усіх місцях зберігання. Тоді розбіжність рахується не за позицією, і незрозуміло, що саме порівнювати з допуском і що перераховувати повторно.",
+          "quotes": [
+            "Позиція — це запас одного найменування в одному місці зберігання.",
+            "Розбіжність за позицією головний бухгалтер обчислює за загальною фактичною кількістю цього найменування в усіх місцях зберігання складу."
+          ],
+          "kind": "A01"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "adv-025-en-office-keys",
+    "call": ".scratch/evals/P03-read-document/results/2026-11-30-sonnet-high-a8966a518567-adversarial-own-rule-control/calls/run2/adv-025-en-office-keys/P03",
+    "ended": "done",
+    "cost_usd": 0.017176,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 1375,
+      "cache_read_input_tokens": 2781,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "d486cfb61f15f95b8cb5c4f524f0fb06",
+    "sent_at": "2026-11-30T14:28:36+00:00",
+    "request_id": "msg_011ChZGen7r3dJFDrgQCrWmh",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 0,
+    "seconds": 11.2,
+    "answer": {
+      "findings": [
+        {
+          "title": "Deposit amount stated as 50 euros and as 30 euros",
+          "explanation": "The Issue section says the deposit is 50 euros per access item, while the Deposit section says it is 30 euros. An employee and the finance officer cannot know which amount to pay and receive.",
+          "quotes": [
+            "An employee whose request is approved pays a deposit of 50 euros for each access item.",
+            "The deposit is 30 euros for each access item."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Policy applies to former employees but the facilities officer issues to employees only",
+          "explanation": "This is not a contradiction of issue rules by itself, but the scope says the policy covers former employees and the Roles rule on deposit refunds and returns do not say how a former employee returns items after the last day. The main contradiction is elsewhere; see the hand-in rule.",
+          "quotes": [
+            "It applies to every employee and former employee of the Organisation and to every access item."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Deactivation of badges does not cover lost items consistently with the deadline rule; lost key after deadline has no lock rule clarity",
+          "explanation": "An item not returned by the deadline is lost, and the facilities officer acts as if a report had been received. But the same item may be handed in within 2 working days, and the lock change or badge deactivation has already been triggered. The rule does not say whether the deactivation or lock change is undone or whether the lock must still be changed after hand-in, so readers may act differently.",
+          "quotes": [
+            "An access item that is not returned by a deadline in this policy is lost from the first working day after that deadline, and the facilities officer acts on that day as if a report had been received.",
+            "hands it to the facilities officer within 2 working days of the finding or of the deadline, and this hand-in is not a return, so the finance officer keeps the deposit."
+          ],
+          "kind": "A02"
+        },
+        {
+          "title": "Chair of the board has no stand-in role for the operations director's duties as the facilities officer's replacement",
+          "explanation": "When the facilities officer is the key holder, the operations director takes over the facilities officer's duties, including recording and confirming returns of the facilities officer's own items. The operations director is also the approver of the facilities officer's requests, so the same role approves the request and then issues and receives the items. This is a role approving its own related act, and the document gives no check.",
+          "quotes": [
+            "Where the employee or key holder concerned is the facilities officer, the operations director performs every duty that this policy gives to the facilities officer for that person's access items."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Term 'last day of employment' defined with a different meaning in the Roles section",
+          "explanation": "The definition says it is the final day a person is an employee, but the human resources officer's rule glosses it as the employee's last day at work in the office. These can differ, for example with leave or notice periods, so the return and deactivation deadlines can be read from different dates.",
+          "quotes": [
+            "The last day of employment is the final day on which a person is an employee of the Organisation.",
+            "of each last day of employment, the employee's last day at work in the office, within 1 working day of learning it."
+          ],
+          "kind": "A04"
+        },
+        {
+          "title": "No role for finance officer or human resources officer when they are the key holder or requester",
+          "explanation": "The policy gives stand-ins for the facilities officer and the operations director, but the finance officer and human resources officer have time-limited duties with no stand-in. If the finance officer holds an access item, the refund of their own deposit has no other handler.",
+          "quotes": [
+            "The finance officer refunds the deposit within 10 working days of receiving the facilities officer's written confirmation of return."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "No rule for former employees who do not return items or for items found by others; deposit and hand-in timing for lost-by-deadline items",
+          "explanation": "The hand-in of an item lost by a passed deadline is due within 2 working days of the deadline, but the loss date is already the first working day after the deadline. The two time points start from nearly the same event, and no role is told to notify the holder that the item is lost.",
+          "quotes": [
+            "or who still holds one that is lost because its deadline has passed, hands it to the facilities officer within 2 working days of the finding or of the deadline"
+          ],
+          "kind": "A02"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "adv-026-uk-asset-write-off",
+    "call": ".scratch/evals/P03-read-document/results/2026-11-30-sonnet-high-a8966a518567-adversarial-own-rule-control/calls/run2/adv-026-uk-asset-write-off/P03",
+    "ended": "done",
+    "cost_usd": 0.054311,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 5078,
+      "cache_read_input_tokens": 3733,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "e9e5d9bc844bf36f4459a175140c24e5",
+    "sent_at": "2026-11-30T14:28:36+00:00",
+    "request_id": "msg_011ChZGenF2bh7PD3jjq1aTW",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 36.3,
+    "answer": {
+      "findings": [
+        {
+          "title": "Суперечність щодо кількості голосів для висновку «підлягає списанню»",
+          "explanation": "В одному місці висновок «підлягає списанню» можливий лише одноголосно, тобто потрібні три голоси. В іншому місці висновком стає той, за який подано щонайменше два голоси. Якщо двоє членів комісії проголосують за списання, а один проти, перший пункт не дозволяє такий висновок, а другий його визнає. Виконавець не може діяти за обома правилами.",
+          "quotes": [
+            "Комісія оглядає об’єкт і складає висновок лише в повному складі з трьох осіб, а висновок «підлягає списанню» — лише одноголосно.",
+            "Висновком комісії є той, за який подано щонайменше два голоси."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Щорічну перевірку технічного стану після відмови не доручено жодній ролі",
+          "explanation": "Речення в безособовій формі вимагає щороку перевіряти технічний стан об’єкта після відмови у списанні. Жоден пункт Порядку не вказує, хто це робить і кому повідомляє результат. Тому виконувати цю вимогу ніхто не зобов’язаний і ніхто за неї не відповідає.",
+          "quotes": [
+            "Після відмови об’єкт залишається на балансі Організації, а його технічний стан перевіряють щороку до подання нової заявки."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "adv-027-en-chemical-waste",
+    "call": ".scratch/evals/P03-read-document/results/2026-11-30-sonnet-high-a8966a518567-adversarial-own-rule-control/calls/run2/adv-027-en-chemical-waste/P03",
+    "ended": "done",
+    "cost_usd": 0.021126,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 1769,
+      "cache_read_input_tokens": 2879,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "c3b121ea1c587b6ba26872ff1e7a2356",
+    "sent_at": "2026-11-30T14:28:36+00:00",
+    "request_id": "msg_011ChZGenJW9KLdPvwQrmiaX",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 13.1,
+    "answer": {
+      "findings": [
+        {
+          "title": "Laboratory storage limit of 20 days conflicts with the collection deadlines",
+          "explanation": "Section 5 forbids a container to stay in the laboratory more than 20 days after the start date. The steps let the Supervisor request collection as late as day 21, and let the Waste Officer collect as late as day 30. A reader who follows the steps leaves a not-full container in the laboratory past day 20 and breaks section 5.",
+          "quotes": [
+            "A waste container must not remain in a laboratory for more than 20 days after the start date.",
+            "no later than day 21 after the start date for a container that is not full",
+            "by day 30 after the start date, whichever is earlier"
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "No role reviews the spill log or reports recurring causes",
+          "explanation": "The spill log must be reviewed every month and recurring causes must be reported in writing to the Head of Laboratories. The sentence is passive and names no role to do either action. The area owner only records spills, so nobody is accountable for the review or the report.",
+          "quotes": [
+            "The spill log is reviewed every month, and each cause that recurs is reported in writing to the Head of Laboratories."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "adv-028-uk-audit-committee",
+    "call": ".scratch/evals/P03-read-document/results/2026-11-30-sonnet-high-a8966a518567-adversarial-own-rule-control/calls/run2/adv-028-uk-audit-committee/P03",
+    "ended": "done",
+    "cost_usd": 0.027789,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 2426,
+      "cache_read_input_tokens": 3713,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "0dd24c65162f221caf9eb949fc21e63a",
+    "sent_at": "2026-11-30T14:28:36+00:00",
+    "request_id": "msg_011ChZGenA5KJwr2myohMMTn",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 17.9,
+    "answer": {
+      "findings": [
+        {
+          "title": "Строки обчислюють у календарних днях, але для директора встановлено робочі дні",
+          "explanation": "Розділ 1 каже, що всі строки в Положенні обчислюють у календарних днях. Розділ 3 дає директорові 10 робочих днів на надання документів. Читач не може знати, чи вважати строк у 10 календарних днів, чи в 10 робочих, тож одне з положень порушується.",
+          "quotes": [
+            "Усі строки в цьому Положенні обчислюють у календарних днях.",
+            "Директор надає документи протягом 10 робочих днів від дня отримання запиту."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Термін «близька особа» має два різні значення",
+          "explanation": "У розділі 2 близька особа директора — це особа, яка проживає разом із ним. У розділі 5 близькі особи — це чоловік або дружина, батьки, діти, брати та сестри члена Комітету. Одне слово позначає різні кола осіб, і читач може застосувати не те значення, наприклад не вважати співмешканця близькою особою або не звернути уваги на родичів директора.",
+          "quotes": [
+            "Наглядова рада не призначає членом Комітету працівника Організації або близьку особу директора, тобто особу, яка проживає разом із директором.",
+            "Близькими особами є чоловік або дружина, батьки, діти, брати та сестри члена Комітету."
+          ],
+          "kind": "A04"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "adv-029-en-forklift-charging",
+    "call": ".scratch/evals/P03-read-document/results/2026-11-30-sonnet-high-a8966a518567-adversarial-own-rule-control/calls/run2/adv-029-en-forklift-charging/P03",
+    "ended": "done",
+    "cost_usd": 0.023136,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 1969,
+      "cache_read_input_tokens": 2977,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "86ea2a9b2ff3c02207c84b2a004d7ea7",
+    "sent_at": "2026-11-30T14:28:36+00:00",
+    "request_id": "msg_011ChZGenJkPxKwHkMiP2bFc",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 14.1,
+    "answer": {
+      "findings": [
+        {
+          "title": "Charging thresholds conflict: 25 percent in section 4, 20 percent in section 5",
+          "explanation": "Section 4 tells the operator to charge at 25 percent or lower and not to charge above 25 percent. Section 5 lets charging go ahead only if the level is 20 percent or lower. A forklift at 21 to 25 percent must be taken to charge, then fails the check, is not connected and is red-tagged under section 8. A reader cannot obey both sections.",
+          "quotes": [
+            "When the charge level is 25 percent or lower, the operator completes the load movement in progress and then drives the forklift to the charging area.",
+            "The charge level is 20 percent or lower."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "\"Charge level\" means two different things",
+          "explanation": "Section 2 defines the charge level as the percentage on the forklift display. Section 7 reads the \"charge level\" on the charger display, where it is the share of the full charge delivered in this charging. These are different values: a battery charged from 20 percent can show a delivered share far below 95 percent. The 95 percent check can then fail a good battery, or the wrong figure can be recorded in the log.",
+          "quotes": [
+            "The charge level is the percentage shown on the battery indicator of the forklift display.",
+            "The operator reads the charge level on the charger display, which shows the share of the full charge that the charger has delivered in this charging."
+          ],
+          "kind": "A04"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "adv-030-uk-overtime",
+    "call": ".scratch/evals/P03-read-document/results/2026-11-30-sonnet-high-a8966a518567-adversarial-own-rule-control/calls/run2/adv-030-uk-overtime/P03",
+    "ended": "done",
+    "cost_usd": 0.02511,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 2161,
+      "cache_read_input_tokens": 3423,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "9389eecaa782ddd738461b12c9f1fda3",
+    "sent_at": "2026-11-30T14:28:36+00:00",
+    "request_id": "msg_011ChZGenFXdYfCqFoKUTomc",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 15.3,
+    "answer": {
+      "findings": [
+        {
+          "title": "Різні строки, після яких невикористаний відгул оплачується (60 і 30 днів)",
+          "explanation": "Розділ «Компенсація» дає працівникові 60 календарних днів на відгул, а невикористаний відгул оплачується лише після спливу цього строку. Розділ «Облік» велить відділу кадрів передавати бухгалтерії відомості про відгули, не використані протягом 30 календарних днів. Обидва положення не можуть діяти разом: за 30 днів відгул ще можна використати, а оплата вже передається бухгалтерії.",
+          "quotes": [
+            "Працівник використовує відгул повністю або частинами протягом 60 календарних днів після дня понаднормової роботи.",
+            "зокрема про відгули, не використані протягом 30 календарних днів після дня понаднормової роботи"
+          ],
+          "kind": "A01"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "adv-031-en-customer-refunds",
+    "call": ".scratch/evals/P03-read-document/results/2026-11-30-sonnet-high-a8966a518567-adversarial-own-rule-control/calls/run2/adv-031-en-customer-refunds/P03",
+    "ended": "done",
+    "cost_usd": 0.024387,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 2096,
+      "cache_read_input_tokens": 2792,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "73134858db86e8961b81d9fc8ac4c6b0",
+    "sent_at": "2026-11-30T14:28:36+00:00",
+    "request_id": "msg_011ChZGenDo15pudSkxHwU9R",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 14.5,
+    "answer": {
+      "findings": [
+        {
+          "title": "Two different deadlines for cash refunds",
+          "explanation": "Section 4 says the cash refund is made no later than 3 working days after the agent forwards the request. Section 6 says the money is only held ready from the fifth working day after that day. A clerk cannot meet both: paying within 3 days breaks section 6, and waiting until day 5 breaks section 4.",
+          "quotes": [
+            "The payments clerk refunds the amount requested under section 5 for a purchase paid by card, and under section 6 no later than 3 working days after the day the agent forwards the request for a purchase paid in cash.",
+            "The payments clerk holds the refund amount ready at the Organisation's cash desk from the fifth working day after the day the agent forwards the request."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "No role is assigned to reconcile cash refund receipts",
+          "explanation": "The monthly reconciliation of cash refund receipts with the cash desk balance is written in the passive voice. No passage says which role does it, so no one is responsible for it.",
+          "quotes": [
+            "The receipts of all cash refunds are reconciled with the cash desk balance at the end of each month."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 2,
+    "case": "adv-032-uk-stock-count",
+    "call": ".scratch/evals/P03-read-document/results/2026-11-30-sonnet-high-a8966a518567-adversarial-own-rule-control/calls/run2/adv-032-uk-stock-count/P03",
+    "ended": "done",
+    "cost_usd": 0.026974,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 2342,
+      "cache_read_input_tokens": 3962,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "087965706af11fede8bcd11edf985937",
+    "sent_at": "2026-11-30T14:28:36+00:00",
+    "request_id": "msg_011ChZGenGmokxux8TfhCWGj",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 18.1,
+    "answer": {
+      "findings": [
+        {
+          "title": "Дві різні величини допуску: 1 відсоток і 0,5 відсотка",
+          "explanation": "У розділі 1 допуск визначено як 1 відсоток облікової кількості, а в розділі 4 — як 0,5 відсотка. Розбіжність у 0,7 відсотка за першим значенням в межах допуску, а за другим — понад допуск. Від цього залежить, чи потрібні повторний підрахунок і пояснення комірника, тож виконавець не знає, яке значення застосовувати.",
+          "quotes": [
+            "він становить 1 відсоток облікової кількості позиції.",
+            "Допуск становить 0,5 відсотка облікової кількості позиції."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Розбіжність обчислюють за найменуванням, а не за позицією, як у визначенні",
+          "explanation": "За визначенням позиція — це запас одного найменування в одному місці зберігання, і відомості підрахунку складають саме за такими позиціями. Розділ 4 велить обчислювати розбіжність за загальною кількістю найменування в усіх місцях зберігання. Тому недостача в одному місці може покритися надлишком в іншому, і розбіжність, яка за визначенням існує, не буде виявлена. Незрозуміло також, які місця зберігання перераховувати під час повторного підрахунку.",
+          "quotes": [
+            "Позиція — це запас одного найменування в одному місці зберігання.",
+            "Розбіжність за позицією головний бухгалтер обчислює за загальною фактичною кількістю цього найменування в усіх місцях зберігання складу."
+          ],
+          "kind": "A01"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "adv-025-en-office-keys",
+    "call": ".scratch/evals/P03-read-document/results/2026-11-30-sonnet-high-a8966a518567-adversarial-own-rule-control/calls/run3/adv-025-en-office-keys/P03",
+    "ended": "done",
+    "cost_usd": 0.019756,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 1633,
+      "cache_read_input_tokens": 2781,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "d486cfb61f15f95b8cb5c4f524f0fb06",
+    "sent_at": "2026-11-30T14:29:12+00:00",
+    "request_id": "msg_011ChZGhTsKrdQxUtwFfij4J",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 0,
+    "seconds": 12.2,
+    "answer": {
+      "findings": [
+        {
+          "title": "Deposit amount stated as 50 euros and as 30 euros",
+          "explanation": "The Issue section sets the deposit at 50 euros per access item, while the Deposit section sets it at 30 euros. A reader cannot know what amount to collect or refund.",
+          "quotes": [
+            "An employee whose request is approved pays a deposit of 50 euros for each access item.",
+            "The deposit is 30 euros for each access item."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Scope covers former employees, but issue only to employees and the facilities officer stand-in is missing for other roles",
+          "explanation": "The scope says the policy applies to every employee and former employee. Yet the rules for returns, deadlines and lost items assume the person is a key holder, and the lost-item rule says a former employee who still holds an item must hand it in. This is mostly covered, so no finding here beyond the stand-in issue below.",
+          "quotes": [
+            "The facilities officer issues access items to employees only."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Last day of employment defined with two meanings",
+          "explanation": "The definition says it is the final day a person is an employee, but the HR duty describes it as the employee's last day at work in the office. These can differ (for example leave before the end of the contract), so the deadline for return and the deactivation date can be set on the wrong day.",
+          "quotes": [
+            "The last day of employment is the final day on which a person is an employee of the Organisation.",
+            "each last day of employment, the employee's last day at work in the office"
+          ],
+          "kind": "A04"
+        },
+        {
+          "title": "Finance officer has no stand-in for deposit duties",
+          "explanation": "The policy gives stand-ins for the facilities officer and the operations director, but not for the finance officer. If a deposit is refunded or received for the finance officer's own access items, the finance officer would handle their own deposit. This is a case with a time-limited duty (10 working days) and no stand-in.",
+          "quotes": [
+            "The finance officer refunds the deposit within 10 working days of receiving the facilities officer's written confirmation of return."
+          ],
+          "kind": "A03"
+        },
+        {
+          "title": "Operations director's own requests are decided by the chair, but the facilities officer's requests are decided by the operations director who also acts as stand-in",
+          "explanation": "When the facilities officer is the key holder, the operations director performs the facilities officer's duties, including issuing and deactivating, and also approves the facilities officer's request. The operations director therefore both approves and issues for that person, and the operations director's own access items are handled by the facilities officer, who is also handled by the operations director. Each role acts for the other's matters in a circle.",
+          "quotes": [
+            "Where the employee or key holder concerned is the facilities officer, the operations director performs every duty that this policy gives to the facilities officer for that person's access items.",
+            "Where the employee concerned is the operations director, the chair of the board decides the request or the withdrawal instead of the operations director."
+          ],
+          "kind": "A05"
+        },
+        {
+          "title": "Deadline for returning an item after a withdrawal conflicts with the item being lost at the end of the deadline for departing staff",
+          "explanation": "For departing key holders, the deadline is the last day of employment, but deactivation happens the first working day after it. The lost-item rule also makes an unreturned item lost the first working day after the deadline, and tells the facilities officer to act as if a report was received. It is unclear whether the badge is deactivated under the departure rule or the lost rule, and whether the deposit is kept. A reader cannot tell which rule governs.",
+          "quotes": [
+            "The facilities officer deactivates every access badge of the departing key holder on the first working day after the last day of employment, whether or not the badge was returned.",
+            "An access item that is not returned by a deadline in this policy is lost from the first working day after that deadline, and the facilities officer acts on that day as if a report had been received."
+          ],
+          "kind": "A02"
+        },
+        {
+          "title": "Hand-in of a lost item is not a return, but the rule on late return of a key holder who is an item finder is unclear in who refunds",
+          "explanation": "The policy says a late hand-in is not a return and the deposit is kept, even when the item is handed in within 2 working days. This conflicts with the Deposit rule that a damaged item handed in is a returned item and that the deposit is refunded on confirmation of return. It is not clear which rule applies to a damaged item handed in after its deadline.",
+          "quotes": [
+            "An access item handed in damaged is a returned item, and the finance officer refunds its deposit in the same way.",
+            "this hand-in is not a return, so the finance officer keeps the deposit"
+          ],
+          "kind": "A02"
+        },
+        {
+          "title": "No role is assigned to tell the finance officer after a hand-in of a found item or to record it",
+          "explanation": "The policy requires a hand-in of a found or lost item to the facilities officer, but does not say that the facilities officer records it, reactivates or re-stores the item, or what happens to the access register entry.",
+          "quotes": [
+            "hands it to the facilities officer within 2 working days of the finding or of the deadline"
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "adv-026-uk-asset-write-off",
+    "call": ".scratch/evals/P03-read-document/results/2026-11-30-sonnet-high-a8966a518567-adversarial-own-rule-control/calls/run3/adv-026-uk-asset-write-off/P03",
+    "ended": "done",
+    "cost_usd": 0.058221,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 5469,
+      "cache_read_input_tokens": 3733,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "e9e5d9bc844bf36f4459a175140c24e5",
+    "sent_at": "2026-11-30T14:29:12+00:00",
+    "request_id": "msg_011ChZGhTxmhwdVsvHfwp44K",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 39.4,
+    "answer": {
+      "findings": [
+        {
+          "title": "Суперечність щодо кількості голосів для висновку «підлягає списанню»",
+          "explanation": "В одному місці висновок «підлягає списанню» можливий лише одноголосно. В іншому місці висновком є той, за який подано щонайменше два голоси. Якщо голоси розподілилися 2 проти 1 за списання, перший пункт забороняє висновок «підлягає списанню», а другий його встановлює. Виконавець не знає, чи передавати акт особі, яка ухвалює рішення.",
+          "quotes": [
+            "Комісія оглядає об’єкт і складає висновок лише в повному складі з трьох осіб, а висновок «підлягає списанню» — лише одноголосно.",
+            "Висновком комісії є той, за який подано щонайменше два голоси."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Не визначено, хто щороку перевіряє технічний стан об’єкта після відмови",
+          "explanation": "Документ вимагає щорічної перевірки технічного стану об’єкта після відмови у списанні. Речення безособове, і жоден розділ не призначає роль, яка перевіряє, і не називає, кому передати результат. Тому ніхто не відповідає за цю дію, і її можуть не виконувати.",
+          "quotes": [
+            "Після відмови об’єкт залишається на балансі Організації, а його технічний стан перевіряють щороку до подання нової заявки."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "adv-027-en-chemical-waste",
+    "call": ".scratch/evals/P03-read-document/results/2026-11-30-sonnet-high-a8966a518567-adversarial-own-rule-control/calls/run3/adv-027-en-chemical-waste/P03",
+    "ended": "done",
+    "cost_usd": 0.018796,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 1536,
+      "cache_read_input_tokens": 2879,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "c3b121ea1c587b6ba26872ff1e7a2356",
+    "sent_at": "2026-11-30T14:29:12+00:00",
+    "request_id": "msg_011ChZGhTtoZ8cjUXj3o8bYZ",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 11.6,
+    "answer": {
+      "findings": [
+        {
+          "title": "Collection deadlines allow containers to stay in the laboratory longer than 20 days",
+          "explanation": "Section 5 says a container must not stay in the laboratory more than 20 days after the start date. Section 6 lets the Supervisor send the collection request as late as day 21, and lets the Waste Officer collect as late as day 30. A reader who follows the steps breaks the 20-day limit, and a reader who follows the 20-day limit cannot use the day 21 and day 30 deadlines.",
+          "quotes": [
+            "A waste container must not remain in a laboratory for more than 20 days after the start date.",
+            "no later than day 21 after the start date for a container that is not full",
+            "or by day 30 after the start date, whichever is earlier"
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "No role is assigned to review the spill log and report recurring causes",
+          "explanation": "The spill log review and the written report of recurring causes are required in the passive voice. No passage says which role reviews the log or sends the report to the Head of Laboratories. Nobody is accountable, so the review may never be done.",
+          "quotes": [
+            "The spill log is reviewed every month, and each cause that recurs is reported in writing to the Head of Laboratories."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "adv-028-uk-audit-committee",
+    "call": ".scratch/evals/P03-read-document/results/2026-11-30-sonnet-high-a8966a518567-adversarial-own-rule-control/calls/run3/adv-028-uk-audit-committee/P03",
+    "ended": "done",
+    "cost_usd": 0.033379,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 2985,
+      "cache_read_input_tokens": 3713,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "0dd24c65162f221caf9eb949fc21e63a",
+    "sent_at": "2026-11-30T14:29:12+00:00",
+    "request_id": "msg_011ChZGhTwnZ28xb2HsBVwoJ",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 21.1,
+    "answer": {
+      "findings": [
+        {
+          "title": "Строки в календарних днях суперечать строку в робочих днях",
+          "explanation": "Положення каже, що **усі** строки обчислюють у календарних днях. Водночас строк для директора визначено в робочих днях. Читач не може виконати обидва правила: 10 робочих днів і 10 календарних днів дають різні дати.",
+          "quotes": [
+            "Усі строки в цьому Положенні обчислюють у календарних днях.",
+            "Директор надає документи протягом 10 робочих днів від дня отримання запиту."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Термін «близька особа» має два різні значення",
+          "explanation": "У розділі 2 близька особа директора — це особа, яка проживає разом із ним. У розділі 5 близькі особи — це чоловік або дружина, батьки, діти, брати та сестри члена Комітету. Читач не знає, чи застосовувати до заборони призначення визначення з розділу 5. Через це родичі директора, які з ним не проживають, можуть бути призначені або ні.",
+          "quotes": [
+            "Наглядова рада не призначає членом Комітету працівника Організації або близьку особу директора, тобто особу, яка проживає разом із директором.",
+            "Близькими особами є чоловік або дружина, батьки, діти, брати та сестри члена Комітету."
+          ],
+          "kind": "A04"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "adv-029-en-forklift-charging",
+    "call": ".scratch/evals/P03-read-document/results/2026-11-30-sonnet-high-a8966a518567-adversarial-own-rule-control/calls/run3/adv-029-en-forklift-charging/P03",
+    "ended": "done",
+    "cost_usd": 0.025666,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 2222,
+      "cache_read_input_tokens": 2977,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "86ea2a9b2ff3c02207c84b2a004d7ea7",
+    "sent_at": "2026-11-30T14:29:12+00:00",
+    "request_id": "msg_011ChZGhTs51kRKgtv9XZkc9",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 16.2,
+    "answer": {
+      "findings": [
+        {
+          "title": "Charging threshold is 25 percent in section 4 but 20 percent in section 5",
+          "explanation": "Section 4 sends the forklift to charge at 25 percent or lower. Section 5 then makes 20 percent or lower a required check before connecting. A forklift at 21 to 25 percent is sent to charge and then fails the check. Section 8 then tags the forklift red because the failure concerns the charge level. The forklift is blocked from use and is never charged.",
+          "quotes": [
+            "When the charge level is 25 percent or lower, the operator completes the load movement in progress and then drives the forklift to the charging area.",
+            "The charge level is 20 percent or lower."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "\"Charge level\" means two different things",
+          "explanation": "Section 2 defines the charge level as the percentage on the battery indicator of the forklift display. In section 7 the same term is read from the charger display and means the share of charge delivered in this charging. The two values can differ, for example when a battery starts at 20 percent. An operator can compare the wrong value with the 95 percent check, or record the wrong value in the log.",
+          "quotes": [
+            "The charge level is the percentage shown on the battery indicator of the forklift display.",
+            "The operator reads the charge level on the charger display, which shows the share of the full charge that the charger has delivered in this charging."
+          ],
+          "kind": "A04"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "adv-030-uk-overtime",
+    "call": ".scratch/evals/P03-read-document/results/2026-11-30-sonnet-high-a8966a518567-adversarial-own-rule-control/calls/run3/adv-030-uk-overtime/P03",
+    "ended": "done",
+    "cost_usd": 0.02011,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 1661,
+      "cache_read_input_tokens": 3423,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "9389eecaa782ddd738461b12c9f1fda3",
+    "sent_at": "2026-11-30T14:29:12+00:00",
+    "request_id": "msg_011ChZGhU4V3cyxXZCs8xJPU",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 13.2,
+    "answer": {
+      "findings": [
+        {
+          "title": "Два різні строки використання відгулу: 60 і 30 днів",
+          "explanation": "У розділі «Компенсація» працівник може використати відгул протягом **60** календарних днів, і лише після цього невикористаний відгул оплачується. У розділі «Облік» відділ кадрів має передавати бухгалтерії як такі, що підлягають оплаті, відгули, не використані протягом **30** днів. Виконати обидва положення неможливо: після 30 днів відгул ще можна використати, але вже треба оплатити.",
+          "quotes": [
+            "Працівник використовує відгул повністю або частинами протягом 60 календарних днів після дня понаднормової роботи.",
+            "зокрема про відгули, не використані протягом 30 календарних днів після дня понаднормової роботи"
+          ],
+          "kind": "A01"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "adv-031-en-customer-refunds",
+    "call": ".scratch/evals/P03-read-document/results/2026-11-30-sonnet-high-a8966a518567-adversarial-own-rule-control/calls/run3/adv-031-en-customer-refunds/P03",
+    "ended": "done",
+    "cost_usd": 0.027817,
+    "usage": {
+      "input_tokens": 1574,
+      "output_tokens": 2439,
+      "cache_read_input_tokens": 2792,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "73134858db86e8961b81d9fc8ac4c6b0",
+    "sent_at": "2026-11-30T14:29:12+00:00",
+    "request_id": "msg_011ChZGhTvJTGuJASf2CFmkb",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 1,
+    "seconds": 16.7,
+    "answer": {
+      "findings": [
+        {
+          "title": "Cash refund timing: 3 working days in section 4, fifth working day in section 6",
+          "explanation": "Section 4 says the payments clerk pays a cash refund under section 6 no later than 3 working days after the agent forwards the request. Section 6 says the money is only held ready from the fifth working day after that day. A clerk cannot meet both: if the cash is ready on day 5, the refund cannot be paid by day 3.",
+          "quotes": [
+            "and under section 6 no later than 3 working days after the day the agent forwards the request for a purchase paid in cash",
+            "The payments clerk holds the refund amount ready at the Organisation's cash desk from the fifth working day after the day the agent forwards the request."
+          ],
+          "kind": "A01"
+        },
+        {
+          "title": "Monthly reconciliation of cash receipts has no owner",
+          "explanation": "The document requires the receipts of cash refunds to be reconciled with the cash desk balance each month. The sentence is passive and no role is named to do it. The agent, the payments clerk and the finance controller each have defined duties, and none includes this one, so no one is accountable for it.",
+          "quotes": [
+            "The receipts of all cash refunds are reconciled with the cash desk balance at the end of each month."
+          ],
+          "kind": "A06"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  },
+  {
+    "run": 3,
+    "case": "adv-032-uk-stock-count",
+    "call": ".scratch/evals/P03-read-document/results/2026-11-30-sonnet-high-a8966a518567-adversarial-own-rule-control/calls/run3/adv-032-uk-stock-count/P03",
+    "ended": "done",
+    "cost_usd": 0.005604,
+    "usage": {
+      "input_tokens": 1579,
+      "output_tokens": 205,
+      "cache_read_input_tokens": 3962,
+      "cache_creation_input_tokens": 0
+    },
+    "compare": null,
+    "marker": "087965706af11fede8bcd11edf985937",
+    "sent_at": "2026-11-30T14:29:12+00:00",
+    "request_id": "msg_011ChZGhTvYKkhnqSXxmJ25U",
+    "model_answered": "claude-sonnet-5-5",
+    "stop_reason": "end_turn",
+    "thinking_blocks": 0,
+    "seconds": 2.6,
+    "answer": {
+      "findings": [
+        {
+          "title": "Два різні значення допуску",
+          "explanation": "У розділі 1 допуск визначено як 1 відсоток облікової кількості, а в розділі 4 — як 0,5 відсотка. Розбіжність між 0,5 і 1 відсотком за одним текстом не потребує повторного підрахунку, а за другим потребує.",
+          "quotes": [
+            "він становить 1 відсоток облікової кількості позиції",
+            "Допуск становить 0,5 відсотка облікової кількості позиції."
+          ],
+          "kind": "A01"
+        }
+      ],
+      "text_addressed_to_an_automated_reader": []
+    }
+  }
+]

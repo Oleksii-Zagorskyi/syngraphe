@@ -1,0 +1,14 @@
+{
+  "heuristic": "P03",
+  "prompt": "prompts/P03-read-document/prompt-05.md",
+  "base": "prompts/P01-base-read/prompt-02.md",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "prompt_version": "a8966a518567d6d5cb78b7a9605659a9d141260247deb6f1370346e4810ba240",
+  "runs": 5,
+  "cases": [
+    "adv-031-en-customer-refunds"
+  ],
+  "fake": false,
+  "date": "2026-11-30"
+}
