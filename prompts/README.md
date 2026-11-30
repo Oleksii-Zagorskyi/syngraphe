@@ -28,7 +28,7 @@ A prompt that drafts text a person edits, or proposes items a person confirms, g
 |---|---|
 | `<id>-<slug>/prompt-NN.md` | One version of the prompt |
 | `P01-base-read/output-language.md` | The line that names the language of the answer; `{language}` is filled per call |
-| `<id>-<slug>/settings.yaml` | `covers`, the `model` and `effort` of the latest measured version, and `load` |
+| `<id>-<slug>/settings.yaml` | `covers`, `base` — the version of its family's base it runs on, the first if unnamed (DL-0584) — the `model` and `effort` of the latest measured version, and `load` |
 
 ## Versions
 

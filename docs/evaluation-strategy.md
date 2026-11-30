@@ -41,7 +41,7 @@ Set by DL-0570, DL-0576 and DL-0577. Prompts are the code, evals the tests and t
 
 | Path | Holds |
 |---|---|
-| `prompts/<id>-<slug>/` | one prompt's versions, `prompt-01.md` onward, never edited once written, and its settings — the heuristics it covers, model, effort and the version it loads; `P01-base-read` is the shared base, `P02-judge` the judge, `P03-read-document` the six heuristics within a document (`prompts/README.md`, ADR-0026) |
+| `prompts/<id>-<slug>/` | one prompt's versions, `prompt-01.md` onward, never edited once written, and its settings — the heuristics it covers, the base version it runs on (DL-0584), model, effort and the version it loads; `P01-base-read` is the shared base, `P02-judge` the judge, `P03-read-document` the six heuristics within a document (`prompts/README.md`, ADR-0026) |
 | `evals/_cases/<case>/` | the development set: an invented document and its key, naming each heuristic's planted defects and traps; used freely to tune |
 | `evals/_held-out/<case>/` | the held-out set, in the same form, numbered from `case-101`; written without sight of the prompt, never read to tune it; its result decides the target and the load (DL-0579) |
 | `evals/_pairs/<case>/` | the development set of B01, B02, B03, B05 and D01: a document and one neighbour, or a run and its accepted version, and one key, from `case-201` (DL-0582) |

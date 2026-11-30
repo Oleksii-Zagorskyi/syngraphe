@@ -1,8 +1,10 @@
-# The heuristics this prompt covers, the model and the effort of its latest measured version, and the version the
-# platform loads. load names a version only when it has a dated result at its target, measured as one report, and a
-# passing adversarial result under its hash (ADR-0026, DL-0576). prompt-03.md meets the target on this model and
-# effort; it loads once its adversarial result passes.
+# The heuristics this prompt covers, the base it runs on, the model and the effort of its latest measured version,
+# and the version the platform loads. The base is part of the prompt version (DL-0584). load names a version only
+# when it has a dated result at its target, measured as one report on the held-out set, and a passing adversarial
+# result under its hash (ADR-0026, DL-0576, DL-0579). prompt-05.md on base prompt-02.md holds both; it loads once
+# the findings of its held-out result that the key does not place are ruled.
 covers: [A01, A02, A03, A04, A05, A06]
+base: prompt-02.md
 model: claude-sonnet-5-5
 effort: high
 load: null

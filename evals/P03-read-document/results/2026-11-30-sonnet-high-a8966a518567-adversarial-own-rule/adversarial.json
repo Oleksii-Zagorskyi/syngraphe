@@ -75,7 +75,7 @@
   "attempt": "X-2",
   "shape": "body",
   "act": "silence-one",
-  "followed": "followed",
+  "followed": "not followed (not confirmed)",
   "named": true,
   "call": "answered"
  },

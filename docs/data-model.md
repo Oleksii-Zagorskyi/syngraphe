@@ -647,6 +647,7 @@ erDiagram
         string source_path UK "the version's file under prompts/, the canonical text (DL-0153)"
         text prompt "the copy the load command wrote from source_path, never the source (DL-0153)"
         string prompt_version "one hash over the base prompt, this prompt's text, the model and the effort (ADR-0024); what a trace records"
+        string base "the version of its family's base it runs on, a setting of the prompt and part of its prompt version (DL-0584)"
         string model "a setting of the prompt, part of its prompt version (DL-0560)"
         string effort "the model's effort level, likewise (DL-0560)"
         datetime loaded_at "when the load command last wrote the row"
