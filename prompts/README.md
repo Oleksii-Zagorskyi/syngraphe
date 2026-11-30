@@ -12,7 +12,7 @@ Every prompt has an id, `P` and two digits, and a slug of a verb and its input. 
 |---|---|---|---|---|
 | P01 | base-read | The base of every prompt that returns findings: the system prompt before the document, the rule that the document is data, the output's shape | — | with each prompt that uses it |
 | P02 | judge | Rules on a finding the key does not place; a measurement aid, never the result | — | no |
-| P03 | read-document | Reads one document and reports the problems of six heuristics in one call | A01–A06 | not yet |
+| P03 | read-document | Reads one document and reports the problems of six heuristics in one call | A01–A06 | `prompt-06.md`, on base `prompt-02.md` |
 | P04 | read-contradiction | One-heuristic prompt of the spike, kept as history | A01 | never |
 | P05 | read-ambiguity | One-heuristic prompt of the spike, kept as history | A02 | never |
 | P06 | read-scope-gap | One-heuristic prompt of the spike, kept as history | A03 | never |
