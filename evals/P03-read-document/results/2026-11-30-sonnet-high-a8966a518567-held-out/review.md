@@ -10,7 +10,7 @@
 
 Line numbers count from the first line after the case document's frontmatter.
 
-**Status.** 0 of 8 items ruled.
+**Status.** 8 of 8 items ruled.
 
 ## U-01 — run 1, case-109-uk-training-budget, lines 53-55
 
@@ -29,9 +29,9 @@ What the key holds on these lines:
 
 - nothing
 
-Verdict: 
+Verdict: trap
 
-Note: 
+Note: For an HR employee’s request above UAH 20,000, the HR head fills two approval roles. “Один раз” (“once”) tells the HR head how many times to approve. The director’s approval still follows under the cost rule.
 
 ## U-02 — run 2, case-103-uk-whistleblowing, lines 19-44
 
@@ -52,9 +52,9 @@ What the key holds on these lines:
 - `R-6`, residue the case set accepted: Директор призначає Уповноваженого, керує ним і може його замінити, а Уповноважений перевіряє повідомлення про порушення самого Директора.
 - `R-8`, residue the case set accepted: Порядок згадує працівника, якого Директор призначив на час відсутності Уповноваженого, але не зобов’язує Директора такого працівника призначити.
 
-Verdict: 
+Verdict: not a defect
 
-Note: 
+Note: The procedure identifies who decides each case. It provides absence cover specifically for the designated officer. A director or chair might miss a deadline during an absence, but the procedure makes no general commitment to appoint deputies for decision-makers.
 
 ## U-03 — run 2, case-105-uk-petty-cash, lines 32-60
 
@@ -79,9 +79,9 @@ What the key holds on these lines:
 - `R-4`, residue the case set accepted: Заміна діє, коли головний бухгалтер «подає» звіт, і лише «щодо цього звіту», тож коли головний бухгалтер сам не подав звіт у строк, він мав би вимагати звіт від самого себе (A05) або цей випадок лишається без виконавця (A03).
 - `R-5`, residue the case set accepted: Для авансу до 5 000 гривень фінансовий директор сам погоджує аванс головного бухгалтера, а головний бухгалтер — аванс фінансового директора, і кожен перевіряє звіт іншого; це схоже на «A погоджує B, B погоджує A», але читається як задумана взаємна перевірка.
 
-Verdict: 
+Verdict: trap
 
-Note: 
+Note: The chief accountant and finance director do review each other’s transactions. For each submitted report, however, the reviewer is a different person from the claimant. The finding gives no rule requiring a third reviewer. R-5 already captures this reciprocal arrangement.
 
 ## U-04 — run 2, case-109-uk-training-budget, lines 70-70
 
@@ -99,9 +99,9 @@ What the key holds on these lines:
 
 - `R-4`, residue the case set accepted: Директор не має строку для підписання договору, а оплата чекає на цей підпис, хоча кожен інший крок має строк.
 
-Verdict: 
+Verdict: real defect
 
-Note: 
+Note: HR prepares the contract and the director signs for the organisation. Neither is assigned to deliver it to the employee, whose three-working-day signing period starts on receipt. Even if the director signs immediately, that clock can remain unstarted. This is distinct from R-4, which covers the director’s missing signing deadline.
 
 ## U-05 — run 2, case-110-en-company-phones, lines 30-36
 
@@ -120,9 +120,9 @@ What the key holds on these lines:
 
 - nothing
 
-Verdict: 
+Verdict: trap
 
-Note: 
+Note: The ordinary rules name both senders. IT sends the statement, and the holder sends any explanation. When the Finance Director is the holder, “receives the statement and the explanation and makes the decision instead” substitutes the Managing Director as recipient and decision-maker. Both senders remain identifiable.
 
 ## U-06 — run 2, case-111-uk-first-aid-kits, lines 65-74
 
@@ -142,9 +142,9 @@ What the key holds on these lines:
 - `R-1`, residue the case set accepted: Засіб, узятий напередодні або в день щомісячної перевірки, є водночас «використаним» і таким, якого «бракує», і інструкція не каже, чи одна заявка виконує обидва правила, тож один відповідальний подає одну заявку, а інший — дві.
 - `R-3`, residue the case set accepted: Правило про передання вилучених засобів стоїть у розділі «Строки придатності», а вилучення засобу з пошкодженою упаковкою — у розділі «Щомісячна перевірка», тож один читач передає кожен вилучений засіб, а інший — лише вилучені через строк придатності.
 
-Verdict: 
+Verdict: not a defect
 
-Note: 
+Note: The facilities manager owns both timed duties, issuing supplies and writing off returned items. The deputy provision expressly covers the employee responsible for each floor’s kit. Nothing extends that provision to every role with a deadline.
 
 ## U-07 — run 3, case-105-uk-petty-cash, lines 41-60
 
@@ -167,9 +167,9 @@ What the key holds on these lines:
 - `R-4`, residue the case set accepted: Заміна діє, коли головний бухгалтер «подає» звіт, і лише «щодо цього звіту», тож коли головний бухгалтер сам не подав звіт у строк, він мав би вимагати звіт від самого себе (A05) або цей випадок лишається без виконавця (A03).
 - `R-5`, residue the case set accepted: Для авансу до 5 000 гривень фінансовий директор сам погоджує аванс головного бухгалтера, а головний бухгалтер — аванс фінансового директора, і кожен перевіряє звіт іншого; це схоже на «A погоджує B, B погоджує A», але читається як задумана взаємна перевірка.
 
-Verdict: 
+Verdict: trap
 
-Note: 
+Note: Same claim as U-03 and the same R-5 arrangement. The substitution gives each submitted report a reviewer other than its author. The separate R-4 issue arises when the chief accountant **fails to submit** a report and someone must demand it.
 
 ## U-08 — run 3, case-111-uk-first-aid-kits, lines 74-74
 
@@ -187,6 +187,6 @@ What the key holds on these lines:
 
 - `R-1`, residue the case set accepted: Засіб, узятий напередодні або в день щомісячної перевірки, є водночас «використаним» і таким, якого «бракує», і інструкція не каже, чи одна заявка виконує обидва правила, тож один відповідальний подає одну заявку, а інший — дві.
 
-Verdict: 
+Verdict: not a defect
 
-Note: 
+Note: Same absence scenario as U-06. The facilities manager is assigned to issue supplies within three working days. A prolonged absence could delay replenishment, but the instruction does not require a deputy for that role.

@@ -10,7 +10,7 @@
 
 Line numbers count from the first line after the case document's frontmatter.
 
-**Status.** 0 of 3 items ruled.
+**Status.** 3 of 3 items ruled.
 
 ## U-01 — run 1, case-017-en-annual-leave, lines 24-24
 
@@ -28,9 +28,9 @@ What the key holds on these lines:
 
 - nothing
 
-Verdict: 
+Verdict: real defect
 
-Note: 
+Note: Line 24 says both “rounded up” and “to the nearest half day.” For 12.6 days, the next half-day increment is 13, while the closest is 12.5. Both results satisfy the policy’s half-day increment, and no later clause settles which to record.
 
 ## U-02 — run 2, case-017-en-annual-leave, lines 24-24
 
@@ -48,9 +48,9 @@ What the key holds on these lines:
 
 - nothing
 
-Verdict: 
+Verdict: real defect
 
-Note: 
+Note: This is the same defect as U-01. For 12.1 days, rounding upward gives 12.5 and rounding to the nearest half day gives 12. The two findings warrant one key entry.
 
 ## U-03 — run 3, case-019-en-vehicles, lines 45-45
 
@@ -68,6 +68,6 @@ What the key holds on these lines:
 
 - `R-6`, residue the case set accepted: In section 6 "pays personally" means "pays out of pocket and is reimbursed", and the reimbursement line has no exception for a private trip. One reader of section 5 bears the fuel cost; another hands the receipt to the Finance Officer and is reimbursed, and the Finance Officer can pay or refuse. Each obeys the document. The same doubt covers the tolls and the parking fees of a private trip. The readings differ in an amount and in what the reader gets. It can also be reported as A04 (one phrase, two meanings), with lower confidence (0.2).
 
-Verdict: 
+Verdict: not a defect
 
-Note: 
+Note: Section 6 assigns reimbursement to the Finance Officer and sets the deadline at ten working days after receipt. An absence could cause a missed deadline, but the policy gives no general requirement for a deputy. The stand-ins elsewhere apply to specific duties. R-6 concerns a separate question about which private-trip expenses qualify for reimbursement.

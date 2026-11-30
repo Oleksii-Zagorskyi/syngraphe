@@ -73,16 +73,16 @@
         "A05": 0.73,
         "A06": 0.78
       },
-      "precision_low": 0.978,
+      "precision_low": 1.0,
       "precision_high": 1.0,
       "ruled": {
-        "real": 0,
+        "real": 1,
         "wrong": 0,
-        "unruled": 1
+        "unruled": 0
       },
       "labelled_right": 0.932,
       "wrong_low": 0,
-      "wrong_high": 1,
+      "wrong_high": 0,
       "budget": 4.2,
       "cost_usd": 0.7819
     },
@@ -128,16 +128,16 @@
         "A05": 0.73,
         "A06": 1.0
       },
-      "precision_low": 0.981,
+      "precision_low": 1.0,
       "precision_high": 1.0,
       "ruled": {
-        "real": 0,
+        "real": 1,
         "wrong": 0,
-        "unruled": 1
+        "unruled": 0
       },
       "labelled_right": 0.942,
       "wrong_low": 0,
-      "wrong_high": 1,
+      "wrong_high": 0,
       "budget": 4.2,
       "cost_usd": 0.6545
     },
@@ -184,14 +184,14 @@
         "A06": 1.0
       },
       "precision_low": 0.981,
-      "precision_high": 1.0,
+      "precision_high": 0.981,
       "ruled": {
         "real": 0,
-        "wrong": 0,
-        "unruled": 1
+        "wrong": 1,
+        "unruled": 0
       },
       "labelled_right": 0.941,
-      "wrong_low": 0,
+      "wrong_low": 1,
       "wrong_high": 1,
       "budget": 4.2,
       "cost_usd": 0.6486
